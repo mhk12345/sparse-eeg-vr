@@ -19,7 +19,7 @@ A summary of every reported result is in [RESULTS.md](RESULTS.md). The analysis 
 | OpenNeuro [ds003846](https://openneuro.org/datasets/ds003846/versions/2.0.2) v2.0.2 (visuo-haptic prediction error) | replication | 19 | mismatch vs match at first touch | public |
 | VR-HAND (VR hand-interaction dataset) | replication | 20 | rest vs active hand interaction | not public; available from the data owners on reasonable request |
 
-This repository contains no raw EEG. For VR-HAND, only derived results are included. In file names, code and result files, VR-HAND is identified as `cisir`.
+This repository contains no raw EEG. For VR-HAND, only derived results are included. In file names, code and result files, VR-HAND is identified as `VR-HAND`.
 
 ## Repository layout
 
@@ -115,13 +115,13 @@ Run the scripts from inside `replication/`. They import `stats_common.py` from `
 Raw data paths:
 
 - ds003846: set `DS003846_ROOT` to the dataset folder, or place it in `replication/data/ds003846`.
-- VR-HAND: set `CISIR_ZIP` to the archive obtained from the data owners.
+- VR-HAND: set `VR-HAND_ZIP` to the archive obtained from the data owners.
 
 | Step | Script | Content |
 |---|---|---|
 | R0, R0b | `stepR0_inventory_ds003846.py`, `stepR0b_blink_polarity.py` | ds003846 inventory; EOG-channel blink polarity (rule in `stepR0b_blink_polarity_RULE.md`) |
-| R0c–R0e | `stepR0c_inventory_cisir.py`, `stepR0d_cisir_eye_emg.py`, `stepR0e_cisir_segments.py` | VR-HAND inventory, eye and muscle checks, blink-free segment counts |
-| R2 | `stepR2_preproc_ds003846.py`, `stepR2_preproc_cisir.py`, `r2_common.py` | both preprocessing pipelines and features |
+| R0c–R0e | `stepR0c_inventory_VR-HAND.py`, `stepR0d_VR-HAND_eye_emg.py`, `stepR0e_VR-HAND_segments.py` | VR-HAND inventory, eye and muscle checks, blink-free segment counts |
+| R2 | `stepR2_preproc_ds003846.py`, `stepR2_preproc_VR-HAND.py`, `r2_common.py` | both preprocessing pipelines and features |
 | R3 | `stepR3a_b1.py`, `stepR3b_sfs.py` | all channels; SFS against random and MI subsets (full montage) |
 | R4 | `stepR4_headset.py` | headset conditions: transfer and re-selection |
 | R5 | `stepR5_eye.py` | eye-proxy regression, frontal removal, blink-free segments |
@@ -129,7 +129,7 @@ Raw data paths:
 | R7 | `stepR7_summary.py` | writes `REPLICATION_RESULTS.md` |
 | R8 | `stepR8_ds003846_checks.py` | feature set chosen inside the outer folds; movement-only model; Table S16 |
 
-`check_R2_*.py` and `check_cisir_eog_label.py` are descriptive checks cited in §12E and §12K of the analysis plan. Per-participant results are in the `stepR*_per_participant.csv` files.
+`check_R2_*.py` and `check_VR-HAND_eog_label.py` are descriptive checks cited in §12E and §12K of the analysis plan. Per-participant results are in the `stepR*_per_participant.csv` files.
 
 ## Evaluation in brief
 
