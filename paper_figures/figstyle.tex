@@ -1,0 +1,36 @@
+% Shared style for all figures: Times text, black labels, colour-blind-safe palette (Okabe--Ito).
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds,decorations.pathreplacing,shapes.geometric}
+\usepgfplotslibrary{fillbetween,groupplots}
+
+\definecolor{cSFS}{HTML}{D55E00}   % vermillion
+\definecolor{cBGWO}{HTML}{0072B2}  % blue
+\definecolor{cGA}{HTML}{E69F00}    % orange
+\definecolor{cBPSO}{HTML}{009E73}  % bluish green
+\definecolor{cMI}{HTML}{CC79A7}    % reddish purple
+\definecolor{cRand}{HTML}{7F7F7F}  % grey
+\definecolor{cBand}{HTML}{DDDDDD}
+\definecolor{cEnc}{HTML}{56B4E9}   % sky blue (encoding window)
+\definecolor{cMai}{HTML}{F0E442}   % yellow (maintenance window)
+\definecolor{cG0}{HTML}{9ECAE1}
+\definecolor{cG025}{HTML}{6BAED6}
+\definecolor{cG05}{HTML}{2171B5}
+\definecolor{cG1}{HTML}{08306B}
+
+\pgfplotsset{
+  every axis/.append style={
+    font=\small, label style={font=\small}, tick label style={font=\footnotesize},
+    axis line style={black!80}, tick style={black!80},
+    major grid style={black!12, line width=0.3pt}, grid=major,
+    every axis title/.append style={font=\small},
+    legend style={font=\footnotesize, draw=none, fill=none},
+    legend cell align=left, axis background/.style={fill=white}},
+  ebar/.style={error bars/.cd, y dir=both, y explicit, error bar style={line width=0.6pt}, error mark options={rotate=90, mark size=1.6pt}},
+}
+\tikzset{every node/.append style={text=black}}

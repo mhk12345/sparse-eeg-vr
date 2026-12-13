@@ -1,0 +1,11 @@
+i label ba lo hi
+0 All~channels,~average~ref. 0.82002 0.79505 0.84499
+1 Posterior~(28),~average~ref. 0.80481 0.77816 0.83147
+2 No~frontal~(37),~average~ref. 0.80584 0.77942 0.83227
+3 Posterior,~posterior-average~ref. 0.84983 0.82446 0.87520
+4 Posterior,~CSD~(60~ch) 0.84966 0.82209 0.87723
+5 Posterior,~CSD~(28~ch) 0.84763 0.81994 0.87532
+6 EOG~regression,~post-ICA~proxies 0.76235 0.74260 0.78210
+7 EOG~regression,~pre-ICA~proxies 0.63838 0.61203 0.66473
+8 EOG~proxies~alone,~post-ICA 0.64888 0.62278 0.67498
+9 EOG~proxies~alone,~pre-ICA 0.85195 0.83197 0.87193

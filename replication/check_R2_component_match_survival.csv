@@ -1,0 +1,37 @@
+sub,choice,excluded_ics,condition,cls,n,kept
+sub-16,(i) run1 interp F7-F8 + Fp2,0 1 2,vibro,conflict,75,73
+sub-16,(i) run1 interp F7-F8 + Fp2,0 1 2,vibro,normal,225,211
+sub-16,(i) run1 interp F7-F8 + Fp2,0 1 2,visual,conflict,75,72
+sub-16,(i) run1 interp F7-F8 + Fp2,0 1 2,visual,normal,225,218
+sub-16,(ii) run2 rec F7-F8 + rec Fp2,0 1,vibro,conflict,75,60
+sub-16,(ii) run2 rec F7-F8 + rec Fp2,0 1,vibro,normal,225,181
+sub-16,(ii) run2 rec F7-F8 + rec Fp2,0 1,visual,conflict,75,72
+sub-16,(ii) run2 rec F7-F8 + rec Fp2,0 1,visual,normal,225,218
+sub-16,(iii) rec F7-F8 + rec Fp1,0 1,vibro,conflict,75,60
+sub-16,(iii) rec F7-F8 + rec Fp1,0 1,vibro,normal,225,181
+sub-16,(iii) rec F7-F8 + rec Fp1,0 1,visual,conflict,75,72
+sub-16,(iii) rec F7-F8 + rec Fp1,0 1,visual,normal,225,218
+sub-17,(i) run1 interp F7-F8 + Fp2,0 1 3 5,vibro,conflict,75,55
+sub-17,(i) run1 interp F7-F8 + Fp2,0 1 3 5,vibro,normal,225,183
+sub-17,(i) run1 interp F7-F8 + Fp2,0 1 3 5,visual,conflict,75,73
+sub-17,(i) run1 interp F7-F8 + Fp2,0 1 3 5,visual,normal,225,220
+sub-17,(ii) run2 rec F7-F8 + rec Fp2,1 3 5 9,vibro,conflict,75,48
+sub-17,(ii) run2 rec F7-F8 + rec Fp2,1 3 5 9,vibro,normal,225,169
+sub-17,(ii) run2 rec F7-F8 + rec Fp2,1 3 5 9,visual,conflict,75,43
+sub-17,(ii) run2 rec F7-F8 + rec Fp2,1 3 5 9,visual,normal,225,120
+sub-17,(iii) rec F7-F8 + rec Fp1,1 3 5 9,vibro,conflict,75,48
+sub-17,(iii) rec F7-F8 + rec Fp1,1 3 5 9,vibro,normal,225,169
+sub-17,(iii) rec F7-F8 + rec Fp1,1 3 5 9,visual,conflict,75,43
+sub-17,(iii) rec F7-F8 + rec Fp1,1 3 5 9,visual,normal,225,120
+sub-20,(i) run1 interp F7-F8 + Fp2,0 1 3,vibro,conflict,75,75
+sub-20,(i) run1 interp F7-F8 + Fp2,0 1 3,vibro,normal,225,221
+sub-20,(i) run1 interp F7-F8 + Fp2,0 1 3,visual,conflict,75,69
+sub-20,(i) run1 interp F7-F8 + Fp2,0 1 3,visual,normal,225,215
+sub-20,(ii) run2 rec F7-F8 + rec Fp2,1 3 7,vibro,conflict,75,74
+sub-20,(ii) run2 rec F7-F8 + rec Fp2,1 3 7,vibro,normal,225,124
+sub-20,(ii) run2 rec F7-F8 + rec Fp2,1 3 7,visual,conflict,75,71
+sub-20,(ii) run2 rec F7-F8 + rec Fp2,1 3 7,visual,normal,225,143
+sub-20,(iii) rec F7-F8 + rec Fp1,1 7 23,vibro,conflict,75,32
+sub-20,(iii) rec F7-F8 + rec Fp1,1 7 23,vibro,normal,225,59
+sub-20,(iii) rec F7-F8 + rec Fp1,1 7 23,visual,conflict,75,71
+sub-20,(iii) rec F7-F8 + rec Fp1,1 7 23,visual,normal,225,144

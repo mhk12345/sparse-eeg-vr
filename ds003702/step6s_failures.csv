@@ -1,0 +1,7 @@
+ds,participant,fold,transfer_ba,reason,fm_channels
+ds003846,sub-03,0,0.5,acquisition failure: full-montage SFS subset = FCz (recording reference) only; headset subset empty,FCz
+ds003846,sub-12,0,0.5,acquisition failure: full-montage SFS subset = FCz (recording reference) only; headset subset empty,FCz
+ds003846,sub-06,3,0.5,acquisition failure: full-montage SFS subset = FCz (recording reference) only; headset subset empty,FCz
+ds003846,sub-08,3,0.5,acquisition failure: full-montage SFS subset = FCz (recording reference) only; headset subset empty,FCz
+ds003846,sub-04,4,0.5,acquisition failure: full-montage SFS subset = FCz (recording reference) only; headset subset empty,FCz
+ds003846,sub-07,4,0.5,acquisition failure: full-montage SFS subset = FCz (recording reference) only; headset subset empty,FCz

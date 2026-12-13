@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.npz
+ds003702/cache/
+ds003702/data/
+replication/cache/
+replication/data/

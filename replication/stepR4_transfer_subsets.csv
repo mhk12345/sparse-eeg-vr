@@ -1,0 +1,21 @@
+ds,fold,full_montage,transferred,k_transferred,empty
+ds003846,0,FCz,,0,True
+ds003846,1,C1 P5,C1 P5,2,False
+ds003846,2,C1 P5,C1 P5,2,False
+ds003846,3,FCz,,0,True
+ds003846,4,FCz,,0,True
+ds003846,5,C1 P5,C1 P5,2,False
+ds003846,6,C1 P5,C1 P5,2,False
+ds003846,7,C1 P5,C1 P5,2,False
+ds003846,8,C1 P5,C1 P5,2,False
+ds003846,9,FC1 F3,FC1 F3,2,False
+cisir,0,CP2,CP2,1,False
+cisir,1,CP2 OZ,CP2 OZ,2,False
+cisir,2,CP2,CP2,1,False
+cisir,3,CP2,CP2,1,False
+cisir,4,CP2 OZ,CP2 OZ,2,False
+cisir,5,CP2,CP2,1,False
+cisir,6,CP2,CP2,1,False
+cisir,7,CP2 OZ,CP2 OZ,2,False
+cisir,8,C2 CP3,C2 CP3,2,False
+cisir,9,CP2,CP2,1,False

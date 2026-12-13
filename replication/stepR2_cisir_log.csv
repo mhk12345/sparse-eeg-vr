@@ -1,0 +1,21 @@
+participant,n_windows,n_bad_channels,bad_channels,FP1_bad,FPZ_bad,FP2_bad,n_ocular_ics,n_gaps,gap_min,kept_primary_left,kept_primary_right,seg_rest_kept,seg_act_kept,live_eog,minutes,included,included_segment_control
+P01,416,0,,,,,3,1,0.2,32,35,60,71,False,0.7,True,True
+P02,353,2,FP1 FP2,ptp150,,ptp150,2,3,4.6,33,28,1,61,True,0.6,True,False
+P05,342,3,FP1 FPZ FP2,ptp150,ptp150,ptp150,2,0,0.0,34,34,6,64,False,0.6,True,False
+P06,406,3,FP1 FPZ FP2,variance,variance,variance,2,1,0.0,32,36,66,68,True,0.5,True,True
+P09,346,1,FP1,ptp150,,,2,0,0.0,35,33,13,57,True,0.4,True,False
+P10,332,3,FP1 FPZ FP2,variance+ptp150,ptp150,variance+ptp150,3,1,0.1,36,34,1,47,False,0.4,True,False
+P15,358,0,,,,,2,1,0.3,30,30,58,60,True,0.5,True,True
+P16,365,3,FP1 FPZ FP2,variance+ptp150,ptp150,ptp150,3,0,0.0,31,36,22,63,True,0.4,True,True
+P17,393,2,FP1 FP2,variance+ptp150,,variance,3,1,0.0,35,36,40,65,True,0.4,True,True
+P21,356,3,FP1 FPZ FP2,ptp150,ptp150,ptp150,2,3,0.2,32,29,12,60,True,0.7,True,False
+P26,394,0,,,,,3,2,0.2,30,30,31,70,True,0.5,True,True
+P28,375,0,,,,,2,3,0.3,34,32,15,69,True,0.5,True,False
+P29,410,2,FP1 AF7,variance,,,3,4,0.4,36,35,50,72,True,0.5,True,True
+P30,388,3,FP1 FPZ FP2,variance+ptp150,variance+ptp150,variance+ptp150,2,4,0.4,31,33,28,70,True,0.6,True,True
+P31,381,3,FP1 FPZ FP2,variance+ptp150,variance,variance,3,3,0.2,36,36,24,68,False,0.4,True,True
+P32,357,3,FP1 FPZ FP2,variance+ptp150,ptp150,variance+ptp150,2,2,0.2,30,35,25,64,False,0.5,True,True
+P33,347,5,FP1 FPZ FP2 AF7 AF8,variance+ptp150,variance+ptp150,variance+ptp150,2,3,0.4,32,32,8,62,False,0.6,True,False
+P36,338,4,FP1 FPZ FP2 AF8,variance+ptp150,variance+ptp150,variance+ptp150,3,3,0.3,35,36,3,51,False,0.4,True,False
+P39,314,5,FP1 FPZ FP2 F8 AF8,ptp150,ptp150,ptp150,2,2,0.3,25,31,2,37,False,0.5,True,False
+P41,328,3,FP1 FPZ FP2,ptp150,ptp150,ptp150,2,4,0.5,32,32,30,42,False,0.4,True,True

@@ -1,0 +1,85 @@
+\documentclass[border=2pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[name=A, width=11.6cm, height=5.5cm, xmin=0.60, xmax=0.90, ymin=-9.6, ymax=0.6,
+  ytick={0,-1,-2,-3,-4,-5,-6,-7,-8,-9}, yticklabels={{All channels, average ref.},{Posterior (28), average ref.},{No frontal (37), average ref.},{Posterior, posterior-average ref.},{Posterior, CSD (60 ch)},{Posterior, CSD (28 ch)},{Eye-proxy regression, post-ICA proxies},{Eye-proxy regression, pre-ICA proxies},{Eye proxies alone, post-ICA},{Eye proxies alone, pre-ICA}}, y dir=normal, ymajorgrids=false,
+  yticklabel style={font=\footnotesize, align=right},
+  xlabel={Balanced accuracy, all 60 channels unless stated},
+  xtick={0.60,0.65,0.70,0.75,0.80,0.85,0.90},
+  xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill},
+  title={(a) All-channel decoder under spatial, reference and eye controls}, clip=false]
+\node[anchor=south, font=\footnotesize] at (axis cs:0.915,0.45) {BA};
+\draw[black!55, dashed, line width=0.7pt] (axis cs:0.8200,-9.6) -- (axis cs:0.8200,0.6);
+\draw[black, line width=0.9pt] (axis cs:0.7951,0) -- (axis cs:0.8450,0);
+\filldraw[fill=black, draw=black, line width=0.3pt] (axis cs:0.8200,0) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,0) {0.820};
+\draw[black, line width=0.9pt] (axis cs:0.7782,-1) -- (axis cs:0.8315,-1);
+\filldraw[fill=black, draw=black, line width=0.3pt] (axis cs:0.8048,-1) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,-1) {0.805};
+\draw[black, line width=0.9pt] (axis cs:0.7794,-2) -- (axis cs:0.8323,-2);
+\filldraw[fill=black, draw=black, line width=0.3pt] (axis cs:0.8058,-2) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,-2) {0.806};
+\draw[cBPSO, line width=0.9pt] (axis cs:0.8245,-3) -- (axis cs:0.8752,-3);
+\filldraw[fill=cBPSO, draw=black, line width=0.3pt] (axis cs:0.8498,-3) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,-3) {0.850};
+\draw[cBPSO, line width=0.9pt] (axis cs:0.8221,-4) -- (axis cs:0.8772,-4);
+\filldraw[fill=cBPSO, draw=black, line width=0.3pt] (axis cs:0.8497,-4) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,-4) {0.850};
+\draw[cBPSO, line width=0.9pt] (axis cs:0.8199,-5) -- (axis cs:0.8753,-5);
+\filldraw[fill=cBPSO, draw=black, line width=0.3pt] (axis cs:0.8476,-5) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,-5) {0.848};
+\draw[cSFS, line width=0.9pt] (axis cs:0.7426,-6) -- (axis cs:0.7821,-6);
+\filldraw[fill=cSFS, draw=black, line width=0.3pt] (axis cs:0.7623,-6) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,-6) {0.762};
+\draw[cSFS, line width=0.9pt] (axis cs:0.6120,-7) -- (axis cs:0.6647,-7);
+\filldraw[fill=cSFS, draw=black, line width=0.3pt] (axis cs:0.6384,-7) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,-7) {0.638};
+\draw[cSFS, line width=0.9pt] (axis cs:0.6228,-8) -- (axis cs:0.6750,-8);
+\filldraw[fill=cSFS, draw=black, line width=0.3pt] (axis cs:0.6489,-8) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,-8) {0.649};
+\draw[cSFS, line width=0.9pt] (axis cs:0.8320,-9) -- (axis cs:0.8719,-9);
+\filldraw[fill=cSFS, draw=black, line width=0.3pt] (axis cs:0.8519,-9) circle (2.1pt);
+\node[font=\footnotesize] at (axis cs:0.915,-9) {0.852};
+\end{axis}
+\begin{axis}[name=B, at={($(A.south west)+(-3.2cm,-1.9cm)$)}, anchor=north west, width=6.0cm, height=4.0cm,
+  ymin=0.72, ymax=0.84, xmin=-0.6, xmax=1.6, xtick={0,1}, xticklabels={BGWO, GA}, xmajorgrids=false,
+  ylabel={Balanced accuracy}, ytick={0.72,0.76,0.80,0.84},
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill},
+  title={(b) Transfer to headset conditions}, clip=false]
+\draw[black, line width=0.7pt] (axis cs:-0.270,0.7581) -- (axis cs:-0.270,0.8084);
+\filldraw[fill=black!25, draw=black, line width=0.35pt] ($(axis cs:-0.270,0.7833)+(-2.2pt,-2.2pt)$) rectangle ++(4.4pt,4.4pt);
+\draw[black, line width=0.7pt] (axis cs:0.000,0.7502) -- (axis cs:0.000,0.8027);
+\filldraw[fill=black!55, draw=black, line width=0.35pt] ($(axis cs:0.000,0.7765)+(-2.2pt,-2.2pt)$) rectangle ++(4.4pt,4.4pt);
+\draw[black, line width=0.7pt] (axis cs:0.270,0.7406) -- (axis cs:0.270,0.7957);
+\filldraw[fill=cMI, draw=black, line width=0.35pt] ($(axis cs:0.270,0.7681)+(-2.2pt,-2.2pt)$) rectangle ++(4.4pt,4.4pt);
+\draw[black, line width=0.7pt] (axis cs:0.730,0.7597) -- (axis cs:0.730,0.8143);
+\filldraw[fill=black!25, draw=black, line width=0.35pt] ($(axis cs:0.730,0.7870)+(-2.2pt,-2.2pt)$) rectangle ++(4.4pt,4.4pt);
+\draw[black, line width=0.7pt] (axis cs:1.000,0.7539) -- (axis cs:1.000,0.8102);
+\filldraw[fill=black!55, draw=black, line width=0.35pt] ($(axis cs:1.000,0.7821)+(-2.2pt,-2.2pt)$) rectangle ++(4.4pt,4.4pt);
+\draw[black, line width=0.7pt] (axis cs:1.270,0.7752) -- (axis cs:1.270,0.8293);
+\filldraw[fill=cMI, draw=black, line width=0.35pt] ($(axis cs:1.270,0.8023)+(-2.2pt,-2.2pt)$) rectangle ++(4.4pt,4.4pt);
+\end{axis}
+\matrix[anchor=north west, at={($(B.north east)+(0.15cm,-0.1cm)$)}, column sep=3pt, row sep=2pt, font=\footnotesize] {
+\filldraw[fill=black!25, draw=black, line width=0.35pt] (-2.2pt,-2.2pt) rectangle (2.2pt,2.2pt); & \node[anchor=west, inner sep=1pt] {Full-montage pipeline}; \\
+\filldraw[fill=black!55, draw=black, line width=0.35pt] (-2.2pt,-2.2pt) rectangle (2.2pt,2.2pt); & \node[anchor=west, inner sep=1pt] {Full montage, CPz removed}; \\
+\filldraw[fill=cMI, draw=black, line width=0.35pt] (-2.2pt,-2.2pt) rectangle (2.2pt,2.2pt); & \node[anchor=west, inner sep=1pt] {Headset conditions, CPz removed}; \\
+};
+\begin{axis}[name=C, at={($(B.north east)+(6.1cm,0)$)}, anchor=north west, width=6.0cm, height=4.0cm,
+  xmode=log, xmin=8, xmax=150, xtick={10,20,50,120}, xticklabels={10,20,50,all}, log ticks with fixed point,
+  ymin=0.70, ymax=0.88, ytick={0.70,0.74,0.78,0.82,0.86}, xmajorgrids=false,
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill},
+  xlabel={Trials used for standardisation, $N$}, ylabel={Balanced accuracy},
+  title={(c) Calibration length}, legend style={at={(0.02,0.98)}, anchor=north west, legend columns=2, font=\footnotesize, fill=white, fill opacity=0.85, text opacity=1},
+  clip=false]
+\addplot[black, line width=1pt, mark=square*, mark size=1.8pt, mark options={fill=black!25},
+  error bars/.cd, y dir=both, y explicit, error bar style={line width=0.5pt}]
+  table[x=Nnum, y=mean_ba, y error plus expr=\thisrow{ci_high}-\thisrow{mean_ba}, y error minus expr=\thisrow{mean_ba}-\thisrow{ci_low}] {data/fig9_cal_b1.dat};
+\addlegendentry{All 60 channels}
+\addplot[cBGWO, line width=1pt, mark=*, mark size=1.8pt,
+  error bars/.cd, y dir=both, y explicit, error bar style={line width=0.5pt}]
+  table[x=Nnum, y=mean_ba, y error plus expr=\thisrow{ci_high}-\thisrow{mean_ba}, y error minus expr=\thisrow{mean_ba}-\thisrow{ci_low}] {data/fig9_cal_bgwo.dat};
+\addlegendentry{BGWO subsets}
+\end{axis}
+\end{tikzpicture}
+\end{document}

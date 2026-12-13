@@ -1,0 +1,30 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{figstyle}
+\input{data/participant_annotations}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=4 by 1, horizontal sep=0.35cm, yticklabels at=edge left},
+  width=4.75cm, height=4.75cm, xmin=0.52, xmax=0.97, ymin=0.52, ymax=0.97,
+  xtick={0.6,0.7,0.8,0.9}, ytick={0.6,0.7,0.8,0.9},
+  xticklabel style={/pgf/number format/.cd, fixed, precision=1, zerofill},
+  yticklabel style={/pgf/number format/.cd, fixed, precision=1, zerofill},
+  xlabel={Random, same $k$}]
+\nextgroupplot[title={SFS, $\bar k=3.2$}, ylabel={Selected subset}]
+\addplot[black!55, dashed, domain=0.5:1, samples=2] {x};
+\addplot[only marks, mark=*, mark size=1.7pt, mark options={fill=cSFS, draw=white, line width=0.3pt}] table[x=rnd, y=sel] {data/fig5_sfs.dat};
+\node[font=\footnotesize, anchor=south east, align=right, inner sep=1.5pt] at (rel axis cs:0.97,0.03) {\SFSCount{}/47 above\\ $\Delta = +\SFSDifference{}$};
+\nextgroupplot[title={BGWO, $\bar k=4.4$}]
+\addplot[black!55, dashed, domain=0.5:1, samples=2] {x};
+\addplot[only marks, mark=*, mark size=1.7pt, mark options={fill=cBGWO, draw=white, line width=0.3pt}] table[x=rnd, y=sel] {data/fig5_bgwo.dat};
+\node[font=\footnotesize, anchor=south east, align=right, inner sep=1.5pt] at (rel axis cs:0.97,0.03) {\BGWOCount{}/47 above\\ $\Delta = +\BGWODifference{}$};
+\nextgroupplot[title={GA, $\bar k=7.4$}]
+\addplot[black!55, dashed, domain=0.5:1, samples=2] {x};
+\addplot[only marks, mark=*, mark size=1.7pt, mark options={fill=cGA, draw=white, line width=0.3pt}] table[x=rnd, y=sel] {data/fig5_ga.dat};
+\node[font=\footnotesize, anchor=south east, align=right, inner sep=1.5pt] at (rel axis cs:0.97,0.03) {\GACount{}/47 above\\ $\Delta = +\GADifference{}$};
+\nextgroupplot[title={BPSO, $\bar k=17.6$}]
+\addplot[black!55, dashed, domain=0.5:1, samples=2] {x};
+\addplot[only marks, mark=*, mark size=1.7pt, mark options={fill=cBPSO, draw=white, line width=0.3pt}] table[x=rnd, y=sel] {data/fig5_bpso.dat};
+\node[font=\footnotesize, anchor=south east, align=right, inner sep=1.5pt] at (rel axis cs:0.97,0.03) {\BPSOCount{}/47 above\\ $\Delta = +\BPSODifference{}$};
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,48 @@
+\documentclass[border=2pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}
+% (a) Haufe activation patterns, BGWO default subsets, by feature type (mean +- SD over 44 fold x channel instances)
+\begin{axis}[name=A, width=8.6cm, height=5.6cm, ybar, bar width=9pt, bar shift=0pt,
+  ymin=-0.36, ymax=0.31, xmin=-0.6, xmax=8.6, xmajorgrids=false,
+  xtick={0,...,8}, xticklabels={$\delta$,$\theta$,$\alpha$,$\beta$,$\gamma$,$\theta/\alpha$,$\theta/\beta$,$\alpha/\beta$,slope},
+  ylabel={Activation pattern (a.u.)},
+  ytick={-0.3,-0.2,-0.1,0,0.1,0.2},
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1, /pgf/number format/fixed zerofill},
+  title={(a) Haufe activation patterns}, clip=false,
+  error bars/y dir=both, error bars/y explicit, error bars/error bar style={line width=0.6pt, black}]
+\addplot[fill=cBGWO!70, draw=black, line width=0.3pt]
+  table[x=i, y=mean, y error=sd, restrict expr to domain={\thisrow{mean}}{-10:0}] {data/fig10_haufe.dat};
+\addplot[fill=cSFS!70, draw=black, line width=0.3pt]
+  table[x=i, y=mean, y error=sd, restrict expr to domain={\thisrow{mean}}{0:10}] {data/fig10_haufe.dat};
+\draw[black, line width=0.6pt] (axis cs:-0.6,0) -- (axis cs:8.6,0);
+% share of instances with a positive pattern
+\node[font=\footnotesize] at (axis cs:0,0.27) {0\%};
+\node[font=\footnotesize] at (axis cs:1,0.27) {0\%};
+\node[font=\footnotesize] at (axis cs:2,0.27) {0\%};
+\node[font=\footnotesize] at (axis cs:3,0.27) {100\%};
+\node[font=\footnotesize] at (axis cs:4,0.27) {20\%};
+\node[font=\footnotesize] at (axis cs:5,0.27) {0\%};
+\node[font=\footnotesize] at (axis cs:6,0.27) {0\%};
+\node[font=\footnotesize] at (axis cs:7,0.27) {0\%};
+\node[font=\footnotesize] at (axis cs:8,0.27) {100\%};
+\end{axis}
+% (b) feature-family ablation
+\begin{axis}[name=B, at={($(A.east)+(2.0cm,0)$)}, anchor=west, width=6.6cm, height=5.6cm,
+  xmin=-0.5, xmax=5.5, ymin=-0.024, ymax=0.008, xmajorgrids=false,
+  xtick={0,...,5}, xticklabels={$\alpha$,$\theta$,$\beta$,$\delta{+}\gamma$,slope,ratios},
+  ylabel={$\Delta$ balanced accuracy vs.\ full subset},
+  ytick={-0.02,-0.015,-0.01,-0.005,0,0.005},
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=3},
+  scaled y ticks=false,
+  title={(b) Dropping one feature family}, clip=false]
+\draw[black, line width=0.6pt] (axis cs:-0.5,0) -- (axis cs:5.5,0);
+\addplot[only marks, mark=*, mark size=2.3pt, mark options={fill=cBGWO, draw=black, line width=0.3pt},
+  error bars/.cd, y dir=both, y explicit, error bar style={line width=0.8pt, black}]
+  table[x=i, y=diff, y error plus expr=\thisrow{hi}-\thisrow{diff}, y error minus expr=\thisrow{diff}-\thisrow{lo}] {data/fig10_ablation.dat};
+% Holm-corrected Wilcoxon (6 tests): * p_Holm < 0.05, ** p_Holm < 0.01
+\node[font=\small] at (axis cs:1,0.0040) {$*$};
+\node[font=\small] at (axis cs:3,-0.0225) {$**$};
+\end{axis}
+\end{tikzpicture}
+\end{document}

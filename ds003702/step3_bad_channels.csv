@@ -1,0 +1,16 @@
+participant,channel,logvar_z,frac_windows_over_150uV,flagged
+sub-01,Fp2,2.49,0.004,False
+sub-01,AF8,2.23,0.011,False
+sub-01,AF7,2.2,0.018,False
+sub-01,FT8,2.13,0.011,False
+sub-01,F4,1.92,0.0,False
+sub-07,PO3,2.14,0.0,False
+sub-07,Fp2,1.84,0.097,False
+sub-07,P6,1.69,0.0,False
+sub-07,PO8,1.5,0.0,False
+sub-07,PO6,1.5,0.0,False
+sub-37,CP2,284.02,0.277,True
+sub-37,C2,214.31,0.054,True
+sub-37,CP4,212.34,0.018,True
+sub-37,P4,51.28,0.054,True
+sub-37,AF8,33.16,0.208,True

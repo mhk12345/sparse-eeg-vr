@@ -1,0 +1,44 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm, height=7.2cm, xmin=0.58, xmax=0.84, ymin=0.68, ymax=0.85,
+  xlabel={Cue-block BA within participant, $\mathrm{BA}_{\mathrm{ses}}$ (chance $=0.5$)},
+  ylabel={Target balanced accuracy, $\mathrm{BA}_{\mathrm{tgt}}$},
+  xticklabel style={/pgf/number format/.cd, fixed, precision=2, zerofill},
+  yticklabel style={/pgf/number format/.cd, fixed, precision=2, zerofill},
+  legend style={at={(1.03,1)}, anchor=north west, draw=none}, clip=false]
+\addplot[only marks, color=cG0, mark=*, mark size=0.85pt, opacity=0.40] table[x=session_ba, y=ba] {data/fig6_draws_0.dat};
+\addplot[only marks, color=cG025, mark=*, mark size=0.85pt, opacity=0.40] table[x=session_ba, y=ba] {data/fig6_draws_025.dat};
+\addplot[only marks, color=cG05, mark=*, mark size=0.85pt, opacity=0.40] table[x=session_ba, y=ba] {data/fig6_draws_05.dat};
+\addplot[only marks, color=cG1, mark=*, mark size=0.85pt, opacity=0.40] table[x=session_ba, y=ba] {data/fig6_draws_1.dat};
+\draw[cG0, line width=0.6pt] (axis cs:0.76559,0.78736) -- (axis cs:0.77736,0.81389);
+\addplot[only marks, mark=diamond*, mark size=3.2pt, mark options={fill=white, draw=cG0, line width=1pt}] coordinates {(0.76559,0.78736)};
+\addplot[only marks, mark=square*, mark size=2.3pt, mark options={fill=cMI, draw=cG0, line width=0.9pt}] coordinates {(0.79457,0.79548)};
+\addplot[only marks, mark=*, mark size=2.8pt, mark options={fill=cG0, draw=black, line width=0.4pt}, error bars/.cd, x dir=both, y dir=both, x explicit, y explicit, error bar style={cG0, line width=0.8pt}, error mark options={cG0, mark size=1.8pt}] coordinates {(0.77736,0.81389) += (0.03203,0.02664) -= (0.03203,0.02664)};
+\draw[cG025, line width=0.6pt] (axis cs:0.73190,0.76539) -- (axis cs:0.71447,0.79916);
+\addplot[only marks, mark=diamond*, mark size=3.2pt, mark options={fill=white, draw=cG025, line width=1pt}] coordinates {(0.73190,0.76539)};
+\addplot[only marks, mark=square*, mark size=2.3pt, mark options={fill=cMI, draw=cG025, line width=0.9pt}] coordinates {(0.76592,0.78213)};
+\addplot[only marks, mark=*, mark size=2.8pt, mark options={fill=cG025, draw=black, line width=0.4pt}, error bars/.cd, x dir=both, y dir=both, x explicit, y explicit, error bar style={cG025, line width=0.8pt}, error mark options={cG025, mark size=1.8pt}] coordinates {(0.71447,0.79916) += (0.02805,0.02722) -= (0.02805,0.02722)};
+\draw[cG05, line width=0.6pt] (axis cs:0.67892,0.72581) -- (axis cs:0.66098,0.78325);
+\addplot[only marks, mark=diamond*, mark size=3.2pt, mark options={fill=white, draw=cG05, line width=1pt}] coordinates {(0.67892,0.72581)};
+\addplot[only marks, mark=square*, mark size=2.3pt, mark options={fill=cMI, draw=cG05, line width=0.9pt}] coordinates {(0.71778,0.76013)};
+\addplot[only marks, mark=*, mark size=2.8pt, mark options={fill=cG05, draw=black, line width=0.4pt}, error bars/.cd, x dir=both, y dir=both, x explicit, y explicit, error bar style={cG05, line width=0.8pt}, error mark options={cG05, mark size=1.8pt}] coordinates {(0.66098,0.78325) += (0.02848,0.02515) -= (0.02849,0.02516)};
+\draw[cG1, line width=0.6pt] (axis cs:0.65677,0.70636) -- (axis cs:0.63929,0.74591);
+\addplot[only marks, mark=diamond*, mark size=3.2pt, mark options={fill=white, draw=cG1, line width=1pt}] coordinates {(0.65677,0.70636)};
+\addplot[only marks, mark=square*, mark size=2.3pt, mark options={fill=cMI, draw=cG1, line width=0.9pt}] coordinates {(0.67985,0.75086)};
+\addplot[only marks, mark=*, mark size=2.8pt, mark options={fill=cG1, draw=black, line width=0.4pt}, error bars/.cd, x dir=both, y dir=both, x explicit, y explicit, error bar style={cG1, line width=0.8pt}, error mark options={cG1, mark size=1.8pt}] coordinates {(0.63929,0.74591) += (0.02652,0.02535) -= (0.02652,0.02534)};
+\node[font=\footnotesize, anchor=south east, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt] at (axis cs:0.7734,0.8179) {$\gamma=0$, $\bar k=16.2$};
+\node[font=\footnotesize, anchor=south east, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt] at (axis cs:0.7105,0.8032) {$\gamma=0.25$, $\bar k=9.4$};
+\node[font=\footnotesize, anchor=south east, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt] at (axis cs:0.6570,0.7872) {$\gamma=0.5$, $\bar k=4.4$};
+\node[font=\footnotesize, anchor=south east, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt] at (axis cs:0.6353,0.7499) {$\gamma=1$, $\bar k=3.2$};
+\end{axis}
+\begin{axis}[at={(5.25cm,-1.25cm)}, anchor=north, hide axis, width=3cm, height=2cm, xmin=0,xmax=1,ymin=0,ymax=1,
+  legend columns=2, legend style={at={(0.5,1)}, anchor=north, draw=none, row sep=1pt, /tikz/every even column/.append style={column sep=10pt}}]
+\addlegendimage{only marks, mark=*, mark size=2.8pt, mark options={fill=black!45, draw=black}}\addlegendentry{BGWO-selected (mean, 95\% CI)}
+\addlegendimage{only marks, mark=diamond*, mark size=3.2pt, mark options={fill=white, draw=black, line width=1pt}}\addlegendentry{Random, same $k$ (mean)}
+\addlegendimage{only marks, mark=*, mark size=1pt, mark options={fill=black!45, draw=none}}\addlegendentry{Random, single draws}
+\addlegendimage{only marks, mark=square*, mark size=2.3pt, mark options={fill=cMI, draw=black}}\addlegendentry{MI top-$k$, same $k$}
+\end{axis}
+\end{tikzpicture}
+\end{document}

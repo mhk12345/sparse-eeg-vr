@@ -1,0 +1,43 @@
+dataset,condition,participants_scored,participants_total,trials_kept,trials_eligible,share_eligible,participants_lt20,lt20_unit,source,note
+ds003702,"main pipeline (Step 4 rejection; B1-B5, BGWO, GA, BPSO, SFS, all weight configs)",47,47,9820.0,10446,0.9400727551215776,0.0,session,saved,
+ds003702,§9l common set C (A2/A3 on 27 posterior + Step 4),47,47,9267.0,10446,0.8871338311315337,3.0,session,recounted,sub-34 sub-37 sub-48
+ds003702,§9m-B common set CT (Step 4 + A2 on all 59 raw),47,47,9446.0,10446,0.9042695768715298,2.0,session,recounted,sub-37 sub-48
+ds003702,"GA raw (own channels, raw ref)",47,47,9080.0,10446,0.8692322420065096,2.0,session,saved (step6e_survival) / recounted,sub-37 sub-48
+ds003702,"BGWO raw (own channels, raw ref)",47,47,10374.0,10446,0.9931074095347502,0.0,session,saved (step6e_survival) / recounted,
+ds003702,"SFS-transfer raw (own channels, raw ref)",47,47,10311.0,10446,0.9870763928776565,0.0,session,saved (step6l_survival) / recounted,
+ds003702,"native SFS all59 (own channels, raw ref)",47,47,8577.0,10446,0.8210798391728892,1.0,session,recounted,sub-34
+ds003702,"native SFS post27 (own channels, raw ref)",47,47,10346.0,10446,0.9904269576871529,0.0,session,recounted,
+ds003702,"MI top-k all59 (own channels, raw ref)",47,47,8366.0,10446,0.800880719892782,1.0,session,recounted,sub-34
+ds003702,"MI top-k post27 (own channels, raw ref)",47,47,10354.0,10446,0.9911928010721808,0.0,session,recounted,
+ds003702,"pool-all all59 (own channels, raw ref)",47,47,5607.0,10446,0.5367604824813326,8.0,session,recounted,sub-07 sub-20 sub-21 sub-29 sub-34 sub-37 sub-44 sub-48
+ds003702,"pool-all post27 (own channels, raw ref)",47,47,9526.0,10446,0.9119280107218074,2.0,session,recounted,sub-37 sub-48
+ds003702,"layout EPOC14 (own channels, raw ref)",47,47,7699.0,10446,0.7370285276660923,3.0,session,recounted,sub-29 sub-34 sub-44
+ds003702,"layout Unicorn8 (own channels, raw ref)",47,47,9946.0,10446,0.9521347884357649,1.0,session,recounted,sub-48
+ds003702,"layout DSI7 (own channels, raw ref)",47,47,10042.0,10446,0.961324909056098,1.0,session,recounted,sub-48
+ds003702,"§9l reselect k=3 (own channels, raw ref)",47,47,10356.0,10446,0.9913842619184376,0.0,session,recounted,
+ds003702,"§9l reselect k=4 (own channels, raw ref)",47,47,10352.0,10446,0.9910013402259238,0.0,session,recounted,
+ds003702,"§9l transfer k=3 (own channels, raw ref)",47,47,10215.0,10446,0.9778862722573234,1.0,session,recounted,sub-48
+ds003702,"§9l transfer k=4 (own channels, raw ref)",47,47,9763.0,10446,0.9346161210032549,2.0,session,recounted,sub-37 sub-48
+ds003702,random k-subsets all59 (own channels; mean over 100 draws),47,47,9294.6,10446,0.8897759908098795,1.04,session,recounted,trials min 8199 max 10111
+ds003702,random k-subsets post27 (own channels; mean over 100 draws),47,47,10198.43,10446,0.9763000191460847,0.31,session,recounted,trials min 9811 max 10370
+ds003846,"full montage (B1, SFS, random, MI; R1/R3b)",19,19,10255.0,11399,0.8996403193262567,0.0,class,saved (stepR2 survival),
+cisir,"full montage, unrestricted SFS (R1/R3b)",20,20,1314.0,1389,0.9460043196544277,0.0,class,saved (stepR2 survival),scored: P01 P02 P05 P06 P09 P10 P15 P16 P17 P21 P26 P28 P29 P30 P31 P32 P33 P36 P39 P41
+ds003846,transfer (headset),13,19,7546.0,11399,0.6619878936748838,0.0,class,saved (stepR4),acquisition failure (empty subset; SFS picked only the reference): sub-03 sub-12 sub-06 sub-08 sub-04 sub-07
+ds003846,"re-selected SFS, all pool",18,19,10470.0,11399,0.9185016229493815,1.0,class,saved (stepR4),below 20 per class (missing): sub-16
+ds003846,"re-selected SFS, all pool: random k-subsets (mean kept over valid draws)",19,19,10669.080000000002,11399,0.9359663128344593,0.0,class,saved (stepR4),
+ds003846,"re-selected SFS, all pool: MI top-k",19,19,10617.0,11399,0.9313974910079832,0.0,class,saved (stepR4),
+ds003846,"re-selected SFS, all pool: whole pool",16,19,5134.0,11399,0.45039038512150187,3.0,class,saved (stepR4),
+ds003846,"re-selected SFS, posterior pool",19,19,11218.0,11399,0.9841214141591368,0.0,class,saved (stepR4),
+ds003846,"re-selected SFS, posterior pool: random k-subsets (mean kept over valid draws)",19,19,11038.230000000001,11399,0.9683507325203966,0.0,class,saved (stepR4),
+ds003846,"re-selected SFS, posterior pool: MI top-k",19,19,11206.0,11399,0.9830686902359856,0.0,class,saved (stepR4),
+ds003846,"re-selected SFS, posterior pool: whole pool",18,19,9332.0,11399,0.8186683042372138,1.0,class,saved (stepR4),
+cisir,transfer (headset),20,20,1388.0,1389,0.9992800575953924,0.0,class,saved (stepR4),
+cisir,"re-selected SFS, all pool",15,20,954.0,1389,0.6868250539956804,5.0,class,saved (stepR4),below 20 per class (missing): P36 P10 P16 P21 P32
+cisir,"re-selected SFS, all pool: random k-subsets (mean kept over valid draws)",20,20,1213.2,1389,0.8734341252699784,0.0,class,saved (stepR4),
+cisir,"re-selected SFS, all pool: MI top-k",20,20,1389.0,1389,1.0,0.0,class,saved (stepR4),
+cisir,"re-selected SFS, all pool: whole pool",8,20,442.0,1389,0.3182145428365731,12.0,class,saved (stepR4),scored: P01 P06 P15 P17 P26 P28 P29 P30
+cisir,"re-selected SFS, posterior pool",20,20,1388.0,1389,0.9992800575953924,0.0,class,saved (stepR4),
+cisir,"re-selected SFS, posterior pool: random k-subsets (mean kept over valid draws)",20,20,1387.89,1389,0.9992008639308856,0.0,class,saved (stepR4),
+cisir,"re-selected SFS, posterior pool: MI top-k",20,20,1389.0,1389,1.0,0.0,class,saved (stepR4),
+cisir,"re-selected SFS, posterior pool: whole pool",20,20,1371.0,1389,0.9870410367170627,0.0,class,saved (stepR4),
+cisir,"blink-free 2-s segments (C-E 3; B1, SFS)",11,20,1147.0,1743,0.6580608146873207,9.0,class,saved (stepR5 blinkfree),"unit = segments (rest + active), eligible = detected segments; included: P01 P06 P15 P16 P17 P26 P29 P30 P31 P32 P41"

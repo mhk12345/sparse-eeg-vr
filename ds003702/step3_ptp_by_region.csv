@@ -1,0 +1,61 @@
+participant,pipeline,region,window,median_max_ptp_uV,pct_windows_over_150uV
+sub-01,threshold only,frontopolar,encoding,113.6,4.9
+sub-01,threshold only,frontopolar,maintenance,88.1,0.9
+sub-01,threshold only,lateral frontal,encoding,70.6,2.2
+sub-01,threshold only,lateral frontal,maintenance,43.3,0.9
+sub-01,threshold only,central,encoding,24.2,0.0
+sub-01,threshold only,central,maintenance,17.5,0.0
+sub-01,threshold only,parieto-occipital,encoding,47.5,0.0
+sub-01,threshold only,parieto-occipital,maintenance,33.8,0.0
+sub-01,threshold only,hEOG proxy F7-F8,encoding,97.6,10.7
+sub-01,threshold only,hEOG proxy F7-F8,maintenance,43.2,0.9
+sub-01,ICA + threshold,frontopolar,encoding,76.8,0.9
+sub-01,ICA + threshold,frontopolar,maintenance,63.5,0.4
+sub-01,ICA + threshold,lateral frontal,encoding,44.8,1.3
+sub-01,ICA + threshold,lateral frontal,maintenance,38.7,0.4
+sub-01,ICA + threshold,central,encoding,22.4,0.0
+sub-01,ICA + threshold,central,maintenance,16.9,0.0
+sub-01,ICA + threshold,parieto-occipital,encoding,47.2,0.0
+sub-01,ICA + threshold,parieto-occipital,maintenance,33.7,0.0
+sub-01,ICA + threshold,hEOG proxy F7-F8,encoding,28.5,0.0
+sub-01,ICA + threshold,hEOG proxy F7-F8,maintenance,26.0,0.4
+sub-07,threshold only,frontopolar,encoding,153.4,50.6
+sub-07,threshold only,frontopolar,maintenance,72.1,15.9
+sub-07,threshold only,lateral frontal,encoding,106.6,11.9
+sub-07,threshold only,lateral frontal,maintenance,44.1,2.3
+sub-07,threshold only,central,encoding,35.6,0.0
+sub-07,threshold only,central,maintenance,29.1,2.3
+sub-07,threshold only,parieto-occipital,encoding,62.2,0.0
+sub-07,threshold only,parieto-occipital,maintenance,63.2,0.6
+sub-07,threshold only,hEOG proxy F7-F8,encoding,174.6,55.7
+sub-07,threshold only,hEOG proxy F7-F8,maintenance,49.4,2.3
+sub-07,ICA + threshold,frontopolar,encoding,53.3,1.1
+sub-07,ICA + threshold,frontopolar,maintenance,49.8,2.3
+sub-07,ICA + threshold,lateral frontal,encoding,36.5,1.1
+sub-07,ICA + threshold,lateral frontal,maintenance,36.0,2.3
+sub-07,ICA + threshold,central,encoding,26.2,0.0
+sub-07,ICA + threshold,central,maintenance,25.1,2.3
+sub-07,ICA + threshold,parieto-occipital,encoding,62.0,0.0
+sub-07,ICA + threshold,parieto-occipital,maintenance,60.0,1.1
+sub-07,ICA + threshold,hEOG proxy F7-F8,encoding,21.6,0.0
+sub-07,ICA + threshold,hEOG proxy F7-F8,maintenance,22.9,0.0
+sub-37,threshold only,frontopolar,encoding,109.5,28.1
+sub-37,threshold only,frontopolar,maintenance,39.6,9.8
+sub-37,threshold only,lateral frontal,encoding,114.3,23.2
+sub-37,threshold only,lateral frontal,maintenance,40.7,0.4
+sub-37,threshold only,central,encoding,28.9,0.4
+sub-37,threshold only,central,maintenance,19.2,0.4
+sub-37,threshold only,parieto-occipital,encoding,43.4,0.4
+sub-37,threshold only,parieto-occipital,maintenance,40.4,0.4
+sub-37,threshold only,hEOG proxy F7-F8,encoding,190.2,55.4
+sub-37,threshold only,hEOG proxy F7-F8,maintenance,42.6,0.4
+sub-37,ICA + threshold,frontopolar,encoding,24.0,0.9
+sub-37,ICA + threshold,frontopolar,maintenance,22.6,0.9
+sub-37,ICA + threshold,lateral frontal,encoding,33.1,0.4
+sub-37,ICA + threshold,lateral frontal,maintenance,30.3,0.4
+sub-37,ICA + threshold,central,encoding,19.2,0.4
+sub-37,ICA + threshold,central,maintenance,17.1,0.0
+sub-37,ICA + threshold,parieto-occipital,encoding,38.4,0.4
+sub-37,ICA + threshold,parieto-occipital,maintenance,34.1,0.4
+sub-37,ICA + threshold,hEOG proxy F7-F8,encoding,18.6,0.0
+sub-37,ICA + threshold,hEOG proxy F7-F8,maintenance,17.4,0.0

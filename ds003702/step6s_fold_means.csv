@@ -1,0 +1,1110 @@
+dataset,family,contrast,fold,n,diff_mean
+ds003702,1 search vs random/MI (main),BGWO default − random at k,0,5,0.05271286032918252
+ds003702,1 search vs random/MI (main),BGWO default − random at k,1,5,0.05069066955716515
+ds003702,1 search vs random/MI (main),BGWO default − random at k,2,5,0.05632787732633586
+ds003702,1 search vs random/MI (main),BGWO default − random at k,3,5,0.045303429554816234
+ds003702,1 search vs random/MI (main),BGWO default − random at k,4,5,0.04499731238926308
+ds003702,1 search vs random/MI (main),BGWO default − random at k,5,5,0.05603060484035294
+ds003702,1 search vs random/MI (main),BGWO default − random at k,6,5,0.0532720329488753
+ds003702,1 search vs random/MI (main),BGWO default − random at k,7,4,0.09317424152001147
+ds003702,1 search vs random/MI (main),BGWO default − random at k,8,4,0.06104351590077248
+ds003702,1 search vs random/MI (main),BGWO default − random at k,9,4,0.07149723831149388
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,0,5,0.02485402361234772
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,1,5,0.05075195014694256
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,2,5,0.02687528745544441
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,3,5,-0.009232402778504966
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,4,5,0.006349761356487816
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,5,5,0.04238976506306413
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,6,5,0.03781825824538976
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,7,4,0.021271890211242844
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,8,4,0.0333425174435282
+ds003702,1 search vs random/MI (main),BGWO default − MI top-k,9,4,-0.007789880742239852
+ds003702,1 search vs random/MI (main),GA default − random at k,0,5,0.05217157632646674
+ds003702,1 search vs random/MI (main),GA default − random at k,1,5,0.03589441032861207
+ds003702,1 search vs random/MI (main),GA default − random at k,2,5,0.034256603262208654
+ds003702,1 search vs random/MI (main),GA default − random at k,3,5,0.05943516832048561
+ds003702,1 search vs random/MI (main),GA default − random at k,4,5,0.028139430343219595
+ds003702,1 search vs random/MI (main),GA default − random at k,5,5,0.014760534720948714
+ds003702,1 search vs random/MI (main),GA default − random at k,6,5,0.03750530226135398
+ds003702,1 search vs random/MI (main),GA default − random at k,7,4,0.024086529705990956
+ds003702,1 search vs random/MI (main),GA default − random at k,8,4,0.05530960917637617
+ds003702,1 search vs random/MI (main),GA default − random at k,9,4,0.01001152129257507
+ds003702,1 search vs random/MI (main),GA default − MI top-k,0,5,0.02431273960963194
+ds003702,1 search vs random/MI (main),GA default − MI top-k,1,5,0.04102109930876108
+ds003702,1 search vs random/MI (main),GA default − MI top-k,2,5,0.020655593472297507
+ds003702,1 search vs random/MI (main),GA default − MI top-k,3,5,0.00489933598716441
+ds003702,1 search vs random/MI (main),GA default − MI top-k,4,5,0.00196031649843309
+ds003702,1 search vs random/MI (main),GA default − MI top-k,5,5,0.008125662224667351
+ds003702,1 search vs random/MI (main),GA default − MI top-k,6,5,0.030815419296499936
+ds003702,1 search vs random/MI (main),GA default − MI top-k,7,4,-0.007250301267545112
+ds003702,1 search vs random/MI (main),GA default − MI top-k,8,4,0.03599252921928886
+ds003702,1 search vs random/MI (main),GA default − MI top-k,9,4,-0.030621654232223766
+ds003702,1 search vs random/MI (main),SFS default − random at k,0,5,0.0730882830127697
+ds003702,1 search vs random/MI (main),SFS default − random at k,1,5,0.05477785159369038
+ds003702,1 search vs random/MI (main),SFS default − random at k,2,5,0.06949424596330427
+ds003702,1 search vs random/MI (main),SFS default − random at k,3,5,0.04252679212277044
+ds003702,1 search vs random/MI (main),SFS default − random at k,4,5,0.07461258065400445
+ds003702,1 search vs random/MI (main),SFS default − random at k,5,5,0.05606872898710191
+ds003702,1 search vs random/MI (main),SFS default − random at k,6,5,0.0532720329488753
+ds003702,1 search vs random/MI (main),SFS default − random at k,7,4,0.06962802592317643
+ds003702,1 search vs random/MI (main),SFS default − random at k,8,4,0.060515720094319686
+ds003702,1 search vs random/MI (main),SFS default − random at k,9,4,0.09652034950314925
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,0,5,0.023729667483829587
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,1,5,0.040251363213193246
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,2,5,0.03979676900080491
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,3,5,0.0007576784443091178
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,4,5,0.018488202007260313
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,5,5,0.03417297053609629
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,6,5,0.03781825824538976
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,7,4,-0.0022743253855921908
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,8,4,0.04900503834331865
+ds003702,1 search vs random/MI (main),SFS default − MI top-k,9,4,0.020907900656757322
+ds003702,1 search vs random/MI (main),BPSO default − random at k,0,5,0.0028797436354803807
+ds003702,1 search vs random/MI (main),BPSO default − random at k,1,5,0.020459575814991672
+ds003702,1 search vs random/MI (main),BPSO default − random at k,2,5,0.00874570479968464
+ds003702,1 search vs random/MI (main),BPSO default − random at k,3,5,0.0072747024953571104
+ds003702,1 search vs random/MI (main),BPSO default − random at k,4,5,-0.0016707994701940843
+ds003702,1 search vs random/MI (main),BPSO default − random at k,5,5,0.010487450969904421
+ds003702,1 search vs random/MI (main),BPSO default − random at k,6,5,0.02619219102939361
+ds003702,1 search vs random/MI (main),BPSO default − random at k,7,4,0.007241600366142742
+ds003702,1 search vs random/MI (main),BPSO default − random at k,8,4,0.03482533667151025
+ds003702,1 search vs random/MI (main),BPSO default − random at k,9,4,0.004876063121550173
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,0,5,-0.002198262106003468
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,1,5,0.017101598314059108
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,2,5,0.015136500271029418
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,3,5,-0.022509228400013615
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,4,5,-0.012446072914682738
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,5,5,0.013974799804388982
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,6,5,0.024659294357328054
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,7,4,0.010053624402279193
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,8,4,0.01826476738284702
+ds003702,1 search vs random/MI (main),BPSO default − MI top-k,9,4,-0.016059039326115326
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,0,5,0.005703654108390488
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,1,5,0.06270774331003852
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,2,5,0.037239010462388866
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,3,5,0.0461918344839066
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,4,5,0.04712051381916922
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,5,5,0.054890136910733765
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,6,5,0.07685343944291889
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,7,4,0.07954069328515467
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,8,4,0.05206489224037983
+ds003702,1 search vs random/MI (native),native SFS all59 − random at k,9,4,0.07332924219566342
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,0,5,0.08247649674609933
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,1,5,0.04649373113479951
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,2,5,0.08638696872186342
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,3,5,0.06859047788879676
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,4,5,0.07827257884562897
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,5,5,0.041817679830825474
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,6,5,0.05255115298341757
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,7,4,0.103057577727478
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,8,4,0.09183294832465858
+ds003702,1 search vs random/MI (native),native SFS all59 − MI top-k,9,4,0.050743757930291594
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,0,5,0.016394888342603144
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,1,5,0.029313589122915883
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,2,5,0.035727497372489016
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,3,5,0.029581050322614134
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,4,5,0.024351738355061592
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,5,5,0.02590475601712252
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,6,5,0.04310752834963012
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,7,4,0.03502723522284518
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,8,4,0.03275388807042054
+ds003702,1 search vs random/MI (native),native SFS post27 − random at k,9,4,0.008951181595870605
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,0,5,0.010494074311338863
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,1,5,0.035267857142857115
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,2,5,0.015532567083735516
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,3,5,0.006215331259350032
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,4,5,0.014970931403996857
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,5,5,0.011607142857142882
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,6,5,0.016104242528968183
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,7,4,0.016992569333991264
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,8,4,0.038256327089047665
+ds003702,1 search vs random/MI (native),native SFS post27 − MI top-k,9,4,-0.007284493113388857
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,0,5,0.05437955516874826
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,1,5,0.027969805067045606
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,2,5,0.04206764345519953
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,3,5,0.04073910452367522
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,4,5,0.028460141550385676
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,5,5,0.022211688842203547
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,6,5,0.0847078204800817
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,7,4,0.04554395698849062
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,8,4,0.018475509476428703
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − random at k,9,4,0.028128556425539075
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,0,5,0.029552380431435578
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,1,5,0.010606282010395795
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,2,5,0.0020072584366306323
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,3,5,0.003637076016108276
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,4,5,0.03141008399170102
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,5,5,0.016060985797827953
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,6,5,0.047018823872756445
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,7,4,0.006461533273540487
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,8,4,0.005096714169517208
+ds003702,1 search vs random/MI (§9l),§9l reselect k=3 − MI top-k,9,4,0.06119578272082052
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,0,5,-0.011820797669721527
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,1,5,0.013545855173672261
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,2,5,-0.022688035283102526
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,3,5,0.007579185150520562
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,4,5,0.007670637071827624
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,5,5,0.012274468339967527
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,6,5,-0.0016302796220633686
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,7,4,-0.013103365674380058
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,8,4,0.009972838137472323
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − random at k,9,4,0.027955136920818136
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,0,5,-0.03664797240703421
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,1,5,-0.003817667882977549
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,2,5,-0.06274842030167142
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,3,5,-0.02952284335704638
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,4,5,0.010620579513142969
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,5,5,0.006123765295591932
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,6,5,-0.03931927622938862
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,7,4,-0.05218578938933019
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,8,4,-0.003405957169439172
+ds003702,1 search vs random/MI (§9l),§9l transfer k=3 − MI top-k,9,4,0.06102236321609958
+ds003702,§9l primary,§9l reselect − transfer k=3,0,5,0.06620035283846978
+ds003702,§9l primary,§9l reselect − transfer k=3,1,5,0.014423949893373344
+ds003702,§9l primary,§9l reselect − transfer k=3,2,5,0.06475567873830206
+ds003702,§9l primary,§9l reselect − transfer k=3,3,5,0.033159919373154656
+ds003702,§9l primary,§9l reselect − transfer k=3,4,5,0.02078950447855805
+ds003702,§9l primary,§9l reselect − transfer k=3,5,5,0.009937220502236022
+ds003702,§9l primary,§9l reselect − transfer k=3,6,5,0.08633810010214507
+ds003702,§9l primary,§9l reselect − transfer k=3,7,4,0.05864732266287068
+ds003702,§9l primary,§9l reselect − transfer k=3,8,4,0.00850267133895638
+ds003702,§9l primary,§9l reselect − transfer k=3,9,4,0.0001734195047209397
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,0,5,0.03572014773683927
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,1,5,0.028636764872688313
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,2,5,0.03855670781012717
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,3,5,0.036045244765299286
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,4,5,0.02603572931343301
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,5,5,0.01722007991793213
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,6,5,0.0803569112067708
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,7,4,0.04872520195289881
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,8,4,0.022988497086318505
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − random at k,9,4,0.02708160847819885
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,0,5,0.026102601735972987
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,1,5,0.026667960143432513
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,2,5,0.014739971351518477
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,3,5,0.010838818962632968
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,4,5,0.0397724639766607
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,5,5,0.020289234114698518
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,6,5,0.039869491463592574
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,7,4,0.026599391865418348
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,8,4,0.02600321452049606
+ds003702,1 search vs random/MI (§9l),§9l reselect k=4 − MI top-k,9,4,0.01190930906926907
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,0,5,-0.014363684328163396
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,1,5,-0.007834902160778845
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,2,5,-0.022623003733934156
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,3,5,0.001166395666810738
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,4,5,0.009604317138767948
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,5,5,0.006905076723671933
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,6,5,-0.02130176017802423
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,7,4,-0.031124326605339092
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,8,4,0.010175401675784679
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − random at k,9,4,0.021641417312657035
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,0,5,-0.023981230329029678
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,1,5,-0.009803706890034647
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,2,5,-0.04643974019254284
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,3,5,-0.024040030135855584
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,4,5,0.023341051801995638
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,5,5,0.00997423092043832
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,6,5,-0.061789179921202454
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,7,4,-0.053250136692819555
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,8,4,0.013190119109962234
+ds003702,1 search vs random/MI (§9l),§9l transfer k=4 − MI top-k,9,4,0.006469117903727256
+ds003702,§9l primary,§9l reselect − transfer k=4,0,5,0.050083832065002665
+ds003702,§9l primary,§9l reselect − transfer k=4,1,5,0.03647166703346716
+ds003702,§9l primary,§9l reselect − transfer k=4,2,5,0.06117971154406132
+ds003702,§9l primary,§9l reselect − transfer k=4,3,5,0.034878849098488554
+ds003702,§9l primary,§9l reselect − transfer k=4,4,5,0.01643141217466506
+ds003702,§9l primary,§9l reselect − transfer k=4,5,5,0.010315003194260198
+ds003702,§9l primary,§9l reselect − transfer k=4,6,5,0.10165867138479504
+ds003702,§9l primary,§9l reselect − transfer k=4,7,4,0.0798495285582379
+ds003702,§9l primary,§9l reselect − transfer k=4,8,4,0.012813095410533826
+ds003702,§9l primary,§9l reselect − transfer k=4,9,4,0.005440191165541813
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,0,5,0.010187815329324779
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,1,5,0.027564214463532365
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,2,5,0.002351488197900764
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,3,5,0.020088415006148663
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,4,5,-0.011304821637781303
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,5,5,0.019540161379057407
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,6,5,0.0
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,7,4,0.023546215596835035
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,8,4,0.011864873583167346
+ds003702,2 metaheuristics vs SFS (main),BGWO default − SFS default,9,4,0.008022241396372282
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,0,5,0.009646531326608998
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,1,5,0.03650280908279442
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,2,5,-0.0036756106374940646
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,3,5,0.03422015377181804
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,4,5,0.006156871317185231
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,5,5,0.02941887238421259
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,6,5,0.021950195376335534
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,7,4,-0.006233282591364436
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,8,4,0.02396434751908319
+ds003702,2 metaheuristics vs SFS (main),GA default − SFS default,9,4,-0.012260023266858128
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,0,5,0.025672967663117507
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,1,5,0.061020994937726544
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,2,5,0.00023237692800472942
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,3,5,0.02886215609997227
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,4,5,0.0017883936146267931
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,5,5,0.05407544521873788
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,6,5,0.05136513767131749
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,7,4,0.020728071515640212
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,8,4,0.0477174495799724
+ds003702,2 metaheuristics vs SFS (main),BPSO default − SFS default,9,4,-0.0024871779831590057
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,0,5,-0.019461338236310532
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,1,5,0.0
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,2,5,0.0
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,3,5,0.0
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,4,5,0.0
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,5,5,0.0
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,6,5,-0.027134500083525182
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,7,4,-0.018722201698707447
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,8,4,-0.009439064152552662
+ds003702,3 CPz removal,BGWO: main CPz dropped − main,9,4,0.006849025459014058
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,0,5,0.014129360742845787
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,1,5,-0.012814420161778473
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,2,5,0.018972594045249445
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,3,5,-0.0014036807443606803
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,4,5,0.0023600010965482143
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,5,5,-0.017144219797461148
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,6,5,-0.004644816999321066
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,7,4,-0.033965011093645775
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,8,4,-0.027316021110056293
+ds003702,3 CPz removal,BGWO: raw reference − main CPz dropped,9,4,-0.03635522959779605
+ds003702,3 CPz removal,BGWO: raw reference − main,0,5,-0.0053319774934647455
+ds003702,3 CPz removal,BGWO: raw reference − main,1,5,-0.012814420161778473
+ds003702,3 CPz removal,BGWO: raw reference − main,2,5,0.018972594045249445
+ds003702,3 CPz removal,BGWO: raw reference − main,3,5,-0.0014036807443606803
+ds003702,3 CPz removal,BGWO: raw reference − main,4,5,0.0023600010965482143
+ds003702,3 CPz removal,BGWO: raw reference − main,5,5,-0.017144219797461148
+ds003702,3 CPz removal,BGWO: raw reference − main,6,5,-0.031779317082846245
+ds003702,3 CPz removal,BGWO: raw reference − main,7,4,-0.05268721279235322
+ds003702,3 CPz removal,BGWO: raw reference − main,8,4,-0.036755085262608955
+ds003702,3 CPz removal,BGWO: raw reference − main,9,4,-0.029506204138781994
+ds003702,3 CPz removal,GA: main CPz dropped − main,0,5,0.0005196403670320926
+ds003702,3 CPz removal,GA: main CPz dropped − main,1,5,-0.0024219673339218152
+ds003702,3 CPz removal,GA: main CPz dropped − main,2,5,-0.01442505831239016
+ds003702,3 CPz removal,GA: main CPz dropped − main,3,5,0.0
+ds003702,3 CPz removal,GA: main CPz dropped − main,4,5,-0.010325735408695058
+ds003702,3 CPz removal,GA: main CPz dropped − main,5,5,-0.0013907100067241274
+ds003702,3 CPz removal,GA: main CPz dropped − main,6,5,-0.011892422267091862
+ds003702,3 CPz removal,GA: main CPz dropped − main,7,4,-0.008742714266870039
+ds003702,3 CPz removal,GA: main CPz dropped − main,8,4,0.0
+ds003702,3 CPz removal,GA: main CPz dropped − main,9,4,0.0005232867548800313
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,0,5,0.013793070001945785
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,1,5,0.022864598433157468
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,2,5,0.055125908592785454
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,3,5,-0.009446098648881152
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,4,5,-0.005169906969266091
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,5,5,0.059324126439766256
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,6,5,-0.05618263511108847
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,7,4,0.07106420074190137
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,8,4,0.006837745211394103
+ds003702,3 CPz removal,GA: raw reference − main CPz dropped,9,4,0.05895787465093558
+ds003702,3 CPz removal,GA: raw reference − main,0,5,0.014312710368977877
+ds003702,3 CPz removal,GA: raw reference − main,1,5,0.020442631099235654
+ds003702,3 CPz removal,GA: raw reference − main,2,5,0.040700850280395294
+ds003702,3 CPz removal,GA: raw reference − main,3,5,-0.009446098648881152
+ds003702,3 CPz removal,GA: raw reference − main,4,5,-0.015495642377961149
+ds003702,3 CPz removal,GA: raw reference − main,5,5,0.05793341643304213
+ds003702,3 CPz removal,GA: raw reference − main,6,5,-0.06807505737818034
+ds003702,3 CPz removal,GA: raw reference − main,7,4,0.06232148647503133
+ds003702,3 CPz removal,GA: raw reference − main,8,4,0.006837745211394103
+ds003702,3 CPz removal,GA: raw reference − main,9,4,0.05948116140581561
+ds003702,3 CPz removal,SFS: main CPz dropped − main,0,5,-0.01245772147756059
+ds003702,3 CPz removal,SFS: main CPz dropped − main,1,5,-0.028300848530264246
+ds003702,3 CPz removal,SFS: main CPz dropped − main,2,5,-0.02245304209990311
+ds003702,3 CPz removal,SFS: main CPz dropped − main,3,5,0.0
+ds003702,3 CPz removal,SFS: main CPz dropped − main,4,5,-0.01952600694865274
+ds003702,3 CPz removal,SFS: main CPz dropped − main,5,5,-0.01461387207857041
+ds003702,3 CPz removal,SFS: main CPz dropped − main,6,5,-0.027134500083525182
+ds003702,3 CPz removal,SFS: main CPz dropped − main,7,4,-0.01502312686620133
+ds003702,3 CPz removal,SFS: main CPz dropped − main,8,4,-0.004215742804715289
+ds003702,3 CPz removal,SFS: main CPz dropped − main,9,4,-0.0002497034703386747
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,0,5,0.0034742735991348584
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,1,5,0.014219686575198787
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,2,5,-0.007799336061972783
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,3,5,-0.006152122695551698
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,4,5,-0.007155313024673227
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,5,5,-0.015065165454286133
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,6,5,-0.004644816999321066
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,7,4,-0.030972205223538912
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,8,4,-0.013978040303297717
+ds003702,3 CPz removal,SFS: raw reference − main CPz dropped,9,4,-0.005041213948560469
+ds003702,3 CPz removal,SFS: raw reference − main,0,5,-0.008983447878425732
+ds003702,3 CPz removal,SFS: raw reference − main,1,5,-0.014081161955065457
+ds003702,3 CPz removal,SFS: raw reference − main,2,5,-0.03025237816187589
+ds003702,3 CPz removal,SFS: raw reference − main,3,5,-0.006152122695551698
+ds003702,3 CPz removal,SFS: raw reference − main,4,5,-0.026681319973325967
+ds003702,3 CPz removal,SFS: raw reference − main,5,5,-0.029679037532856545
+ds003702,3 CPz removal,SFS: raw reference − main,6,5,-0.031779317082846245
+ds003702,3 CPz removal,SFS: raw reference − main,7,4,-0.04599533208974024
+ds003702,3 CPz removal,SFS: raw reference − main,8,4,-0.018193783108013006
+ds003702,3 CPz removal,SFS: raw reference − main,9,4,-0.005290917418899144
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,0,5,-0.22473374439461882
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,1,5,-0.20178571428571423
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,2,5,-0.2596578331016285
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,3,5,-0.15947737882666005
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,4,5,-0.20111276055782784
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,5,5,-0.17616436925647455
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,6,5,-0.19780793772547967
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,7,4,-0.20721255423238574
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,8,4,-0.15153673540622067
+ds003702,6 Table 6 rows (ds003702),post27(b) − post27,9,4,-0.16327924807815505
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,0,5,-0.1573484956739616
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,1,5,-0.2079827216386724
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,2,5,-0.21920388057176404
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,3,5,-0.18346034329410288
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,4,5,-0.245475510510893
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,5,5,-0.2547915968348374
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,6,5,-0.26094197504110483
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,7,4,-0.25089151783032837
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,8,4,-0.19038452680198334
+ds003702,6 Table 6 rows (ds003702),all59(b) − all59,9,4,-0.22534974365056198
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),0,5,-0.05218609865470856
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),1,5,-0.025626647243454138
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),2,5,0.00463865472427114
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),3,5,0.0009047599722883382
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),4,5,-0.028689919859639135
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),5,5,-0.0055137844611529594
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),6,5,-0.002572096559414394
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),7,4,-0.017435621507399537
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),8,4,-0.010010975544063772
+ds003702,6 Table 6 rows (ds003702),post27(b) − SFS-transfer(b),9,4,-0.04165749119154391
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),0,5,-0.08089467235368834
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),1,5,-0.03835622296763479
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),2,5,-0.04933496876942434
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),3,5,-0.00494902255486529
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),4,5,-0.01751469606274374
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),5,5,-0.02023563846244204
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),6,5,-0.00041665964237955764
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),7,4,-0.011979453186523825
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),8,4,0.009344439930859344
+ds003702,6 Table 6 rows (ds003702),post27(b) − GA(b),9,4,-0.0147939294647772
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),0,5,-0.04147181294042281
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),1,5,-0.03870684807186586
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),2,5,0.00016389985920604034
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),3,5,-0.005733984262901459
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),4,5,-0.012433012615187533
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),5,5,-0.0013706140350877472
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),6,5,-0.002572096559414394
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),7,4,-0.03910156363504089
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),8,4,-0.004988654115492319
+ds003702,6 Table 6 rows (ds003702),post27(b) − BGWO(b),9,4,-0.03497357463164641
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),0,5,0.04576193145419605
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),1,5,0.055600033566470364
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),2,5,0.0851068074753611
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),3,5,0.0367821253199452
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),4,5,0.021823037893631315
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),5,5,0.04020467836257313
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),6,5,0.050307637926006364
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),7,4,0.06984859479579211
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),8,4,0.03494093843358545
+ds003702,6 Table 6 rows (ds003702),post27 − SFS-transfer raw (re-selection − transfer),9,4,-0.013002482383087738
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,0,5,0.009712371886345217
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,1,5,0.015352128251172626
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,2,5,0.00040320759210887847
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,3,5,0.02332880035787699
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,4,5,0.012102582082402714
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,5,5,-0.005412604173034219
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,6,5,0.03311320206561452
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,7,4,-0.03025449275843739
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,8,4,0.012660649558824094
+ds003702,4 layouts vs selected (M),EPOC14 M − BGWO default,9,4,-0.005306678269192094
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,0,5,0.010253655889060997
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,1,5,0.006413533631910573
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,2,5,0.006430306427503707
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,3,5,0.009197061592207612
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,4,5,-0.005359110872563822
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,5,5,-0.015291315178189402
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,6,5,0.011163006689278988
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,7,4,-0.0004749945702379188
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,8,4,0.0005611756229082498
+ds003702,4 layouts vs selected (M),EPOC14 M − GA default,9,4,0.014975586394038315
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,0,5,0.019900187215669995
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,1,5,0.04291634271470499
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,2,5,0.0027546957900096425
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,3,5,0.04341721536402565
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,4,5,0.0007977604446214092
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,5,5,0.014127557206023189
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,6,5,0.03311320206561452
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,7,4,-0.006708277161602355
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,8,4,0.02452552314199144
+ds003702,4 layouts vs selected (M),EPOC14 M − SFS default,9,4,0.0027155631271801872
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,0,5,0.016389968436576363
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,1,5,0.014321882473683645
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,2,5,0.010938318529377877
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,3,5,0.01571477696563215
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,4,5,0.0036692416792192483
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,5,5,-0.01212315404873976
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,6,5,0.015827255134983974
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,7,4,-0.01392099533728211
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,8,4,0.018233499556715743
+ds003702,4 layouts vs selected (M),EPOC14 M − random at size,9,4,0.019758471467187483
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,0,5,0.011255452834254198
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,1,5,0.014882043212799578
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,2,5,0.017658819133034333
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,3,5,-0.0006355628883613296
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,4,5,-0.00942072678059227
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,5,5,-0.013428706420522851
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,6,5,0.01798104613496223
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,7,4,-0.015360178744053044
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,8,4,0.004958353077941291
+ds003702,4 layouts vs selected (M),EPOC14 M − MI at size,9,4,-0.017924636433939656
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,0,5,0.0435277069997253
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,1,5,0.07703442891934302
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,2,5,0.08528333942760605
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,3,5,0.055889851549690464
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,4,5,0.04957453622465522
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,5,5,0.010694374121222627
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,6,5,0.1727470907604184
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,7,4,0.04846998513014314
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,8,4,0.018167164556453563
+ds003702,4 layouts vs selected (R),EPOC14 R − GA raw,9,4,0.004819384391573117
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,0,5,0.06263111085945214
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,1,5,0.1192300747996192
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,2,5,0.10098449682735706
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,3,5,0.06197917241083937
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,4,5,0.04918058570511239
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,5,5,0.09565072135688109
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,6,5,0.15840154584141983
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,7,4,0.13369918620932822
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,8,4,0.07385946896637247
+ds003702,4 layouts vs selected (R),EPOC14 R − BGWO raw,9,4,0.07352448527294031
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,0,5,0.07647039657373791
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,1,5,0.14806103105643856
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,2,5,0.15256095723238317
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,3,5,0.08681602936817905
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,4,5,0.06691708513720526
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,5,5,0.1277257004713339
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,6,5,0.15840154584141983
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,7,4,0.15055352110355028
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,8,4,0.06716304039494386
+ds003702,4 layouts vs selected (R),EPOC14 R − SFS-transfer raw,9,4,0.05733143994942974
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,0,5,0.03070846511954186
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,1,5,0.0924609974899682
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,2,5,0.06745414975702206
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,3,5,0.050033904048233845
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,4,5,0.04509404724357395
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,5,5,0.08752102210876075
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,6,5,0.10809390791541347
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,7,4,0.08070492630775816
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,8,4,0.03222210196135841
+ds003702,4 layouts vs selected (R),EPOC14 R − post27 native SFS,9,4,0.07033392233251748
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),0,5,0.02164150481200928
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),1,5,0.03957454569151784
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),2,5,0.017216440076845883
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),3,5,0.01885574115505455
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),4,5,0.007658175871014616
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),5,5,-0.020314431194761208
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),6,5,0.019684729818244227
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),7,4,-0.010173335294887606
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),8,4,0.0007775556860549204
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − GA(b),9,4,0.02818749235610174
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),0,5,0.061064364225274816
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),1,5,0.03922392058728676
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),2,5,0.06671530870547626
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),3,5,0.018070779447018383
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),4,5,0.012739859318570823
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),5,5,-0.0014494067674069133
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),6,5,0.017529292901209394
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),7,4,-0.03729544574340467
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),8,4,-0.013555538360296743
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − BGWO(b),9,4,0.008007847189232531
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),0,5,0.05035007851098907
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),1,5,0.05230412141569849
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),2,5,0.07119006357054136
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),3,5,0.02470952368220818
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),4,5,-0.0035170479258807784
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),5,5,-0.005592577193472126
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),6,5,0.017529292901209394
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),7,4,-0.015629503615763318
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),8,4,-0.018577859788868195
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − SFS-transfer(b),9,4,0.0013239306293350295
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),0,5,0.10253617716569763
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),1,5,0.07793076865915263
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),2,5,0.06655140884627023
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),3,5,0.02380476370991984
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),4,5,0.025172871933758355
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),5,5,-7.879273231916616e-05
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),6,5,0.020101389460623786
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),7,4,0.0018061178916362192
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),8,4,-0.008566884244804424
+ds003702,4 layouts vs selected (R(b)),EPOC14 R(b) − post27(b),9,4,0.04298142182087894
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,0,5,0.013484831160330567
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,1,5,0.0008541057103340632
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,2,5,-0.00752949498184925
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,3,5,0.01767161074855226
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,4,5,0.02533317029393265
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,5,5,-0.0036252215905617337
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,6,5,0.03093916369486429
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,7,4,-0.005932803806019071
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,8,4,-0.005410740826431143
+ds003702,4 layouts vs selected (M),Unicorn8 M − BGWO default,9,4,-0.002226388761276704
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,0,5,0.01402611516304635
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,1,5,-0.00808448890892799
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,2,5,-0.001502396146454421
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,3,5,0.0035398719828828805
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,4,5,0.007871477338966116
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,5,5,-0.013503932595716917
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,6,5,0.008988968318528755
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,7,4,0.0238466943821804
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,8,4,-0.017510214762346987
+ds003702,4 layouts vs selected (M),Unicorn8 M − GA default,9,4,0.018055875901953705
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,0,5,0.023672646489655346
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,1,5,0.02841832017386643
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,2,5,-0.005178006783948486
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,3,5,0.03776002575470092
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,4,5,0.014028348656151346
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,5,5,0.015914939788495674
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,6,5,0.03093916369486429
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,7,4,0.017613411790815964
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,8,4,0.006454132756736203
+ds003702,4 layouts vs selected (M),Unicorn8 M − SFS default,9,4,0.0057958526350955775
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,0,5,0.04890847557455489
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,1,5,0.026211538613657014
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,2,5,0.02709655043200445
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,3,5,0.04056154824305047
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,4,5,0.03466857493463997
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,5,5,0.014793633473928702
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,6,5,0.03622328169599729
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,7,4,0.033432647193146564
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,8,4,0.025781697032399048
+ds003702,4 layouts vs selected (M),Unicorn8 M − random at size,9,4,0.05032187477975639
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,0,5,0.015388307354872288
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,1,5,0.03293661039983309
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,2,5,0.012366056029172668
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,3,5,-0.010859081060737496
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,4,5,0.016448857569933816
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,5,5,0.01228370723556862
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,6,5,0.03665807507099637
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,7,4,0.01110639517306189
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,8,4,-0.0018966771490598888
+ds003702,4 layouts vs selected (M),Unicorn8 M − MI at size,9,4,-0.01029383873857323
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,0,5,0.055583828248040715
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,1,5,-0.007067497991309369
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,2,5,0.05230437606842862
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,3,5,0.03721935456636061
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,4,5,0.04025950336599613
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,5,5,-0.031202170126218155
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,6,5,0.1088107052070321
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,7,4,0.04542014166937966
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,8,4,0.0017258067128293475
+ds003702,4 layouts vs selected (R),Unicorn8 R − GA raw,9,4,-0.005556978684057773
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,0,5,0.07468723210776755
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,1,5,0.03512814788896681
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,2,5,0.06800553346817964
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,3,5,0.04330867542750951
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,4,5,0.0398655528464533
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,5,5,0.053754177109440304
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,6,5,0.09446516028803353
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,7,4,0.13064934274856474
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,8,4,0.05741811112274825
+ds003702,4 layouts vs selected (R),Unicorn8 R − BGWO raw,9,4,0.06314812219730942
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,0,5,0.08852651782205331
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,1,5,0.06395910414578616
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,2,5,0.11958199387320574
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,3,5,0.06814553238484919
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,4,5,0.05760205227854618
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,5,5,0.08582915622389312
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,6,5,0.09446516028803353
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,7,4,0.1475036776427868
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,8,4,0.05072168255131965
+ds003702,4 layouts vs selected (R),Unicorn8 R − SFS-transfer raw,9,4,0.04695507687379885
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,0,5,0.04276458636785727
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,1,5,0.008359070579315796
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,2,5,0.03447518639784464
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,3,5,0.031363407064903995
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,4,5,0.03577901438491486
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,5,5,0.04562447786131998
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,6,5,0.04415752236202717
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,7,4,0.07765508284699468
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,8,4,0.015780744117734197
+ds003702,4 layouts vs selected (R),Unicorn8 R − post27 native SFS,9,4,0.05995755925688659
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),0,5,-0.009509057504112883
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),1,5,-0.006342554065672412
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),2,5,-0.012491251817075078
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),3,5,0.006295729522615634
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),4,5,0.014661915719415197
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),5,5,-0.010552576641222278
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),6,5,0.017507250114163164
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),7,4,0.04069986413293117
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),8,4,-0.010346049055170475
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − GA(b),9,4,-0.06576786444235563
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),0,5,0.02991380190915265
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),1,5,-0.006693179169903485
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),2,5,0.0370076168115553
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),3,5,0.005510767814579464
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),4,5,0.019743599166971403
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),5,5,0.008312447786132016
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),6,5,0.015351813197128328
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),7,4,0.013577753684414107
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),8,4,-0.02467914310152214
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − BGWO(b),9,4,-0.08594750960922484
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),0,5,0.019199516194866907
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),1,5,0.006387021658508241
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),2,5,0.0414823716766204
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),3,5,0.012149512049769263
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),4,5,0.0034866919225198024
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),5,5,0.0041692773600668035
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),6,5,0.015351813197128328
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),7,4,0.035243695812055456
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),8,4,-0.02970146453009359
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − SFS-transfer(b),9,4,-0.09263142616912234
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),0,5,0.07138561484957547
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),1,5,0.032013668901962375
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),2,5,0.03684371695234926
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),3,5,0.011244752077480925
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),4,5,0.032176611782158936
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),5,5,0.009683061821219762
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),6,5,0.017923909756542723
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),7,4,0.052679317319454994
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),8,4,-0.01969048898602982
+ds003702,4 layouts vs selected (R(b)),Unicorn8 R(b) − post27(b),9,4,-0.05097393497757843
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,0,5,-0.07660316884373494
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,1,5,-0.03101779151924471
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,2,5,-0.07830602506611477
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,3,5,-0.0717394488909839
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,4,5,-0.026101260453278364
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,5,5,-0.0490035938423294
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,6,5,-0.038890059048684256
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,7,4,-0.07344525606606553
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,8,4,-0.069502589083411
+ds003702,4 layouts vs selected (M),DSI7 M − BGWO default,9,4,-0.11174102027501939
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,0,5,-0.07606188484101917
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,1,5,-0.03995638613850676
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,2,5,-0.07227892623071994
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,3,5,-0.08587118765665328
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,4,5,-0.0435629534082449
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,5,5,-0.05888230484748458
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,6,5,-0.060840254425019794
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,7,4,-0.04366575787786606
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,8,4,-0.08160206301932685
+ds003702,4 layouts vs selected (M),DSI7 M − GA default,9,4,-0.09145875561178898
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,0,5,-0.06641535351441016
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,1,5,-0.0034535770557123425
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,2,5,-0.075954536868214
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,3,5,-0.05165103388483523
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,4,5,-0.03740608209105967
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,5,5,-0.029463432463271988
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,6,5,-0.038890059048684256
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,7,4,-0.04989904046923049
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,8,4,-0.05763771550024366
+ds003702,4 layouts vs selected (M),DSI7 M − SFS default,9,4,-0.10371877887864711
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,0,5,-0.02990202822057708
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,1,5,-0.0005361531411317788
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,2,5,-0.0364280927125938
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,3,5,-0.044131998853667476
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,4,5,-0.005598691875732209
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,5,5,-0.02649681329849012
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,6,5,-0.028530991934370985
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,7,4,-0.03503792518148957
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,8,4,-0.03314701922507626
+ds003702,4 layouts vs selected (M),DSI7 M − random at size,9,4,-0.05056384618145904
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,0,5,-0.06845306192143039
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,1,5,0.0003902057062801667
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,2,5,-0.05162333275842244
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,3,5,-0.09007298266362689
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,4,5,-0.04160263690981181
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,5,5,-0.02921232196344521
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,6,5,-0.030024835128519854
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,7,4,-0.05091605914541117
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,8,4,-0.04560953380003799
+ds003702,4 layouts vs selected (M),DSI7 M − MI at size,9,4,-0.11226204341979257
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,0,5,0.010749941324500667
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,1,5,-0.0378483378129892
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,2,5,0.018397098852181482
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,3,5,-0.0153602961676359
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,4,5,0.016685590493918247
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,5,5,-0.040112466700988406
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,6,5,0.08093109972793226
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,7,4,0.007460453614629853
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,8,4,-0.04396692932837942
+ds003702,4 layouts vs selected (R),DSI7 R − GA raw,9,4,-0.13791169687117508
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,0,5,0.029853345184227508
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,1,5,0.004347308067286981
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,2,5,0.0340982562519325
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,3,5,-0.009270975306486995
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,4,5,0.016291639974375417
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,5,5,0.044843880534670054
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,6,5,0.06658555480893372
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,7,4,0.09268965469381493
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,8,4,0.01172537508153948
+ds003702,4 layouts vs selected (R),DSI7 R − BGWO raw,9,4,-0.06920659598980788
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,0,5,0.043692630898513274
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,1,5,0.03317826432410633
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,2,5,0.08567471665695861
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,3,5,0.015565881650852686
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,4,5,0.034028139406468295
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,5,5,0.07691885964912286
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,6,5,0.06658555480893372
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,7,4,0.10954398958803699
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,8,4,0.005028946510110877
+ds003702,4 layouts vs selected (R),DSI7 R − SFS-transfer raw,9,4,-0.08539964131331845
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,0,5,-0.0020693005556827737
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,1,5,-0.022421769242364033
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,2,5,0.0005679091815975034
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,3,5,-0.021216243669092517
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,4,5,0.01220510151283698
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,5,5,0.03671418128654973
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,6,5,0.016277916882927346
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,7,4,0.039695394792244876
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,8,4,-0.029911991923474573
+ds003702,4 layouts vs selected (R),DSI7 R − post27 native SFS,9,4,-0.07239715893023072
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),0,5,-0.06294863510815894
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),1,5,-0.030575939415787047
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),2,5,-0.033465244797336945
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),3,5,-0.0328513005684266
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),4,5,-0.04530830100040693
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),5,5,0.005380485179997419
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),6,5,0.001918582426348614
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),7,4,0.02386716429980154
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),8,4,-0.002945628230230174
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − GA(b),9,4,-0.16343398878659104
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),0,5,-0.023525775694893412
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),1,5,-0.03092656452001812
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),2,5,0.01603362383129343
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),3,5,-0.03363626227646277
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),4,5,-0.040226617552850716
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),5,5,0.024245509607351712
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),6,5,-0.00023685449068622244
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),7,4,-0.0032549461487155207
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),8,4,-0.017278722276581837
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − BGWO(b),9,4,-0.18361363395346025
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),0,5,-0.03424006140917916
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),1,5,-0.017846363691606394
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),2,5,0.02050837869635853
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),3,5,-0.026997518041272973
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),4,5,-0.05648352479730232
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),5,5,0.0201023391812865
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),6,5,-0.00023685449068622244
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),7,4,0.01841099597892583
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),8,4,-0.02230104370515329
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − SFS-transfer(b),9,4,-0.19029755051335773
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),0,5,0.0179460372455294
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),1,5,0.007780283551847744
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),2,5,0.015869723972087392
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),3,5,-0.02790227801356131
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),4,5,-0.027793604937663186
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),5,5,0.02561612364243946
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),6,5,0.0023352420687281716
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),7,4,0.035846617486325366
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),8,4,-0.012290068161089518
+ds003702,4 layouts vs selected (R(b)),DSI7 R(b) − post27(b),9,4,-0.14864005932181384
+ds003846,5 replication R1,R1 SFS − random at k,0,2,0.13865163758183668
+ds003846,5 replication R1,R1 SFS − random at k,1,2,0.12339018409438418
+ds003846,5 replication R1,R1 SFS − random at k,2,2,0.10013957784122701
+ds003846,5 replication R1,R1 SFS − random at k,3,2,0.11922812255697807
+ds003846,5 replication R1,R1 SFS − random at k,4,2,0.09057585180372463
+ds003846,5 replication R1,R1 SFS − random at k,5,2,0.06045109067202603
+ds003846,5 replication R1,R1 SFS − random at k,6,2,0.09500681208145462
+ds003846,5 replication R1,R1 SFS − random at k,7,2,0.1524134234074127
+ds003846,5 replication R1,R1 SFS − random at k,8,2,0.14416160875189954
+ds003846,5 replication R1,R1 SFS − random at k,9,1,0.019657276119402933
+ds003846,5 replication R1,R1 SFS − MI top-k,0,2,0.0012841622176975598
+ds003846,5 replication R1,R1 SFS − MI top-k,1,2,0.007449060559725662
+ds003846,5 replication R1,R1 SFS − MI top-k,2,2,0.07743790627348845
+ds003846,5 replication R1,R1 SFS − MI top-k,3,2,-0.06042490194538003
+ds003846,5 replication R1,R1 SFS − MI top-k,4,2,-0.07169920001215846
+ds003846,5 replication R1,R1 SFS − MI top-k,5,2,0.014046769445923146
+ds003846,5 replication R1,R1 SFS − MI top-k,6,2,0.029587571914204358
+ds003846,5 replication R1,R1 SFS − MI top-k,7,2,0.04781658316141074
+ds003846,5 replication R1,R1 SFS − MI top-k,8,2,0.012079777303796557
+ds003846,5 replication R1,R1 SFS − MI top-k,9,1,-0.001231343283581987
+ds003846,5 replication R3,R3 transfer − full-montage SFS,0,2,-0.2583121525635692
+ds003846,5 replication R3,R3 transfer − full-montage SFS,1,2,-0.13109785808610352
+ds003846,5 replication R3,R3 transfer − full-montage SFS,2,2,-0.10127892773975977
+ds003846,5 replication R3,R3 transfer − full-montage SFS,3,2,-0.22480009630258901
+ds003846,5 replication R3,R3 transfer − full-montage SFS,4,2,-0.2650614381543477
+ds003846,5 replication R3,R3 transfer − full-montage SFS,5,2,0.001947320636721206
+ds003846,5 replication R3,R3 transfer − full-montage SFS,6,2,-0.014820943432654166
+ds003846,5 replication R3,R3 transfer − full-montage SFS,7,2,-0.11391636343548661
+ds003846,5 replication R3,R3 transfer − full-montage SFS,8,2,-0.11136623954205938
+ds003846,5 replication R3,R3 transfer − full-montage SFS,9,1,0.0563142620232171
+ds003846,5 replication R3,R3 all − transfer,0,2,0.17789114688443547
+ds003846,5 replication R3,R3 all − transfer,1,2,0.04224677501459595
+ds003846,5 replication R3,R3 all − transfer,2,1,0.09770958383353334
+ds003846,5 replication R3,R3 all − transfer,3,2,0.20832897413542573
+ds003846,5 replication R3,R3 all − transfer,4,2,0.23317131676752967
+ds003846,5 replication R3,R3 all − transfer,5,2,0.10361049245236326
+ds003846,5 replication R3,R3 all − transfer,6,2,0.006659826490128695
+ds003846,5 replication R3,R3 all − transfer,7,2,0.08177953691214401
+ds003846,5 replication R3,R3 all − transfer,8,2,0.0924399102750087
+ds003846,5 replication R3,R3 all − transfer,9,1,-0.07367755550366273
+ds003846,5 replication R3,R3 post − transfer,0,2,0.12186932971105635
+ds003846,5 replication R3,R3 post − transfer,1,2,-0.004000136988722647
+ds003846,5 replication R3,R3 post − transfer,2,2,0.009798811064514523
+ds003846,5 replication R3,R3 post − transfer,3,2,0.2387069314084208
+ds003846,5 replication R3,R3 post − transfer,4,2,0.18555555555555558
+ds003846,5 replication R3,R3 post − transfer,5,2,-0.036666666666666736
+ds003846,5 replication R3,R3 post − transfer,6,2,0.007869318181818241
+ds003846,5 replication R3,R3 post − transfer,7,2,0.019452346495848927
+ds003846,5 replication R3,R3 post − transfer,8,2,0.05150829002722096
+ds003846,5 replication R3,R3 post − transfer,9,1,-0.02927665920954503
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,0,2,0.06513507916736433
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,1,2,0.033737284852559446
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,2,1,0.10018361109326634
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,3,2,0.023455572817765724
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,4,2,0.02158603327369829
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,5,2,0.09273853862039938
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,6,2,0.02389419431710932
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,7,2,0.05761822039301612
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,8,2,0.07039232368087706
+ds003846,5 replication R3 baselines,R3 all SFS − random at k,9,1,-0.02343831254856088
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,0,2,0.11915593727674262
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,1,2,-0.036524086133601696
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,2,1,0.0816197486365553
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,3,2,0.0666854117956206
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,4,2,0.03625847886024214
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,5,2,0.06533553209875126
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,6,2,-0.04261573500311355
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,7,2,0.13118368106556128
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,8,2,0.11045205455790613
+ds003846,5 replication R3 baselines,R3 all SFS − MI top-k,9,1,-0.0626994629096288
+ds003846,5 replication R3 baselines,R3 all SFS − whole pool,0,2,-0.07002857124204959
+ds003846,5 replication R3 baselines,R3 all SFS − whole pool,1,2,0.026266209558177878
+ds003846,5 replication R3 baselines,R3 all SFS − whole pool,2,1,0.02194900182295134
+ds003846,5 replication R3 baselines,R3 all SFS − whole pool,3,2,-0.08914179331328875
+ds003846,5 replication R3 baselines,R3 all SFS − whole pool,4,2,-0.07123501803431276
+ds003846,5 replication R3 baselines,R3 all SFS − whole pool,5,2,0.03850885643446339
+ds003846,5 replication R3 baselines,R3 all SFS − whole pool,6,2,-0.0339586991000323
+ds003846,5 replication R3 baselines,R3 all SFS − whole pool,7,2,-0.02414008429109432
+ds003846,5 replication R3 baselines,R3 all SFS − whole pool,8,1,-0.023711486166579365
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,0,2,0.023093718525551254
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,1,2,0.049921013417521753
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,2,2,0.017986448970674862
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,3,2,0.036725807614054806
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,4,2,0.04323181273552629
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,5,2,0.04095664165376772
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,6,2,0.046810631321998586
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,7,2,0.006259367460779153
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,8,2,0.02396150058111407
+ds003846,5 replication R3 baselines,R3 post SFS − random at k,9,1,0.04198643927631762
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,0,2,0.04959669993842661
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,1,2,0.032220101106515464
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,2,2,-0.03226783860032756
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,3,2,0.009197116740312594
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,4,2,0.021837416481069072
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,5,2,-0.05611111111111111
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,6,2,0.014762123384073622
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,7,2,0.048628939098887214
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,8,2,0.005451033791393334
+ds003846,5 replication R3 baselines,R3 post SFS − MI top-k,9,1,0.05405667412378823
+ds003846,5 replication R3 baselines,R3 post SFS − whole pool,0,2,-0.010412668465716979
+ds003846,5 replication R3 baselines,R3 post SFS − whole pool,1,2,-0.011654063250778501
+ds003846,5 replication R3 baselines,R3 post SFS − whole pool,2,2,-0.05020548653846724
+ds003846,5 replication R3 baselines,R3 post SFS − whole pool,3,2,-0.014606951377939048
+ds003846,5 replication R3 baselines,R3 post SFS − whole pool,4,2,-0.06640304178283574
+ds003846,5 replication R3 baselines,R3 post SFS − whole pool,5,2,-0.12233930987781849
+ds003846,5 replication R3 baselines,R3 post SFS − whole pool,6,2,0.013119495174459539
+ds003846,5 replication R3 baselines,R3 post SFS − whole pool,7,2,-0.051763473119000036
+ds003846,5 replication R3 baselines,R3 post SFS − whole pool,8,2,-0.003154408385477425
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,0,2,0.0
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,1,2,-0.018898809523809457
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,2,2,0.037269345238095164
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,3,2,0.0
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,4,2,0.0
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,5,2,-0.0222222222222222
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,6,2,-0.043333333333333335
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,7,2,0.011089562711813827
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,8,2,0.011666666666666659
+ds003846,5 replication R4,R4 transfer(b) − transfer raw,9,1,-0.040000000000000036
+ds003846,5 replication R4,R4 all(b) − all raw,0,2,0.041191809681742575
+ds003846,5 replication R4,R4 all(b) − all raw,1,2,-0.0478190968352078
+ds003846,5 replication R4,R4 all(b) − all raw,2,1,0.021058423369347712
+ds003846,5 replication R4,R4 all(b) − all raw,3,2,0.02539730975214849
+ds003846,5 replication R4,R4 all(b) − all raw,4,2,-0.008336049986416738
+ds003846,5 replication R4,R4 all(b) − all raw,5,2,-0.11063845582776544
+ds003846,5 replication R4,R4 all(b) − all raw,6,2,-0.08394556284316551
+ds003846,5 replication R4,R4 all(b) − all raw,7,2,-0.05909714948180944
+ds003846,5 replication R4,R4 all(b) − all raw,8,2,-0.05199822613119276
+ds003846,5 replication R4,R4 all(b) − all raw,9,1,-0.09498715653459949
+ds003846,5 replication R4,R4 post(b) − post raw,0,2,0.11473562408814197
+ds003846,5 replication R4,R4 post(b) − post raw,1,2,-0.033878990348923554
+ds003846,5 replication R4,R4 post(b) − post raw,2,2,0.02558250391164968
+ds003846,5 replication R4,R4 post(b) − post raw,3,2,-0.0021959822234738358
+ds003846,5 replication R4,R4 post(b) − post raw,4,2,0.043888888888888866
+ds003846,5 replication R4,R4 post(b) − post raw,5,2,-0.055555555555555525
+ds003846,5 replication R4,R4 post(b) − post raw,6,2,-0.08668740981240985
+ds003846,5 replication R4,R4 post(b) − post raw,7,2,0.005002474634991372
+ds003846,5 replication R4,R4 post(b) − post raw,8,2,-0.00391487255629791
+ds003846,5 replication R4,R4 post(b) − post raw,9,1,0.05711409395973155
+ds003846,5 replication R4,R4 all(b) − transfer(b),0,2,0.21908295656617804
+ds003846,5 replication R4,R4 all(b) − transfer(b),1,2,0.01332648770319761
+ds003846,5 replication R4,R4 all(b) − transfer(b),2,1,0.020895983393357298
+ds003846,5 replication R4,R4 all(b) − transfer(b),3,2,0.23372628388757422
+ds003846,5 replication R4,R4 all(b) − transfer(b),4,2,0.22483526678111293
+ds003846,5 replication R4,R4 all(b) − transfer(b),5,2,0.015194258846820019
+ds003846,5 replication R4,R4 all(b) − transfer(b),6,2,-0.03395240301970348
+ds003846,5 replication R4,R4 all(b) − transfer(b),7,2,0.011592824718520744
+ds003846,5 replication R4,R4 all(b) − transfer(b),8,2,0.02877501747714928
+ds003846,5 replication R4,R4 all(b) − transfer(b),9,1,-0.12866471203826219
+ds003846,5 replication R4,R4 post(b) − transfer(b),0,2,0.23660495379919833
+ds003846,5 replication R4,R4 post(b) − transfer(b),1,2,-0.018980317813836745
+ds003846,5 replication R4,R4 post(b) − transfer(b),2,2,-0.001888030261930962
+ds003846,5 replication R4,R4 post(b) − transfer(b),3,2,0.23651094918494697
+ds003846,5 replication R4,R4 post(b) − transfer(b),4,2,0.22944444444444445
+ds003846,5 replication R4,R4 post(b) − transfer(b),5,2,-0.07000000000000006
+ds003846,5 replication R4,R4 post(b) − transfer(b),6,2,-0.03548475829725828
+ds003846,5 replication R4,R4 post(b) − transfer(b),7,2,0.013365258419026471
+ds003846,5 replication R4,R4 post(b) − transfer(b),8,2,0.03592675080425639
+ds003846,5 replication R4,R4 post(b) − transfer(b),9,1,0.06783743475018655
+cisir,5 replication R1,R1 SFS − random at k,0,2,-0.0022819086651053033
+cisir,5 replication R1,R1 SFS − random at k,1,2,0.04935299295774642
+cisir,5 replication R1,R1 SFS − random at k,2,2,0.00830575117370902
+cisir,5 replication R1,R1 SFS − random at k,3,2,0.07074739583333339
+cisir,5 replication R1,R1 SFS − random at k,4,2,0.01569852941176464
+cisir,5 replication R1,R1 SFS − random at k,5,2,0.10242063492063502
+cisir,5 replication R1,R1 SFS − random at k,6,2,-0.013913016882799167
+cisir,5 replication R1,R1 SFS − random at k,7,2,0.011440577651515127
+cisir,5 replication R1,R1 SFS − random at k,8,2,-0.011544666374012413
+cisir,5 replication R1,R1 SFS − random at k,9,2,0.011035752979415059
+cisir,5 replication R1,R1 SFS − MI top-k,0,2,0.01602751756440285
+cisir,5 replication R1,R1 SFS − MI top-k,1,2,0.05358714788732388
+cisir,5 replication R1,R1 SFS − MI top-k,2,2,0.0169600938967136
+cisir,5 replication R1,R1 SFS − MI top-k,3,2,0.05729166666666663
+cisir,5 replication R1,R1 SFS − MI top-k,4,2,0.06617647058823534
+cisir,5 replication R1,R1 SFS − MI top-k,5,2,0.11279761904761909
+cisir,5 replication R1,R1 SFS − MI top-k,6,2,0.032419867873745956
+cisir,5 replication R1,R1 SFS − MI top-k,7,2,-0.0078125
+cisir,5 replication R1,R1 SFS − MI top-k,8,2,-0.026338893766461757
+cisir,5 replication R1,R1 SFS − MI top-k,9,2,-0.01310942578548202
+cisir,5 replication R3,R3 transfer − full-montage SFS,0,2,-0.001252694566628354
+cisir,5 replication R3,R3 transfer − full-montage SFS,1,2,-0.0578907472613458
+cisir,5 replication R3,R3 transfer − full-montage SFS,2,2,-0.024403364632237856
+cisir,5 replication R3,R3 transfer − full-montage SFS,3,2,-0.012056191314553988
+cisir,5 replication R3,R3 transfer − full-montage SFS,4,2,0.019288150042625685
+cisir,5 replication R3,R3 transfer − full-montage SFS,5,2,0.000760116253073928
+cisir,5 replication R3,R3 transfer − full-montage SFS,6,2,0.020164109196406765
+cisir,5 replication R3,R3 transfer − full-montage SFS,7,2,0.01956556049626701
+cisir,5 replication R3,R3 transfer − full-montage SFS,8,2,0.008155164525343428
+cisir,5 replication R3,R3 transfer − full-montage SFS,9,2,0.02320086323528614
+cisir,5 replication R3,R3 all − transfer,0,2,0.032932891466445735
+cisir,5 replication R3,R3 all − transfer,1,2,-0.04427083333333337
+cisir,5 replication R3,R3 all − transfer,2,1,0.003301457194899826
+cisir,5 replication R3,R3 all − transfer,3,2,0.005465522978652548
+cisir,5 replication R3,R3 all − transfer,4,2,-0.03276854219948849
+cisir,5 replication R3,R3 all − transfer,5,1,-0.09259259259259256
+cisir,5 replication R3,R3 all − transfer,7,2,-0.03230676328502419
+cisir,5 replication R3,R3 all − transfer,8,2,-0.010874067937033993
+cisir,5 replication R3,R3 all − transfer,9,1,0.01926100628930827
+cisir,5 replication R3,R3 post − transfer,0,2,0.05069386909693452
+cisir,5 replication R3,R3 post − transfer,1,2,-0.04427083333333337
+cisir,5 replication R3,R3 post − transfer,2,2,0.09785798122065731
+cisir,5 replication R3,R3 post − transfer,3,2,-0.0038145539906103143
+cisir,5 replication R3,R3 post − transfer,4,2,-0.03276854219948849
+cisir,5 replication R3,R3 post − transfer,5,2,-0.06274452269170572
+cisir,5 replication R3,R3 post − transfer,6,2,0.021428571428571408
+cisir,5 replication R3,R3 post − transfer,7,2,-0.03230676328502419
+cisir,5 replication R3,R3 post − transfer,8,2,-0.010874067937033993
+cisir,5 replication R3,R3 post − transfer,9,2,-0.006685323383084585
+cisir,5 replication R3 baselines,R3 all SFS − random at k,0,2,0.012181446626081449
+cisir,5 replication R3 baselines,R3 all SFS − random at k,1,2,-0.04267034124235303
+cisir,5 replication R3 baselines,R3 all SFS − random at k,2,1,-0.0816186811916303
+cisir,5 replication R3 baselines,R3 all SFS − random at k,3,2,0.004343321889307472
+cisir,5 replication R3 baselines,R3 all SFS − random at k,4,2,-0.011225496941188073
+cisir,5 replication R3 baselines,R3 all SFS − random at k,5,1,-0.06972080297774375
+cisir,5 replication R3 baselines,R3 all SFS − random at k,7,2,0.031182930045871582
+cisir,5 replication R3 baselines,R3 all SFS − random at k,8,2,0.009205932527648397
+cisir,5 replication R3 baselines,R3 all SFS − random at k,9,1,0.023944714097279163
+cisir,5 replication R3 baselines,R3 all SFS − MI top-k,0,2,0.012582850041425009
+cisir,5 replication R3 baselines,R3 all SFS − MI top-k,1,2,-0.02083333333333337
+cisir,5 replication R3 baselines,R3 all SFS − MI top-k,2,1,-0.08697632058287807
+cisir,5 replication R3 baselines,R3 all SFS − MI top-k,3,2,-0.03202469611367925
+cisir,5 replication R3 baselines,R3 all SFS − MI top-k,4,2,0.007459505541346945
+cisir,5 replication R3 baselines,R3 all SFS − MI top-k,5,1,-0.0092592592592593
+cisir,5 replication R3 baselines,R3 all SFS − MI top-k,7,2,-0.007397342995169087
+cisir,5 replication R3 baselines,R3 all SFS − MI top-k,8,2,-0.03246685998343002
+cisir,5 replication R3 baselines,R3 all SFS − MI top-k,9,1,0.012316561844863738
+cisir,5 replication R3 baselines,R3 all SFS − whole pool,1,1,-0.1905555555555556
+cisir,5 replication R3 baselines,R3 all SFS − whole pool,2,1,-0.052254098360655754
+cisir,5 replication R3 baselines,R3 all SFS − whole pool,3,2,-0.05104006163328206
+cisir,5 replication R3 baselines,R3 all SFS − whole pool,7,1,0.09334625322997425
+cisir,5 replication R3 baselines,R3 all SFS − whole pool,8,2,-0.009744801075013299
+cisir,5 replication R3 baselines,R3 all SFS − whole pool,9,1,0.006003430531732468
+cisir,5 replication R3 baselines,R3 post SFS − random at k,0,2,0.026018193425056735
+cisir,5 replication R3 baselines,R3 post SFS − random at k,1,2,-0.0385633680555556
+cisir,5 replication R3 baselines,R3 post SFS − random at k,2,2,0.046425397189902795
+cisir,5 replication R3 baselines,R3 post SFS − random at k,3,2,0.023225254303599396
+cisir,5 replication R3 baselines,R3 post SFS − random at k,4,2,-0.0026811594202897915
+cisir,5 replication R3 baselines,R3 post SFS − random at k,5,2,0.0027286077576570422
+cisir,5 replication R3 baselines,R3 post SFS − random at k,6,2,0.0013286749482400717
+cisir,5 replication R3 baselines,R3 post SFS − random at k,7,2,0.0011521303867534916
+cisir,5 replication R3 baselines,R3 post SFS − random at k,8,2,-0.005981255178127698
+cisir,5 replication R3 baselines,R3 post SFS − random at k,9,2,0.0019349117090602386
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,0,2,0.02666735708367851
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,1,2,-0.02083333333333337
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,2,2,0.024452269170579133
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,3,2,0.0010563380281690682
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,4,2,0.007459505541346945
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,5,2,0.010416666666666685
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,6,2,-0.007142857142857173
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,7,2,-0.007397342995169087
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,8,2,-0.03246685998343002
+cisir,5 replication R3 baselines,R3 post SFS − MI top-k,9,2,-0.007462686567164201
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,0,2,0.01448257560066274
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,1,2,-0.04079861111111116
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,2,2,0.02959362454922776
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,3,2,-0.031086519114688183
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,4,2,-0.032608695652174
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,5,2,-0.04462329532752063
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,6,2,-0.059978991596638664
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,7,2,-0.009503004100190837
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,8,2,-0.039664457332228675
+cisir,5 replication R3 baselines,R3 post SFS − whole pool,9,2,-0.021507778011351675
+cisir,5 replication R4,R4 transfer(b) − transfer raw,0,2,-0.26677713338856673
+cisir,5 replication R4,R4 transfer(b) − transfer raw,1,2,-0.2686631944444445
+cisir,5 replication R4,R4 transfer(b) − transfer raw,2,2,-0.2731318466353677
+cisir,5 replication R4,R4 transfer(b) − transfer raw,3,2,-0.1466549295774648
+cisir,5 replication R4,R4 transfer(b) − transfer raw,4,2,-0.26976768968456943
+cisir,5 replication R4,R4 transfer(b) − transfer raw,5,2,-0.1858372456964006
+cisir,5 replication R4,R4 transfer(b) − transfer raw,6,2,-0.2607142857142858
+cisir,5 replication R4,R4 transfer(b) − transfer raw,7,2,-0.2581521739130435
+cisir,5 replication R4,R4 transfer(b) − transfer raw,8,2,-0.24777340513670254
+cisir,5 replication R4,R4 transfer(b) − transfer raw,9,2,-0.20900704809286896
+cisir,5 replication R4,R4 all(b) − all raw,0,2,-0.23094449047224525
+cisir,5 replication R4,R4 all(b) − all raw,1,2,-0.22960069444444442
+cisir,5 replication R4,R4 all(b) − all raw,2,1,-0.05737704918032793
+cisir,5 replication R4,R4 all(b) − all raw,3,2,-0.14907550077041598
+cisir,5 replication R4,R4 all(b) − all raw,4,2,-0.24062233589087806
+cisir,5 replication R4,R4 all(b) − all raw,5,1,0.0
+cisir,5 replication R4,R4 all(b) − all raw,7,2,-0.19021739130434778
+cisir,5 replication R4,R4 all(b) − all raw,8,2,-0.1938690969345484
+cisir,5 replication R4,R4 all(b) − all raw,9,1,-0.5
+cisir,5 replication R4,R4 post(b) − post raw,0,2,-0.19940969345484666
+cisir,5 replication R4,R4 post(b) − post raw,1,2,-0.22960069444444442
+cisir,5 replication R4,R4 post(b) − post raw,2,2,-0.34702660406885766
+cisir,5 replication R4,R4 post(b) − post raw,3,2,-0.18409624413145542
+cisir,5 replication R4,R4 post(b) − post raw,4,2,-0.24062233589087806
+cisir,5 replication R4,R4 post(b) − post raw,5,2,-0.09106025039123633
+cisir,5 replication R4,R4 post(b) − post raw,6,2,-0.2785714285714286
+cisir,5 replication R4,R4 post(b) − post raw,7,2,-0.19021739130434778
+cisir,5 replication R4,R4 post(b) − post raw,8,2,-0.1938690969345484
+cisir,5 replication R4,R4 post(b) − post raw,9,2,-0.29798922056384736
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,0,2,-0.3130854800936768
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,1,2,-0.29038292253521125
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,2,2,-0.318368544600939
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,3,2,-0.19427083333333334
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,4,2,-0.2205882352941177
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,5,2,-0.14563492063492067
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,6,2,-0.22516515781746999
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,7,2,-0.2807765151515152
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,8,2,-0.20006584723441612
+cisir,5 replication R4,R4 fm_sfs(b) − fm_sfs raw,9,2,-0.19149512459371615
+cisir,5 replication R4,R4 all(b) − transfer(b),0,2,0.06876553438276722
+cisir,5 replication R4,R4 all(b) − transfer(b),1,2,-0.005208333333333315
+cisir,5 replication R4,R4 all(b) − transfer(b),2,1,0.16120218579234957
+cisir,5 replication R4,R4 all(b) − transfer(b),3,2,0.0030449517857013553
+cisir,5 replication R4,R4 all(b) − transfer(b),4,2,-0.0036231884057971175
+cisir,5 replication R4,R4 all(b) − transfer(b),5,1,0.01851851851851849
+cisir,5 replication R4,R4 all(b) − transfer(b),7,2,0.035628019323671545
+cisir,5 replication R4,R4 all(b) − transfer(b),8,2,0.043030240265120145
+cisir,5 replication R4,R4 all(b) − transfer(b),9,1,-0.1821278825995808
+cisir,5 replication R4,R4 post(b) − transfer(b),0,2,0.1180613090306546
+cisir,5 replication R4,R4 post(b) − transfer(b),1,2,-0.005208333333333315
+cisir,5 replication R4,R4 post(b) − transfer(b),2,2,0.023963223787167365
+cisir,5 replication R4,R4 post(b) − transfer(b),3,2,-0.04125586854460095
+cisir,5 replication R4,R4 post(b) − transfer(b),4,2,-0.0036231884057971175
+cisir,5 replication R4,R4 post(b) − transfer(b),5,2,0.03203247261345854
+cisir,5 replication R4,R4 post(b) − transfer(b),6,2,0.0035714285714286143
+cisir,5 replication R4,R4 post(b) − transfer(b),7,2,0.035628019323671545
+cisir,5 replication R4,R4 post(b) − transfer(b),8,2,0.043030240265120145
+cisir,5 replication R4,R4 post(b) − transfer(b),9,2,-0.095667495854063

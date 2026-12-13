@@ -1,0 +1,60 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}
+\pgfplotsset{
+  meth/.style={forget plot, only marks, mark=*, mark size=2.4pt, mark options={draw=black, line width=0.4pt, fill=#1, solid},
+    error bars/.cd, y dir=both, y explicit, error bar style={#1, line width=0.9pt, solid}, error mark options={#1, line width=0.7pt, mark size=2pt, rotate=90, solid}},
+  sens/.style={forget plot, only marks, mark=o, mark size=2.1pt, mark options={cBGWO, line width=0.8pt, fill=white, solid},
+    error bars/.cd, y dir=both, y explicit, error bar style={cBGWO!60, line width=0.5pt, solid}, error mark=none},
+}
+\newcommand{\methplot}[3]{\addplot[skip coords between index={0}{#2}, skip coords between index={#3}{4}, meth=#1]
+  table[x=k, y=ba, y error plus expr=\thisrow{hi}-\thisrow{ba}, y error minus expr=\thisrow{ba}-\thisrow{lo}] {data/fig4_methods.dat};}
+\newcommand{\commonlayers}{%
+  \addplot[name path=up, draw=none, forget plot] table[x=k, y=p95] {data/fig4_random.dat};
+  \addplot[name path=lo, draw=none, forget plot] table[x=k, y=p05] {data/fig4_random.dat};
+  \addplot[cBand, forget plot] fill between[of=up and lo];
+  \addplot[cRand, line width=1.1pt, forget plot] table[x=k, y=mean] {data/fig4_random.dat};
+  \addplot[cMI, line width=1.1pt, forget plot] table[x=k, y=mean] {data/fig4_mi.dat};
+  \addplot[black!75, densely dotted, line width=1.0pt, domain=0:62, samples=2, forget plot] {0.6853};}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.55cm},
+  width=8.4cm, height=6.6cm, ylabel={Balanced accuracy (encoding vs maintenance)}, xlabel={Number of channels $k$},
+  yticklabel style={/pgf/number format/.cd, fixed, precision=2, zerofill}]
+% ---------------- (a) full range ----------------
+\nextgroupplot[xmin=0, xmax=62, ymin=0.62, ymax=0.86, title={(a) All subset sizes}, ytick={0.65,0.70,...,0.85}]
+\commonlayers
+\node[font=\footnotesize, anchor=south east] at (axis cs:61,0.687) {B2 Riemannian, all channels};
+\addplot[forget plot, only marks, mark=square*, mark size=2.4pt, mark options={fill=black, draw=black}, error bars/.cd, y dir=both, y explicit, error bar style={black, line width=0.9pt}, error mark options={black, rotate=90, mark size=2pt}]
+  coordinates {(60,0.8200) +- (0,0.0250)};
+\methplot{cSFS}{0}{1} \methplot{cBGWO}{1}{2} \methplot{cGA}{2}{3} \methplot{cBPSO}{3}{4}
+\draw[black!60, line width=0.4pt] (axis cs:0.6,0.70) rectangle (axis cs:20.4,0.835);
+\node[font=\footnotesize, anchor=north west] at (axis cs:21,0.835) {shown in (b)};
+% ---------------- (b) zoom ----------------
+\nextgroupplot[xmin=0, xmax=20.5, ymin=0.70, ymax=0.835, title={(b) Small subsets}, ylabel={}, xtick={0,4,...,20}]
+\commonlayers
+\addplot[sens] table[x=k, y=ba, y error plus expr=\thisrow{hi}-\thisrow{ba}, y error minus expr=\thisrow{ba}-\thisrow{lo}] {data/fig4_sensitivity.dat};
+\methplot{cSFS}{0}{1} \methplot{cBGWO}{1}{2} \methplot{cGA}{2}{3} \methplot{cBPSO}{3}{4}
+\begin{scope}[font=\footnotesize, text=cBGWO]
+\node[anchor=north west] at (axis cs:3.45,0.7448) {$\gamma{=}1$};
+\node[anchor=north west] at (axis cs:4.55,0.7670) {$\beta{=}0.1$};
+\node[anchor=north west] at (axis cs:8.25,0.7850) {$\beta{=}0$};
+\node[anchor=south west] at (axis cs:9.6,0.8000) {$\gamma{=}0.25$};
+\node[anchor=south west] at (axis cs:16.45,0.8150) {$\gamma{=}0$};
+\end{scope}
+\end{groupplot}
+% ---------------- legend ----------------
+\begin{axis}[at={($(group c1r1.south west)+(0,-1.35cm)$)}, anchor=north west, hide axis, width=4cm, height=2cm, xmin=0, xmax=1, ymin=0, ymax=1,
+  legend columns=5, legend style={at={(0,1)}, anchor=north west, /tikz/every even column/.append style={column sep=9pt}}]
+\addlegendimage{area legend, fill=cBand, draw=none}\addlegendentry{Random, 5--95\% of 100 draws}
+\addlegendimage{cRand, line width=1.1pt}\addlegendentry{Random, mean}
+\addlegendimage{cMI, line width=1.1pt}\addlegendentry{MI top-$k$}
+\addlegendimage{black!75, densely dotted, line width=1.0pt}\addlegendentry{B2 Riemannian}
+\addlegendimage{only marks, mark=square*, mark size=2.4pt, fill=black}\addlegendentry{B1 all channels}
+\addlegendimage{only marks, mark=*, mark size=2.4pt, mark options={fill=cSFS, draw=black}}\addlegendentry{SFS}
+\addlegendimage{only marks, mark=*, mark size=2.4pt, mark options={fill=cBGWO, draw=black}}\addlegendentry{BGWO}
+\addlegendimage{only marks, mark=*, mark size=2.4pt, mark options={fill=cGA, draw=black}}\addlegendentry{GA}
+\addlegendimage{only marks, mark=*, mark size=2.4pt, mark options={fill=cBPSO, draw=black}}\addlegendentry{BPSO}
+\addlegendimage{only marks, mark=o, mark size=2.1pt, mark options={cBGWO, line width=0.8pt}}\addlegendentry{BGWO, other weights}
+\end{axis}
+\end{tikzpicture}
+\end{document}

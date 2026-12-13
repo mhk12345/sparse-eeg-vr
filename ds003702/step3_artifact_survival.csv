@@ -1,0 +1,37 @@
+participant,pipeline,threshold_uV,session,n_trials,removed_flat,fail_encoding_window,fail_maintenance_window,surviving_trials
+sub-01,threshold only,100,avatar,112,0,87,43,18
+sub-01,threshold only,100,stick,112,0,83,13,29
+sub-01,threshold only,150,avatar,112,0,6,2,105
+sub-01,threshold only,150,stick,112,0,7,0,105
+sub-01,threshold only,200,avatar,112,0,1,2,110
+sub-01,threshold only,200,stick,112,0,3,0,109
+sub-01,ICA + threshold,100,avatar,112,0,13,4,98
+sub-01,ICA + threshold,100,stick,112,0,4,0,108
+sub-01,ICA + threshold,150,avatar,112,0,1,2,110
+sub-01,ICA + threshold,150,stick,112,0,4,0,108
+sub-01,ICA + threshold,200,avatar,112,0,1,1,111
+sub-01,ICA + threshold,200,stick,112,0,2,0,110
+sub-07,threshold only,100,avatar,64,0,47,28,10
+sub-07,threshold only,100,stick,112,0,77,32,28
+sub-07,threshold only,150,avatar,64,0,35,18,20
+sub-07,threshold only,150,stick,112,0,57,12,47
+sub-07,threshold only,200,avatar,64,0,19,17,32
+sub-07,threshold only,200,stick,112,0,20,9,84
+sub-07,ICA + threshold,100,avatar,64,0,9,8,53
+sub-07,ICA + threshold,100,stick,112,0,17,17,89
+sub-07,ICA + threshold,150,avatar,64,0,3,4,59
+sub-07,ICA + threshold,150,stick,112,0,2,2,109
+sub-07,ICA + threshold,200,avatar,64,0,2,3,61
+sub-07,ICA + threshold,200,stick,112,0,2,1,110
+sub-37,threshold only,100,avatar,112,0,69,19,36
+sub-37,threshold only,100,stick,112,0,61,29,41
+sub-37,threshold only,150,avatar,112,0,35,10,70
+sub-37,threshold only,150,stick,112,0,50,13,55
+sub-37,threshold only,200,avatar,112,0,2,2,110
+sub-37,threshold only,200,stick,112,0,0,2,110
+sub-37,ICA + threshold,100,avatar,112,0,7,7,102
+sub-37,ICA + threshold,100,stick,112,0,0,0,112
+sub-37,ICA + threshold,150,avatar,112,0,2,3,109
+sub-37,ICA + threshold,150,stick,112,0,0,0,112
+sub-37,ICA + threshold,200,avatar,112,0,2,2,110
+sub-37,ICA + threshold,200,stick,112,0,0,0,112

@@ -1,0 +1,149 @@
+\documentclass[border=2pt]{standalone}
+\input{figstyle}
+\definecolor{ink}{HTML}{203848}
+\definecolor{shell}{HTML}{34505F}
+\definecolor{shelllight}{HTML}{56778A}
+\definecolor{strap}{HTML}{7F98A8}
+\definecolor{hair}{HTML}{E3E9EE}
+\definecolor{skin}{HTML}{F5ECE4}
+\definecolor{rule}{HTML}{A9BBC7}
+\definecolor{pale}{HTML}{F5F8FA}
+\begin{document}
+\begin{tikzpicture}[font=\small, line join=round, line cap=round,
+  contour/.style={draw=ink, line width=.8pt},
+  thin/.style={draw=ink, line width=.5pt},
+  leader/.style={draw=ink, line width=.5pt},
+  contact/.style={draw=ink, fill=cBGWO, line width=.6pt},
+  land/.style={fill=black!35},
+  hd/.style={font=\small\bfseries, anchor=west, inner sep=0pt},
+  lab/.style={font=\footnotesize, inner sep=1.5pt, align=left}
+]
+\path[use as bounding box] (0,0) rectangle (15.5,6.35);
+\node[hd] at (.10,6.18) {(a) Side view of a headset with posterior contacts};
+\node[hd] at (8.05,6.18) {(b) Candidate layouts, top view (nose up)};
+\draw[rule, line width=.45pt] (7.72,.25) -- (7.72,5.95);
+
+% ------------------------------------------------------------------ (a)
+% Head: cranium is an ellipse centred at (3.80,3.30) with radii 2.30 and 2.25.
+\def\cx{3.80}\def\cy{3.30}\def\rx{2.30}\def\ry{2.25}
+\path[fill=skin]
+  (3.15,.45) -- (3.05,1.30) .. controls (2.85,1.62) and (2.45,1.70) .. (2.05,1.72)
+  .. controls (1.75,1.73) and (1.58,1.80) .. (1.56,1.98)
+  .. controls (1.55,2.10) and (1.47,2.17) .. (1.44,2.25)
+  .. controls (1.50,2.34) and (1.50,2.40) .. (1.43,2.46)
+  .. controls (1.47,2.55) and (1.47,2.60) .. (1.40,2.66)
+  .. controls (1.22,2.72) and (1.10,2.80) .. (1.13,2.88)
+  .. controls (1.30,3.12) and (1.47,3.35) .. (1.47,3.62)
+  .. controls (1.48,3.85) and (1.56,4.00) .. (1.64,4.07)
+  arc[start angle=160, end angle=-35, x radius=\rx, y radius=\ry]
+  .. controls (5.55,1.55) and (5.48,1.00) .. (5.60,.45) -- cycle;
+% hair
+\path[fill=hair]
+  (1.64,4.07) arc[start angle=160, end angle=-35, x radius=\rx, y radius=\ry]
+  .. controls (5.10,2.35) and (4.55,2.55) .. (4.30,2.95)
+  .. controls (4.10,3.55) and (3.40,3.95) .. (2.70,4.20)
+  .. controls (2.30,4.32) and (1.90,4.25) .. (1.64,4.07) -- cycle;
+% outline
+\draw[contour]
+  (3.15,.45) -- (3.05,1.30) .. controls (2.85,1.62) and (2.45,1.70) .. (2.05,1.72)
+  .. controls (1.75,1.73) and (1.58,1.80) .. (1.56,1.98)
+  .. controls (1.55,2.10) and (1.47,2.17) .. (1.44,2.25)
+  .. controls (1.50,2.34) and (1.50,2.40) .. (1.43,2.46)
+  .. controls (1.47,2.55) and (1.47,2.60) .. (1.40,2.66)
+  .. controls (1.22,2.72) and (1.10,2.80) .. (1.13,2.88)
+  .. controls (1.30,3.12) and (1.47,3.35) .. (1.47,3.62)
+  .. controls (1.48,3.85) and (1.56,4.00) .. (1.64,4.07)
+  arc[start angle=160, end angle=-35, x radius=\rx, y radius=\ry]
+  .. controls (5.55,1.55) and (5.48,1.00) .. (5.60,.45);
+% ear
+\filldraw[fill=skin, thin] (3.92,2.92) ellipse (.27 and .42);
+\draw[thin] (3.86,3.18) .. controls (4.06,3.18) and (4.08,2.78) .. (3.90,2.66);
+
+% rear cradle: band between 0.80 and 1.03 of the head radius, 6 to 50 degrees
+\path[contour, fill=strap]
+  ({\cx+1.03*\rx*cos(6)},{\cy+1.03*\ry*sin(6)})
+  arc[start angle=6, end angle=50, x radius={1.03*\rx}, y radius={1.03*\ry}]
+  -- ({\cx+0.80*\rx*cos(50)},{\cy+0.80*\ry*sin(50)})
+  arc[start angle=50, end angle=6, x radius={0.80*\rx}, y radius={0.80*\ry}] -- cycle;
+% side strap from the display to the cradle, above the ear
+\path[contour, fill=strap]
+  (2.20,3.70) .. controls (3.20,3.78) and (4.40,3.80) .. ({\cx+0.80*\rx*cos(16)},{\cy+0.80*\ry*sin(16)-0.12})
+  -- ({\cx+0.80*\rx*cos(24)},{\cy+0.80*\ry*sin(24)+0.06})
+  .. controls (4.40,4.12) and (3.20,4.06) .. (2.20,3.98) -- cycle;
+% top strap along the midline, from the display over the vertex to the cradle
+\path[contour, fill=strap]
+  ({\cx+1.00*\rx*cos(146)},{\cy+1.00*\ry*sin(146)})
+  arc[start angle=146, end angle=48, x radius=\rx, y radius=\ry]
+  -- ({\cx+1.09*\rx*cos(48)},{\cy+1.09*\ry*sin(48)})
+  arc[start angle=48, end angle=146, x radius={1.09*\rx}, y radius={1.09*\ry}] -- cycle;
+
+\path[contour, fill=strap] (1.72,4.12) .. controls (1.80,4.45) and (1.90,4.58) .. ({\cx+1.09*\rx*cos(146)},{\cy+1.09*\ry*sin(146)})
+  -- ({\cx+1.00*\rx*cos(146)},{\cy+1.00*\ry*sin(146)}) .. controls (1.98,4.40) and (1.98,4.30) .. (1.98,4.12) -- cycle;
+% head-mounted display
+\path[contour, fill=shell, rounded corners=4pt] (.42,2.88) rectangle (2.30,4.22);
+\path[fill=shelllight, rounded corners=3pt] (.58,3.86) rectangle (2.14,4.08);
+\draw[ink, line width=.6pt] (.60,3.06) -- (2.12,3.06);
+
+% contacts: CPz on the top strap (18 deg behind the vertex), PO5 on the cradle
+\coordinate (CPZ) at ({\cx+1.045*\rx*cos(72)},{\cy+1.045*\ry*sin(72)});
+\coordinate (PO5) at ({\cx+0.90*\rx*cos(26)},{\cy+0.90*\ry*sin(26)});
+\filldraw[draw=ink, fill=white, line width=.6pt] ($(CPZ)+(-.11,-.11)$) rectangle ($(CPZ)+(.11,.11)$);
+\filldraw[contact] (PO5) circle (.12);
+
+% labels
+\draw[leader] (1.36,2.88) -- (1.36,1.18) -- (.42,1.18);
+\node[lab, anchor=north west] at (.30,1.12) {Head-mounted\\display};
+\draw[leader] (CPZ) ++(.10,.10) -- (4.95,5.92) -- (5.25,5.92);
+\node[lab, anchor=north west] at (5.25,6.02) {CPz on top strap\\(reference)};
+\draw[leader] (PO5) ++(.12,-.04) -- (6.30,3.55);
+\node[lab, anchor=north west] at (6.05,3.50) {Signal contacts\\on rear and\\side straps};
+\draw[leader] (3.10,3.90) -- (3.10,4.60) -- (2.45,4.95);
+\node[lab, anchor=south east] at (2.50,4.92) {Side strap};
+
+% ------------------------------------------------------------------ (b)
+% Scalp coordinates are the projection used in Fig. 7: ring sites at radius 1,
+% head outline at radius 1.25; 1 unit = 1.04 cm.
+\newcommand{\topview}[4]{%
+  \begin{scope}[shift={(#1,3.35)}, x=1.04cm, y=1.04cm]
+    \filldraw[fill=pale, contour] (0,0) circle (1.25);
+    \draw[contour] (-.15,1.24) -- (0,1.43) -- (.15,1.24);
+    \draw[contour] (-1.245,.20) .. controls (-1.44,.26) and (-1.44,-.26) .. (-1.245,-.20);
+    \draw[contour] (1.245,.20) .. controls (1.44,.26) and (1.44,-.26) .. (1.245,-.20);
+    % straps (schematic): side straps join behind the head at the parieto-occipital row
+    \begin{scope}\clip (0,0) circle (1.22);
+    \draw[strap, line width=6.5pt, opacity=.45]
+      (-1.20,.36) .. controls (-1.05,-.45) and (-.62,-.86) .. (0,-.92)
+      .. controls (.62,-.86) and (1.05,-.45) .. (1.20,.36);
+    \draw[strap, line width=6.5pt, opacity=.45] (0,1.05) -- (0,-.86);
+    \end{scope}
+    % 10-10 landmarks
+    \foreach \x/\y in {0/1, 0/.5, 0/0, 0/-.5, 0/-1, -1/0, 1/0, -.5/0, .5/0,
+                       -.395/.588, .395/.588, -.395/-.588, .395/-.588, -.309/-.951, .309/-.951,
+                       -.809/.588, .809/.588, -.809/-.588, .809/-.588}
+      {\fill[land] (\x,\y) circle (.042);}
+    \foreach \t/\x/\y/\a in {Fz/0/.5/west, Cz/0/0/west, Pz/0/-.5/west, T7/-1/0/south, T8/1/0/south}
+      {\node[font=\footnotesize, inner sep=1.2pt, anchor=\a, text=black!70] at (\x,\y) {\t};}
+    % recording reference
+    \filldraw[draw=ink, fill=white, line width=.6pt] (-.075,-.325) rectangle (.075,-.175);
+    \node[font=\footnotesize, inner sep=1pt, anchor=east] at (-.09,-.25) {CPz};
+    % signal contacts: x/y/label/anchor
+    \foreach \x/\y/\t/\a in {#2}{
+      \filldraw[contact] (\x,\y) circle (.085);
+      \node[font=\footnotesize, inner sep=1.5pt, anchor=\a] at (\x,\y) {\t};}
+    \node[font=\footnotesize\bfseries] at (0,-1.70) {#3};
+    \node[font=\footnotesize, align=center, anchor=north] at (0,-1.86) {#4};
+  \end{scope}}
+\topview{9.85}{-.436/-.817/PO5/east, .287/-.809/PO4/west}{Layout 1: PO5, PO4}{Transferred SFS pair\\4 of 10 folds}
+\topview{13.65}{-.710/-.322/CP5/north east, .710/-.322/CP6/south, 0/-.75/POz/north, .600/-.601/P6/west}{Layout 2: CP5, CP6, POz, P6}{Re-selected, headset conditions\\3 of 10 folds}
+
+% legend
+\filldraw[contact] (8.25,.42) circle (.085);
+\node[lab, anchor=west] at (8.38,.42) {Signal site};
+\filldraw[draw=ink, fill=white, line width=.6pt] (9.72,.345) rectangle (9.87,.495);
+\node[lab, anchor=west] at (9.95,.42) {Reference};
+\fill[black!35] (11.35,.42) circle (.045);
+\node[lab, anchor=west] at (11.45,.42) {10--10 landmark};
+\draw[strap, line width=6.5pt, opacity=.45] (13.60,.42) -- (14.05,.42);
+\node[lab, anchor=west] at (14.13,.42) {Strap path};
+\end{tikzpicture}
+\end{document}

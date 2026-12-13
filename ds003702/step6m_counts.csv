@@ -1,0 +1,4 @@
+method,folds_with_CPz,k_per_fold_mean,k_used_raw_per_fold_mean,k_per_participant_mean,k_used_raw_per_participant_mean,k_used_raw_min,k_used_raw_max
+BGWO,5,4.4,3.9,4.404255319148936,3.9361702127659575,2,5
+GA,8,7.4,6.6,7.340425531914893,6.531914893617022,4,10
+SFS,9,3.2,2.3,3.1914893617021276,2.297872340425532,2,4

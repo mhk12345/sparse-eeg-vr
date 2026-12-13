@@ -1,0 +1,4 @@
+participant,n_timing_valid,n_audit_eligible,marker_match_cue,marker_match_encoding,marker_match_maintenance,marker_match_location_probe,enc_start_minus_objects_on_ms_min,enc_start_minus_objects_on_ms_max,n_enc_window_starts_before_objects,objects_off_minus_enc_end_ms_min,maint_start_minus_objects_off_ms_min,maint_start_minus_objects_off_ms_max,probe_minus_maint_end_ms_min,n_windows_outside_phase
+sub-01,224,224,224,224,224,224,-18.0,4.0,158,10.0,346.0,390.0,110.0,0
+sub-07,176,176,176,176,176,176,-18.0,4.0,127,8.0,346.0,392.0,112.0,0
+sub-37,224,31,224,224,224,224,-14.0,4.0,159,10.0,348.0,390.0,112.0,0

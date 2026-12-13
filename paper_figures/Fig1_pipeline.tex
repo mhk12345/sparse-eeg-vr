@@ -1,0 +1,151 @@
+\documentclass[border=2pt]{standalone}
+\input{figstyle}
+\definecolor{ink}{HTML}{1C3449}
+\definecolor{edge}{HTML}{B3BFCA}
+\definecolor{pane}{HTML}{F4F6F8}
+\definecolor{cFM}{HTML}{3D5A73}   % full-montage pipeline (slate)
+\definecolor{cHS}{HTML}{9C540A}   % headset-constrained pipeline (ochre)
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize, line cap=round, line join=round,
+  hd/.style={font=\small\bfseries, anchor=west, inner sep=0pt},
+  pane/.style={rounded corners=3pt, line width=.6pt, draw=edge, fill=pane},
+  box/.style={rounded corners=2.5pt, line width=.55pt, draw=edge, fill=white},
+  fm/.style={rounded corners=2.5pt, line width=.8pt, draw=cFM, fill=cFM!9},
+  hs/.style={rounded corners=2.5pt, line width=.8pt, draw=cHS, fill=cHS!10},
+  ttl/.style={font=\small\bfseries, inner sep=0pt},
+  txt/.style={font=\footnotesize, align=center, inner sep=0pt},
+  arr/.style={-{Latex[length=1.9mm,width=1.4mm]}, draw=ink, line width=.7pt},
+  arrFM/.style={-{Latex[length=1.9mm,width=1.4mm]}, draw=cFM, line width=1.1pt},
+  arrHS/.style={-{Latex[length=1.9mm,width=1.4mm]}, draw=cHS, line width=1.1pt},
+  chip/.style={rounded corners=1.5pt, draw=ink!55, fill=white, line width=.5pt,
+               font=\footnotesize, minimum width=1.12cm, minimum height=.36cm, inner sep=0pt}
+]
+\path[use as bounding box] (0,0) rectangle (17.85,10.32);
+
+% =============== (a) Two preprocessing pipelines ===============
+\node[hd] at (.05,10.1) {(a) Two preprocessing pipelines, per participant and without labels};
+\def\yF{9.33}\def\yH{8.37}
+% raw EEG
+\draw[box] (.05,7.92) rectangle (2.15,9.78);
+\node[ttl] at (1.10,9.47) {Raw EEG};
+\node[txt] at (1.10,9.00) {59 scalp sites};
+\node[txt] at (1.10,8.66) {CPz reference};
+\node[txt] at (1.10,8.32) {500\,Hz};
+% shared filtering
+\draw[box] (2.55,7.92) rectangle (4.35,9.78);
+\node[ttl] at (3.45,9.47) {Filtering};
+\node[txt] at (3.45,9.03) {notch and};
+\node[txt] at (3.45,8.71) {1--45\,Hz};
+\node[txt] at (3.45,8.39) {zero-phase FIR};
+\node[txt, text=ink!70] at (3.45,8.12) {both pipelines};
+% pipeline-specific steps
+\draw[fm] (4.75,8.93) rectangle (11.40,9.78);
+\node[txt, anchor=west, text=cFM] at (4.95,9.55) {\textbf{Full montage}: conventional offline preprocessing};
+\node[txt, anchor=west] at (4.95,9.17) {CPz restored; interpolation, average reference, ICA};
+\draw[hs] (4.75,7.92) rectangle (11.40,8.77);
+\node[txt, anchor=west, text=cHS] at (4.95,8.54) {\textbf{Headset-constrained}: 3--4-electrode acquisition};
+\node[txt, anchor=west] at (4.95,8.16) {CPz reference kept; no ICA; rejection per subset};
+% shared windows and features
+\draw[box] (11.80,7.92) rectangle (15.05,9.78);
+\node[ttl] at (13.425,9.47) {Same features};
+\node[txt] at (13.425,9.08) {encoding, maintenance};
+\node[txt] at (13.425,8.76) {two 0.5-s windows per trial};
+\node[txt] at (13.425,8.44) {9 spectral per channel};
+\node[txt] at (13.425,8.12) {$z$-scored per participant};
+% outputs
+\draw[fm] (15.45,8.93) rectangle (17.45,9.78);
+\node[txt, text=cFM] at (16.45,9.53) {\textbf{full-montage}};
+\node[txt, text=cFM] at (16.45,9.18) {\textbf{features}};
+\draw[hs] (15.45,7.92) rectangle (17.45,8.77);
+\node[txt, text=cHS] at (16.45,8.52) {\textbf{headset}};
+\node[txt, text=cHS] at (16.45,8.17) {\textbf{features}};
+% lanes
+\foreach \xa/\xb in {2.15/2.55, 4.35/4.75, 11.40/11.80, 15.05/15.45}{
+  \draw[arrFM] (\xa+.02,\yF) -- (\xb-.02,\yF);
+  \draw[arrHS] (\xa+.02,\yH) -- (\xb-.02,\yH);}
+
+% =============== (b) Nested evaluation ===============
+\node[hd] at (.05,7.50) {(b) Nested evaluation, repeated for each of 10 participant-grouped outer folds};
+% split by participant
+\draw[ink, line width=.7pt] (17.47,9.355) -- (17.75,9.355) -- (17.75,7.18) -- (6.0,7.18);
+\draw[ink, line width=.7pt] (17.47,8.345) -- (17.75,8.345);
+\draw[arr] (6.0,7.18) -- (6.0,6.97);
+\draw[arr] (14.925,7.18) -- (14.925,6.97);
+\node[txt, fill=white, inner xsep=3pt] at (11.20,7.18) {split by participant};
+
+% outer-training block
+\draw[pane] (.05,4.12) rectangle (11.70,6.95);
+\node[ttl, anchor=west] at (.25,6.70) {Outer-training participants (42--43), features of either pipeline};
+\draw[box] (.25,4.92) rectangle (3.35,6.42);
+\node[ttl] at (1.80,6.19) {Wrapper search};
+\node[chip] at (1.20,5.84) {SFS};
+\node[chip] at (2.40,5.84) {BGWO};
+\node[chip] at (1.20,5.44) {GA};
+\node[chip] at (2.40,5.44) {BPSO};
+\node[txt] at (1.80,5.08) {proposes subsets $\mathbf{s}$};
+
+\draw[box] (4.10,4.92) rectangle (11.45,6.42);
+\node[ttl] at (7.775,6.17) {Objective $F(\mathbf{s})$, minimised};
+\node[txt] at (7.775,5.80) {$(1-\mathrm{BA}_{\mathrm{tgt}})+0.05\,k/60+0.5\,\max(0,\mathrm{BA}_{\mathrm{ses}}-0.5)$};
+\node[txt, anchor=west] at (4.35,5.45) {$\mathrm{BA}_{\mathrm{tgt}}$: phase BA, 5-fold CV across participants};
+\node[txt, anchor=west] at (4.35,5.12) {$\mathrm{BA}_{\mathrm{ses}}$: cue-block BA, CV within participant};
+\draw[arr] (3.35,5.95) -- node[above, txt, yshift=2pt] {$\mathbf{s}$} (4.10,5.95);
+\draw[arr] (4.10,5.30) -- node[below, txt, yshift=-2pt] {$F(\mathbf{s})$} (3.35,5.30);
+
+\draw[box] (4.10,4.30) rectangle (11.45,4.70);
+\node[txt] at (7.775,4.50) {\textbf{Refit} LDA with OAS shrinkage on all training windows of $\mathbf{s}^{\star}$};
+\draw[arr] (1.80,4.92) -- (1.80,4.50) -- node[below, txt, yshift=-2pt, pos=.55] {best subset $\mathbf{s}^{\star}$} (4.10,4.50);
+
+% held-out block
+\draw[pane] (12.05,4.12) rectangle (17.80,6.95);
+\node[ttl, anchor=west] at (12.25,6.70) {Held-out participants (4--5)};
+\draw[box] (12.25,5.92) rectangle (17.60,6.40);
+\node[txt] at (14.925,6.16) {Apply $\mathbf{s}^{\star}$ and the refitted decoder};
+\draw[box] (12.25,5.12) rectangle (17.60,5.60);
+\node[txt] at (14.925,5.36) {Score phase BA and cue-block BA};
+\draw[box] (12.25,4.30) rectangle (17.60,4.80);
+\node[txt] at (14.925,4.55) {Compare with random and MI subsets, same $k$};
+\draw[arr] (14.925,5.92) -- (14.925,5.62);
+\draw[arr] (14.925,5.12) -- (14.925,4.82);
+\draw[arr] (11.45,4.50) -- (11.85,4.50) -- (11.85,6.16) -- (12.23,6.16);
+
+% =============== (c) Matched headset comparison ===============
+\node[hd] at (.05,3.72) {(c) Matched comparison under headset conditions: same 27 posterior sites, same $k$, same trials};
+% arms
+\newcommand{\arm}[5]{% y, label, colour, style, select-on text
+  \node[ttl, anchor=west, text=#3] at (.05,#1) {#2};
+  \draw[#4] (2.15,#1-.33) rectangle (4.85,#1+.33);
+  \node[txt, text=#3] at (3.50,#1+.12) {\textbf{select on}};
+  \node[txt, text=#3] at (3.50,#1-.15) {\textbf{#5}};
+  \draw[arr] (4.87,#1) -- (5.23,#1);
+  \draw[box] (5.25,#1-.33) rectangle (8.55,#1+.33);
+  \node[txt] at (6.90,#1+.12) {SFS picks exactly $k=3$ or 4};
+  \node[txt] at (6.90,#1-.15) {of 27 posterior sites (no CPz)};
+  \draw[arr] (8.57,#1) -- (8.93,#1);
+  \draw[hs] (8.95,#1-.33) rectangle (11.45,#1+.33);
+  \node[txt, text=cHS] at (10.20,#1+.12) {\textbf{refit, test on}};
+  \node[txt, text=cHS] at (10.20,#1-.15) {\textbf{headset features}};}
+\arm{2.98}{Transfer}{cFM}{fm}{full-montage features}
+\arm{2.08}{Re-selection}{cHS}{hs}{headset features}
+\node[txt, text=ink!70, anchor=west] at (2.15,1.52) {one shared trial mask (9,267 trials) for selection, refitting and testing};
+% bracket and result
+\draw[ink, line width=.7pt] (11.62,3.25) -- (11.80,3.25) -- (11.80,1.81) -- (11.62,1.81);
+\draw[arr] (11.80,2.53) -- (12.03,2.53);
+\draw[hs, line width=.9pt] (12.05,1.60) rectangle (17.80,3.42);
+\node[ttl] at (14.925,3.10) {Re-selection $-$ transfer, mean};
+\node[font=\small\bfseries, text=cHS, inner sep=0pt] at (14.925,2.66) {$+3.7$ and $+4.1$ points at $k=3$ and 4};
+\node[txt] at (14.925,2.24) {difference positive in all 10 outer folds};
+\node[txt] at (14.925,1.92) {transferred subsets no better than random};
+% also in the same folds
+\newcommand{\extra}[4]{%
+  \draw[box, fill=pane] (#1,.05) rectangle ++(4.25,1.25);
+  \node[font=\footnotesize\bfseries, inner sep=0pt] at (#1+2.125,1.02) {#2};
+  \node[txt] at (#1+2.125,.67) {#3};
+  \node[txt] at (#1+2.125,.36) {#4};}
+\extra{0.05}{Free-size transfer}{full-montage subsets without CPz}{PO5--PO4--CPz $\rightarrow$ PO5--PO4}
+\extra{4.567}{Fixed-size searches}{BGWO, GA, BPSO at exactly $k$}{1,000 evaluations each, against SFS}
+\extra{9.083}{Eye-proxy control}{features regressed on pre-ICA}{proxies F7$-$F8 and Fp2}
+\extra{13.60}{Replication}{ds003846, VR-HAND ($n=19$, 20)}{SFS, each with its own reference}
+\end{tikzpicture}
+\end{document}

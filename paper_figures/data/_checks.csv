@@ -1,0 +1,16 @@
+check,got,ref,ok
+random k=5,0.7333,0.7333,True
+MI k=5,0.7654,0.7654,True
+fig5 sfs: n above diagonal / mean diff,46.0,0.0644,True
+fig5 bgwo: n above diagonal / mean diff,47.0,0.0574,True
+fig5 ga: n above diagonal / mean diff,43.0,0.0355,True
+fig5 bpso: n above diagonal / mean diff,34.0,0.0119,True
+random matched bgwo,0.7258,0.7258,True
+random matched sfs,0.7079,0.7079,True
+fig7 bgwo counts/10 = mean k,4.4,4.4,True
+fig7 ga counts/10 = mean k,7.4,7.4,True
+fig7 bgwog0 counts/10 = mean k,16.2,16.2,True
+fig7 sfs counts/10 = mean k,3.2,3.2,True
+fig7 bpso counts/10 = mean k,17.6,17.6,True
+fig7 bgwo counts match,44.0,44.0,True
+ablation delta+gamma,-0.0132,-0.0132,True

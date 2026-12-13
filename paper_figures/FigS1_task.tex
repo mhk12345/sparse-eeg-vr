@@ -1,0 +1,46 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}[x=2.4cm,y=1cm,
+  ph/.style={draw=black!70, line width=0.4pt, minimum height=0.62cm, inner sep=1pt, font=\footnotesize, align=center},
+  lab/.style={font=\footnotesize},
+  win/.style={draw=black, line width=0.5pt, minimum height=0.42cm, font=\footnotesize, inner sep=1pt}]
+% ---------------- (a) trial timeline ----------------
+\node[anchor=west, font=\small] at (-0.95,1.55) {\textbf{(a)}\enspace Trial timeline (time from cue onset)};
+\def\yb{0.5}
+\foreach \a/\b/\t/\c in {-0.8/0/Fixation/black!5, 0/1.5/{Cue gazes at table}/black!12, 1.5/2.0/Turn/black!5,
+  2.0/3.0/{Eye contact}/black!12, 3.0/3.5/Shift/black!22}{
+  \node[ph, fill=\c, minimum width={(\b-\a)*2.4cm}, anchor=south west] at (\a,\yb) {\t};}
+\node[ph, fill=cEnc!45, minimum width={0.5*2.4cm}, anchor=south west] at (3.5,\yb) {Objects};
+\node[ph, fill=white, minimum width={1.0*2.4cm}, anchor=south west] at (4.0,\yb) {Blank};
+\node[ph, fill=black!12, minimum width={0.45*2.4cm}, anchor=south west] at (5.0,\yb) {Probes};
+\draw[-{Latex[length=2mm]}, line width=0.5pt] (-0.8,0.25) -- (5.6,0.25) node[right, font=\footnotesize] {s};
+\foreach \t in {0,1,2,3,4,5}{\draw (\t,0.25) -- (\t,0.15) node[below, font=\footnotesize, inner sep=1.5pt] {\t};}
+\foreach \t in {3.5,4.4,4.9}{\draw (\t,0.25) -- (\t,0.18);}
+% analysis windows
+\node[win, fill=cEnc!55, minimum width={0.5*2.4cm}, anchor=north west] at (3.5,-0.30) {Encoding};
+\node[win, fill=cMai!85, minimum width={0.5*2.4cm}, anchor=north west] at (4.4,-0.30) {Maintenance};
+\foreach \t in {3.5,4.0,4.4,4.9}{\draw[densely dotted, black!55] (\t,0.15) -- (\t,-0.30);}
+\node[lab, anchor=north] at (3.75,-0.76) {$[3.5,4.0)$\,s};
+\node[lab, anchor=north] at (4.65,-0.76) {$[4.4,4.9)$\,s};
+\node[lab, anchor=east] at (3.40,-0.51) {Analysis windows, 250 samples each:};
+% ---------------- (b) cue-block / chunk scheme ----------------
+\begin{scope}[yshift=-2.85cm]
+\node[anchor=west, font=\small] at (-0.95,1.30) {\textbf{(b)}\enspace Cue blocks and contiguous chunks used to estimate $\mathrm{BA}_{\mathrm{ses}}$};
+\def\cw{0.42}
+\foreach \x/\nm in {-0.8/Block 1 (112 trials), 2.1/Block 2 (112 trials)}{
+  \foreach \c in {1,...,5}{
+    \pgfmathsetmacro{\xx}{\x+(\c-1)*\cw}
+    \ifnum\c=3 \def\fc{black!60}\def\tc{white}\else \def\fc{black!8}\def\tc{black}\fi
+    \node[draw=black!70, fill=\fc, minimum width={\cw*2.4cm}, minimum height=0.5cm, anchor=south west, inner sep=0pt, font=\footnotesize, text=\tc] at (\xx,0) {$C_{\c}$};}
+  \node[lab, anchor=south] at (\x+2.5*\cw,0.52) {\nm};}
+\node[lab] at (1.75,0.25) {break};
+\draw[decorate, decoration={brace, mirror, amplitude=4pt}] (-0.8,-0.08) -- (-0.8+5*\cw,-0.08) node[midway, below=5pt, lab] {avatar \emph{or} stick cue};
+\draw[decorate, decoration={brace, mirror, amplitude=4pt}] (2.1,-0.08) -- (2.1+5*\cw,-0.08) node[midway, below=5pt, lab] {the other cue};
+\node[draw=black!70, fill=black!60, minimum width=0.35cm, minimum height=0.3cm, inner sep=0pt] (k1) at (4.45,0.42) {};
+\node[lab, anchor=west] at (k1.east) {\,test chunk of fold $i$ (here $i=3$)};
+\node[draw=black!70, fill=black!8, minimum width=0.35cm, minimum height=0.3cm, inner sep=0pt] (k2) at (4.45,0.02) {};
+\node[lab, anchor=west] at (k2.east) {\,training chunks};
+\end{scope}
+\end{tikzpicture}
+\end{document}

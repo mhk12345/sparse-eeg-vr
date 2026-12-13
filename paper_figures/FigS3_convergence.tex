@@ -1,0 +1,32 @@
+\documentclass[border=2pt]{standalone}
+\input{figstyle}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[name=ax, width=9.0cm, height=6.0cm, xmin=0, xmax=1000, ymin=0.272, ymax=0.372,
+  xlabel={Fitness evaluations}, ylabel={Best inner fitness $F$},
+  xtick={0,200,400,600,800,1000}, ytick={0.28,0.30,0.32,0.34,0.36},
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill},
+  clip=false]
+% min--max bands over the 10 outer folds
+\addplot[name path=bu, draw=none, forget plot] table[x=evals, y=max] {data/fig8_bgwo.dat};
+\addplot[name path=bl, draw=none, forget plot] table[x=evals, y=min] {data/fig8_bgwo.dat};
+\addplot[cBGWO, fill opacity=0.15, forget plot] fill between[of=bu and bl];
+\addplot[name path=gu, draw=none, forget plot] table[x=evals, y=max] {data/fig8_ga.dat};
+\addplot[name path=gl, draw=none, forget plot] table[x=evals, y=min] {data/fig8_ga.dat};
+\addplot[cGA, fill opacity=0.15, forget plot] fill between[of=gu and gl];
+\addplot[name path=pu, draw=none, forget plot] table[x=evals, y=max] {data/fig8_bpso.dat};
+\addplot[name path=pl, draw=none, forget plot] table[x=evals, y=min] {data/fig8_bpso.dat};
+\addplot[cBPSO, fill opacity=0.15, forget plot] fill between[of=pu and pl];
+% means
+\addplot[cBGWO, line width=1.2pt, forget plot] table[x=evals, y=mean] {data/fig8_bgwo.dat};
+\addplot[cGA, line width=1.2pt, forget plot] table[x=evals, y=mean] {data/fig8_ga.dat};
+\addplot[cBPSO, line width=1.2pt, forget plot] table[x=evals, y=mean] {data/fig8_bpso.dat};
+% SFS: accepted steps (best-so-far carried forward after a fold stops)
+\addplot[cSFS, line width=1.2pt, const plot, mark=*, mark size=1.6pt, forget plot] table[x=evals, y=mean] {data/fig8_sfs.dat};
+\addplot[cSFS, line width=0.8pt, dashed, forget plot] coordinates {(234,0.29367) (1000,0.29367)};
+\end{axis}
+\matrix[ampersand replacement=\&, anchor=south, at={([yshift=2pt]ax.north)}, column sep=3pt, font=\footnotesize] {
+\draw[cBGWO, line width=1.2pt] (0,0) -- (0.6,0); \& \node[anchor=west, inner sep=1pt] {BGWO}; \& \draw[cGA, line width=1.2pt] (0,0) -- (0.6,0); \& \node[anchor=west, inner sep=1pt] {GA}; \& \draw[cBPSO, line width=1.2pt] (0,0) -- (0.6,0); \& \node[anchor=west, inner sep=1pt] {BPSO}; \& \draw[cSFS, line width=1.2pt] (0,0) -- (0.6,0); \fill[cSFS] (0.3,0) circle (1.6pt); \& \node[anchor=west, inner sep=1pt] {SFS}; \\
+};
+\end{tikzpicture}
+\end{document}

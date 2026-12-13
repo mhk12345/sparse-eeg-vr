@@ -1,0 +1,451 @@
+ds,fold,participant,subset,variant,channels,ba,kept,missing,empty_after_frontal_removal
+ds003846,0,sub-03,transfer,raw,,0.5,0,False,False
+ds003846,0,sub-12,transfer,raw,,0.5,0,False,False
+ds003846,0,sub-03,transfer,b,,0.5,0,False,False
+ds003846,0,sub-12,transfer,b,,0.5,0,False,False
+ds003846,0,sub-03,all,raw,F7 FC6,0.5957822937688709,578,False,False
+ds003846,0,sub-12,all,raw,F7 FC6,0.76,600,False,False
+ds003846,0,sub-03,all,b,F7 FC6,0.7237214686879117,578,False,False
+ds003846,0,sub-12,all,b,F7 FC6,0.7144444444444444,600,False,False
+ds003846,0,sub-03,all,a,F7 FC6,0.5,0,False,True
+ds003846,0,sub-12,all,a,F7 FC6,0.5,0,False,True
+ds003846,0,sub-03,post,raw,CP5 TP8,0.597071992755446,560,False,False
+ds003846,0,sub-12,post,raw,CP5 TP8,0.6466666666666667,600,False,False
+ds003846,0,sub-03,post,b,CP5 TP8,0.7265432409317301,560,False,False
+ds003846,0,sub-12,post,b,CP5 TP8,0.7466666666666666,600,False,False
+ds003846,1,sub-10,transfer,raw,C1 P5,0.7772767857142857,598,False,False
+ds003846,1,sub-20,transfer,raw,C1 P5,0.6404017857142856,598,False,False
+ds003846,1,sub-10,transfer,b,C1 P5,0.7772172619047619,598,False,False
+ds003846,1,sub-20,transfer,b,C1 P5,0.6026636904761905,598,False,False
+ds003846,1,sub-10,all,raw,FC5 FC6,0.7466666666666666,600,False,False
+ds003846,1,sub-20,all,raw,FC5 FC6,0.7555054547910967,559,False,False
+ds003846,1,sub-10,all,b,FC5 FC6,0.75,600,False,False
+ds003846,1,sub-20,all,b,FC5 FC6,0.6565339277873476,559,False,False
+ds003846,1,sub-10,all,a,FC5 FC6,0.5,0,False,True
+ds003846,1,sub-20,all,a,FC5 FC6,0.5,0,False,True
+ds003846,1,sub-10,post,raw,CP5 TP8,0.6985671863400149,599,False,False
+ds003846,1,sub-20,post,raw,CP5 TP8,0.7111111111111111,600,False,False
+ds003846,1,sub-10,post,b,CP5 TP8,0.7441425389755012,599,False,False
+ds003846,1,sub-20,post,b,CP5 TP8,0.5977777777777777,600,False,False
+ds003846,2,sub-16,transfer,raw,C1 P5,0.6422222222222222,600,False,False
+ds003846,2,sub-18,transfer,raw,C1 P5,0.7238690476190477,598,False,False
+ds003846,2,sub-16,transfer,b,C1 P5,0.6188888888888888,600,False,False
+ds003846,2,sub-18,transfer,b,C1 P5,0.8217410714285714,598,False,False
+ds003846,2,sub-16,all,raw,F7 FC6 PO10 F4,,24,True,False
+ds003846,2,sub-18,all,raw,F7 FC6 PO10 F4,0.821578631452581,555,False,False
+ds003846,2,sub-16,all,b,F7 FC6 PO10 F4,,24,True,False
+ds003846,2,sub-18,all,b,F7 FC6 PO10 F4,0.8426370548219287,555,False,False
+ds003846,2,sub-16,all,a,F7 FC6 PO10 F4,,24,True,False
+ds003846,2,sub-18,all,a,F7 FC6 PO10 F4,0.7446478591436574,555,False,False
+ds003846,2,sub-16,post,raw,CP5 TP8 CP1 O2,0.6643461643461643,544,False,False
+ds003846,2,sub-18,post,raw,CP5 TP8 CP1 O2,0.7213427276241346,541,False,False
+ds003846,2,sub-16,post,b,CP5 TP8 CP1 O2,0.6457480207480207,544,False,False
+ds003846,2,sub-18,post,b,CP5 TP8 CP1 O2,0.7911058790455776,541,False,False
+ds003846,3,sub-06,transfer,raw,,0.5,0,False,False
+ds003846,3,sub-08,transfer,raw,,0.5,0,False,False
+ds003846,3,sub-06,transfer,b,,0.5,0,False,False
+ds003846,3,sub-08,transfer,b,,0.5,0,False,False
+ds003846,3,sub-06,all,raw,F7 FC6,0.6730721966205837,584,False,False
+ds003846,3,sub-08,all,raw,F7 FC6,0.7435857516502677,582,False,False
+ds003846,3,sub-06,all,b,F7 FC6,0.690768049155146,584,False,False
+ds003846,3,sub-08,all,b,F7 FC6,0.7766845186200024,582,False,False
+ds003846,3,sub-06,all,a,F7 FC6,0.5,0,False,True
+ds003846,3,sub-08,all,a,F7 FC6,0.5,0,False,True
+ds003846,3,sub-06,post,raw,CP5 TP8 CP3,0.7402561247216035,597,False,False
+ds003846,3,sub-08,post,raw,CP5 TP8 CP3,0.7371577380952381,598,False,False
+ds003846,3,sub-06,post,b,CP5 TP8 CP3,0.7447480888460845,597,False,False
+ds003846,3,sub-08,post,b,CP5 TP8 CP3,0.7282738095238095,598,False,False
+ds003846,4,sub-04,transfer,raw,,0.5,0,False,False
+ds003846,4,sub-07,transfer,raw,,0.5,0,False,False
+ds003846,4,sub-04,transfer,b,,0.5,0,False,False
+ds003846,4,sub-07,transfer,b,,0.5,0,False,False
+ds003846,4,sub-04,all,raw,F7 FC6 O2 AF3,0.7755555555555556,600,False,False
+ds003846,4,sub-07,all,raw,F7 FC6 O2 AF3,0.6907870779795038,550,False,False
+ds003846,4,sub-04,all,b,F7 FC6 O2 AF3,0.7833333333333333,600,False,False
+ds003846,4,sub-07,all,b,F7 FC6 O2 AF3,0.6663372002288925,550,False,False
+ds003846,4,sub-04,all,a,F7 FC6 O2 AF3,0.6244444444444445,600,False,False
+ds003846,4,sub-07,all,a,F7 FC6 O2 AF3,0.617428774558255,550,False,False
+ds003846,4,sub-04,post,raw,CP5 TP8,0.7388888888888889,600,False,False
+ds003846,4,sub-07,post,raw,CP5 TP8,0.6322222222222222,600,False,False
+ds003846,4,sub-04,post,b,CP5 TP8,0.7977777777777778,600,False,False
+ds003846,4,sub-07,post,b,CP5 TP8,0.6611111111111111,600,False,False
+ds003846,5,sub-11,transfer,raw,C1 P5,0.8333333333333334,600,False,False
+ds003846,5,sub-15,transfer,raw,C1 P5,0.5455555555555556,600,False,False
+ds003846,5,sub-11,transfer,b,C1 P5,0.8044444444444445,600,False,False
+ds003846,5,sub-15,transfer,b,C1 P5,0.53,600,False,False
+ds003846,5,sub-11,all,raw,F7 FC6 O2,0.8352932442464736,599,False,False
+ds003846,5,sub-15,all,raw,F7 FC6 O2,0.7508166295471419,599,False,False
+ds003846,5,sub-11,all,b,F7 FC6 O2,0.711863400148478,599,False,False
+ds003846,5,sub-15,all,b,F7 FC6 O2,0.6529695619896065,599,False,False
+ds003846,5,sub-11,all,a,F7 FC6 O2,0.7252338530066815,599,False,False
+ds003846,5,sub-15,all,a,F7 FC6 O2,0.6073051224944321,599,False,False
+ds003846,5,sub-11,post,raw,TP7,0.6855555555555555,600,False,False
+ds003846,5,sub-15,post,raw,TP7,0.62,600,False,False
+ds003846,5,sub-11,post,b,TP7,0.6611111111111111,600,False,False
+ds003846,5,sub-15,post,b,TP7,0.5333333333333333,600,False,False
+ds003846,6,sub-09,transfer,raw,C1 P5,0.5877777777777777,600,False,False
+ds003846,6,sub-19,transfer,raw,C1 P5,0.76,600,False,False
+ds003846,6,sub-09,transfer,b,C1 P5,0.5833333333333333,600,False,False
+ds003846,6,sub-19,transfer,b,C1 P5,0.6777777777777778,600,False,False
+ds003846,6,sub-09,all,raw,F7 FC6 O2 F2,0.5901977307611279,595,False,False
+ds003846,6,sub-19,all,raw,F7 FC6 O2 F2,0.7708996999969072,583,False,False
+ds003846,6,sub-09,all,b,F7 FC6 O2 F2,0.5151683871550246,595,False,False
+ds003846,6,sub-19,all,b,F7 FC6 O2 F2,0.6780379179166796,583,False,False
+ds003846,6,sub-09,all,a,F7 FC6 O2 F2,0.4469407409636741,595,False,False
+ds003846,6,sub-19,all,a,F7 FC6 O2 F2,0.7915829029165249,583,False,False
+ds003846,6,sub-09,post,raw,TP7 TP8 CP5 CP1 P2,0.6474747474747475,584,False,False
+ds003846,6,sub-19,post,raw,TP7 TP8 CP5 CP1 P2,0.7160416666666667,598,False,False
+ds003846,6,sub-09,post,b,TP7 TP8 CP5 CP1 P2,0.5519570707070707,584,False,False
+ds003846,6,sub-19,post,b,TP7 TP8 CP5 CP1 P2,0.6381845238095238,598,False,False
+ds003846,7,sub-05,transfer,raw,C1 P5,0.7155555555555555,600,False,False
+ds003846,7,sub-13,transfer,raw,C1 P5,0.7586330451919201,352,False,False
+ds003846,7,sub-05,transfer,b,C1 P5,0.7288888888888889,600,False,False
+ds003846,7,sub-13,transfer,b,C1 P5,0.7674788372822143,352,False,False
+ds003846,7,sub-05,all,raw,F7 FC6 FT7,0.7514167393199651,582,False,False
+ds003846,7,sub-13,all,raw,F7 FC6 FT7,0.8863309352517985,567,False,False
+ds003846,7,sub-05,all,b,F7 FC6 FT7,0.738666085440279,582,False,False
+ds003846,7,sub-13,all,b,F7 FC6 FT7,0.7808872901678657,567,False,False
+ds003846,7,sub-05,all,a,F7 FC6 FT7,0.5,0,False,True
+ds003846,7,sub-13,all,a,F7 FC6 FT7,0.5,0,False,True
+ds003846,7,sub-05,post,raw,CP5 TP8 CP3,0.6777777777777778,600,False,False
+ds003846,7,sub-13,post,raw,CP5 TP8 CP3,0.8353155159613956,599,False,False
+ds003846,7,sub-05,post,b,CP5 TP8 CP3,0.7188888888888889,600,False,False
+ds003846,7,sub-13,post,b,CP5 TP8 CP3,0.8042093541202673,599,False,False
+ds003846,8,sub-02,transfer,raw,C1 P5,0.6144444444444445,600,False,False
+ds003846,8,sub-17,transfer,raw,C1 P5,0.6366666666666667,600,False,False
+ds003846,8,sub-02,transfer,b,C1 P5,0.6522222222222223,600,False,False
+ds003846,8,sub-17,transfer,b,C1 P5,0.6222222222222222,600,False,False
+ds003846,8,sub-02,all,raw,F7 FT8,0.6900527009222661,534,False,False
+ds003846,8,sub-17,all,raw,F7 FT8,0.7459382307388625,591,False,False
+ds003846,8,sub-02,all,b,F7 FT8,0.7007575757575757,534,False,False
+ds003846,8,sub-17,all,b,F7 FT8,0.6312369036411674,591,False,False
+ds003846,8,sub-02,all,a,F7 FT8,0.5,0,False,True
+ds003846,8,sub-17,all,a,F7 FT8,0.5,0,False,True
+ds003846,8,sub-02,post,raw,CP5 TP8 CP3,0.6366666666666667,600,False,False
+ds003846,8,sub-17,post,raw,CP5 TP8 CP3,0.7174610244988864,599,False,False
+ds003846,8,sub-02,post,b,CP5 TP8 CP3,0.6922222222222223,600,False,False
+ds003846,8,sub-17,post,b,CP5 TP8 CP3,0.654075723830735,599,False,False
+ds003846,9,sub-14,transfer,raw,FC1 F3,0.6288888888888888,600,False,False
+ds003846,9,sub-14,transfer,b,FC1 F3,0.5888888888888888,600,False,False
+ds003846,9,sub-14,transfer,a,FC1 F3,0.5,0,False,True
+ds003846,9,sub-14,all,raw,F7 C6,0.5552113333852261,588,False,False
+ds003846,9,sub-14,all,b,F7 C6,0.4602241768506266,588,False,False
+ds003846,9,sub-14,all,a,F7 C6,0.5349575776445863,588,False,False
+ds003846,9,sub-14,post,raw,CP5 TP8,0.5996122296793438,599,False,False
+ds003846,9,sub-14,post,b,CP5 TP8,0.6567263236390753,599,False,False
+cisir,0,P02,transfer,raw,CP2,0.9154929577464789,71,False,False
+cisir,0,P39,transfer,raw,CP2,0.8823529411764706,68,False,False
+cisir,0,P02,transfer,b,CP2,0.676056338028169,71,False,False
+cisir,0,P39,transfer,b,CP2,0.588235294117647,68,False,False
+cisir,0,P02,transfer,bplus,CP2,0.6690140845070423,71,False,False
+cisir,0,P39,transfer,bplus,CP2,0.5955882352941176,68,False,False
+cisir,0,P02,transfer,eog_i,CP2,0.795774647887324,71,False,False
+cisir,0,P02,transfer,eog_ii,CP2,0.7887323943661972,71,False,False
+cisir,0,P02,all,raw,P5 C4,0.9225352112676056,71,False,False
+cisir,0,P39,all,raw,P5 C4,0.9411764705882353,68,False,False
+cisir,0,P02,all,b,P5 C4,0.7253521126760563,71,False,False
+cisir,0,P39,all,b,P5 C4,0.6764705882352942,68,False,False
+cisir,0,P02,all,bplus,P5 C4,0.7253521126760563,71,False,False
+cisir,0,P39,all,bplus,P5 C4,0.6764705882352942,68,False,False
+cisir,0,P02,all,eog_i,P5 C4,0.7253521126760564,71,False,False
+cisir,0,P02,all,eog_ii,P5 C4,0.6901408450704225,71,False,False
+cisir,0,P02,post,raw,P5,0.9507042253521126,71,False,False
+cisir,0,P39,post,raw,P5,0.9485294117647058,68,False,False
+cisir,0,P02,post,b,P5,0.823943661971831,71,False,False
+cisir,0,P39,post,b,P5,0.6764705882352942,68,False,False
+cisir,0,P02,post,bplus,P5,0.823943661971831,71,False,False
+cisir,0,P39,post,bplus,P5,0.7132352941176471,68,False,False
+cisir,0,P02,post,eog_i,P5,0.7676056338028169,71,False,False
+cisir,0,P02,post,eog_ii,P5,0.7605633802816902,71,False,False
+cisir,1,P17,transfer,raw,CP2 OZ,0.6111111111111112,72,False,False
+cisir,1,P41,transfer,raw,CP2 OZ,0.9453125,64,False,False
+cisir,1,P17,transfer,b,CP2 OZ,0.5347222222222222,72,False,False
+cisir,1,P41,transfer,b,CP2 OZ,0.484375,64,False,False
+cisir,1,P17,transfer,bplus,CP2 OZ,0.5416666666666666,72,False,False
+cisir,1,P41,transfer,bplus,CP2 OZ,0.4609375,64,False,False
+cisir,1,P17,transfer,eog_i,CP2 OZ,0.5347222222222222,72,False,False
+cisir,1,P17,transfer,eog_ii,CP2 OZ,0.5138888888888888,72,False,False
+cisir,1,P17,all,raw,OZ,0.5694444444444444,72,False,False
+cisir,1,P41,all,raw,OZ,0.8984375,64,False,False
+cisir,1,P17,all,b,OZ,0.4930555555555556,72,False,False
+cisir,1,P41,all,b,OZ,0.515625,64,False,False
+cisir,1,P17,all,bplus,OZ,0.4930555555555556,72,False,False
+cisir,1,P41,all,bplus,OZ,0.53125,64,False,False
+cisir,1,P17,all,eog_i,OZ,0.5208333333333333,72,False,False
+cisir,1,P17,all,eog_ii,OZ,0.5,72,False,False
+cisir,1,P17,post,raw,OZ,0.5694444444444444,72,False,False
+cisir,1,P41,post,raw,OZ,0.8984375,64,False,False
+cisir,1,P17,post,b,OZ,0.4930555555555556,72,False,False
+cisir,1,P41,post,b,OZ,0.515625,64,False,False
+cisir,1,P17,post,bplus,OZ,0.4930555555555556,72,False,False
+cisir,1,P41,post,bplus,OZ,0.53125,64,False,False
+cisir,1,P17,post,eog_i,OZ,0.5208333333333333,72,False,False
+cisir,1,P17,post,eog_ii,OZ,0.5,72,False,False
+cisir,2,P26,transfer,raw,CP2,0.8819444444444444,72,False,False
+cisir,2,P36,transfer,raw,CP2,0.8873239436619719,71,False,False
+cisir,2,P26,transfer,b,CP2,0.6666666666666667,72,False,False
+cisir,2,P36,transfer,b,CP2,0.5563380281690141,71,False,False
+cisir,2,P26,transfer,bplus,CP2,0.6805555555555556,72,False,False
+cisir,2,P36,transfer,bplus,CP2,0.5422535211267605,71,False,False
+cisir,2,P26,transfer,eog_i,CP2,0.7222222222222222,72,False,False
+cisir,2,P26,transfer,eog_ii,CP2,0.7222222222222222,72,False,False
+cisir,2,P26,all,raw,CZ FP1 CP4 FZ F2 F4,0.8852459016393442,61,False,False
+cisir,2,P36,all,raw,CZ FP1 CP4 FZ F2 F4,,1,True,False
+cisir,2,P26,all,b,CZ FP1 CP4 FZ F2 F4,0.8278688524590163,61,False,False
+cisir,2,P36,all,b,CZ FP1 CP4 FZ F2 F4,,1,True,False
+cisir,2,P26,all,bplus,CZ FP1 CP4 FZ F2 F4,0.8032786885245902,61,False,False
+cisir,2,P36,all,bplus,CZ FP1 CP4 FZ F2 F4,,1,True,False
+cisir,2,P26,all,a,CZ FP1 CP4 FZ F2 F4,0.860655737704918,61,False,False
+cisir,2,P36,all,a,CZ FP1 CP4 FZ F2 F4,,1,True,False
+cisir,2,P26,all,eog_i,CZ FP1 CP4 FZ F2 F4,0.7868852459016393,61,False,False
+cisir,2,P26,all,eog_ii,CZ FP1 CP4 FZ F2 F4,0.7950819672131147,61,False,False
+cisir,2,P26,post,raw,OZ,0.9861111111111112,72,False,False
+cisir,2,P36,post,raw,OZ,0.9788732394366197,71,False,False
+cisir,2,P26,post,b,OZ,0.7638888888888888,72,False,False
+cisir,2,P36,post,b,OZ,0.5070422535211268,71,False,False
+cisir,2,P26,post,bplus,OZ,0.7569444444444444,72,False,False
+cisir,2,P36,post,bplus,OZ,0.4859154929577465,71,False,False
+cisir,2,P26,post,eog_i,OZ,0.8125,72,False,False
+cisir,2,P26,post,eog_ii,OZ,0.7777777777777778,72,False,False
+cisir,3,P15,transfer,raw,CP2,0.6916666666666667,60,False,False
+cisir,3,P30,transfer,raw,CP2,0.9014084507042254,71,False,False
+cisir,3,P15,transfer,b,CP2,0.6166666666666667,60,False,False
+cisir,3,P30,transfer,b,CP2,0.6830985915492958,71,False,False
+cisir,3,P15,transfer,bplus,CP2,0.6083333333333334,60,False,False
+cisir,3,P30,transfer,bplus,CP2,0.6830985915492958,71,False,False
+cisir,3,P15,transfer,eog_i,CP2,0.6166666666666667,60,False,False
+cisir,3,P30,transfer,eog_i,CP2,0.676056338028169,71,False,False
+cisir,3,P15,transfer,eog_ii,CP2,0.5916666666666667,60,False,False
+cisir,3,P30,transfer,eog_ii,CP2,0.676056338028169,71,False,False
+cisir,3,P15,all,raw,OZ FPZ F8,0.6949152542372881,59,False,False
+cisir,3,P30,all,raw,OZ FPZ F8,0.9090909090909091,22,False,False
+cisir,3,P15,all,b,OZ FPZ F8,0.6694915254237288,59,False,False
+cisir,3,P30,all,b,OZ FPZ F8,0.6363636363636364,22,False,False
+cisir,3,P15,all,bplus,OZ FPZ F8,0.6694915254237288,59,False,False
+cisir,3,P30,all,bplus,OZ FPZ F8,0.6590909090909091,22,False,False
+cisir,3,P15,all,a,OZ FPZ F8,0.7372881355932204,59,False,False
+cisir,3,P30,all,a,OZ FPZ F8,0.8409090909090908,22,False,False
+cisir,3,P15,all,eog_i,OZ FPZ F8,0.6101694915254237,59,False,False
+cisir,3,P30,all,eog_i,OZ FPZ F8,0.6590909090909091,22,False,False
+cisir,3,P15,all,eog_ii,OZ FPZ F8,0.6779661016949152,59,False,False
+cisir,3,P30,all,eog_ii,OZ FPZ F8,0.6363636363636364,22,False,False
+cisir,3,P15,post,raw,OZ,0.7333333333333334,60,False,False
+cisir,3,P30,post,raw,OZ,0.852112676056338,71,False,False
+cisir,3,P15,post,b,OZ,0.675,60,False,False
+cisir,3,P30,post,b,OZ,0.5422535211267605,71,False,False
+cisir,3,P15,post,bplus,OZ,0.675,60,False,False
+cisir,3,P30,post,bplus,OZ,0.5422535211267605,71,False,False
+cisir,3,P15,post,eog_i,OZ,0.6166666666666667,60,False,False
+cisir,3,P30,post,eog_i,OZ,0.5704225352112675,71,False,False
+cisir,3,P15,post,eog_ii,OZ,0.675,60,False,False
+cisir,3,P30,post,eog_ii,OZ,0.5563380281690141,71,False,False
+cisir,4,P05,transfer,raw,CP2 OZ,0.8676470588235294,68,False,False
+cisir,4,P09,transfer,raw,CP2 OZ,0.8768115942028984,69,False,False
+cisir,4,P05,transfer,b,CP2 OZ,0.6397058823529411,68,False,False
+cisir,4,P09,transfer,b,CP2 OZ,0.5652173913043479,69,False,False
+cisir,4,P05,transfer,bplus,CP2 OZ,0.625,68,False,False
+cisir,4,P09,transfer,bplus,CP2 OZ,0.5507246376811594,69,False,False
+cisir,4,P09,transfer,eog_i,CP2 OZ,0.7391304347826086,69,False,False
+cisir,4,P09,transfer,eog_ii,CP2 OZ,0.6014492753623188,69,False,False
+cisir,4,P05,all,raw,OZ,0.8455882352941176,68,False,False
+cisir,4,P09,all,raw,OZ,0.8333333333333333,69,False,False
+cisir,4,P05,all,b,OZ,0.6397058823529411,68,False,False
+cisir,4,P09,all,b,OZ,0.5579710144927537,69,False,False
+cisir,4,P05,all,bplus,OZ,0.6397058823529411,68,False,False
+cisir,4,P09,all,bplus,OZ,0.5507246376811594,69,False,False
+cisir,4,P09,all,eog_i,OZ,0.6739130434782609,69,False,False
+cisir,4,P09,all,eog_ii,OZ,0.5724637681159421,69,False,False
+cisir,4,P05,post,raw,OZ,0.8455882352941176,68,False,False
+cisir,4,P09,post,raw,OZ,0.8333333333333333,69,False,False
+cisir,4,P05,post,b,OZ,0.6397058823529411,68,False,False
+cisir,4,P09,post,b,OZ,0.5579710144927537,69,False,False
+cisir,4,P05,post,bplus,OZ,0.6397058823529411,68,False,False
+cisir,4,P09,post,bplus,OZ,0.5507246376811594,69,False,False
+cisir,4,P09,post,eog_i,OZ,0.6739130434782609,69,False,False
+cisir,4,P09,post,eog_ii,OZ,0.5724637681159421,69,False,False
+cisir,5,P10,transfer,raw,CP2,0.8380281690140845,71,False,False
+cisir,5,P31,transfer,raw,CP2,0.8888888888888888,72,False,False
+cisir,5,P10,transfer,b,CP2,0.5774647887323944,71,False,False
+cisir,5,P31,transfer,b,CP2,0.7777777777777778,72,False,False
+cisir,5,P10,transfer,bplus,CP2,0.5633802816901409,71,False,False
+cisir,5,P31,transfer,bplus,CP2,0.7777777777777778,72,False,False
+cisir,5,P10,all,raw,OZ FZ FP2,,0,True,False
+cisir,5,P31,all,raw,OZ FZ FP2,0.7962962962962963,27,False,False
+cisir,5,P10,all,b,OZ FZ FP2,,0,True,False
+cisir,5,P31,all,b,OZ FZ FP2,0.7962962962962963,27,False,False
+cisir,5,P10,all,bplus,OZ FZ FP2,,0,True,False
+cisir,5,P31,all,bplus,OZ FZ FP2,0.7962962962962963,27,False,False
+cisir,5,P10,all,a,OZ FZ FP2,,0,True,False
+cisir,5,P31,all,a,OZ FZ FP2,0.7222222222222222,27,False,False
+cisir,5,P10,post,raw,OZ,0.8028169014084507,71,False,False
+cisir,5,P31,post,raw,OZ,0.7986111111111112,72,False,False
+cisir,5,P10,post,b,OZ,0.6901408450704225,71,False,False
+cisir,5,P31,post,b,OZ,0.7291666666666667,72,False,False
+cisir,5,P10,post,bplus,OZ,0.6830985915492958,71,False,False
+cisir,5,P31,post,bplus,OZ,0.7361111111111112,72,False,False
+cisir,6,P16,transfer,raw,CP2,0.8071428571428572,70,False,False
+cisir,6,P21,transfer,raw,CP2,0.8714285714285714,70,False,False
+cisir,6,P16,transfer,b,CP2,0.6285714285714286,70,False,False
+cisir,6,P21,transfer,b,CP2,0.5285714285714285,70,False,False
+cisir,6,P16,transfer,bplus,CP2,0.6214285714285714,70,False,False
+cisir,6,P21,transfer,bplus,CP2,0.5214285714285714,70,False,False
+cisir,6,P16,transfer,eog_i,CP2,0.6571428571428571,70,False,False
+cisir,6,P21,transfer,eog_i,CP2,0.5428571428571428,70,False,False
+cisir,6,P16,transfer,eog_ii,CP2,0.6714285714285715,70,False,False
+cisir,6,P21,transfer,eog_ii,CP2,0.5357142857142857,70,False,False
+cisir,6,P16,all,raw,P5 FP1 FCZ F4,,9,True,False
+cisir,6,P21,all,raw,P5 FP1 FCZ F4,,12,True,False
+cisir,6,P16,all,b,P5 FP1 FCZ F4,,9,True,False
+cisir,6,P21,all,b,P5 FP1 FCZ F4,,12,True,False
+cisir,6,P16,all,bplus,P5 FP1 FCZ F4,,9,True,False
+cisir,6,P21,all,bplus,P5 FP1 FCZ F4,,12,True,False
+cisir,6,P16,all,a,P5 FP1 FCZ F4,,9,True,False
+cisir,6,P21,all,a,P5 FP1 FCZ F4,,12,True,False
+cisir,6,P16,all,eog_i,P5 FP1 FCZ F4,,9,True,False
+cisir,6,P21,all,eog_i,P5 FP1 FCZ F4,,12,True,False
+cisir,6,P16,all,eog_ii,P5 FP1 FCZ F4,,9,True,False
+cisir,6,P21,all,eog_ii,P5 FP1 FCZ F4,,12,True,False
+cisir,6,P16,post,raw,P5,0.7785714285714286,70,False,False
+cisir,6,P21,post,raw,P5,0.9428571428571428,70,False,False
+cisir,6,P16,post,b,P5,0.5285714285714286,70,False,False
+cisir,6,P21,post,b,P5,0.6357142857142857,70,False,False
+cisir,6,P16,post,bplus,P5,0.5285714285714286,70,False,False
+cisir,6,P21,post,bplus,P5,0.6571428571428571,70,False,False
+cisir,6,P16,post,eog_i,P5,0.5357142857142857,70,False,False
+cisir,6,P21,post,eog_i,P5,0.75,70,False,False
+cisir,6,P16,post,eog_ii,P5,0.5857142857142857,70,False,False
+cisir,6,P21,post,eog_ii,P5,0.7857142857142858,70,False,False
+cisir,7,P28,transfer,raw,CP2 OZ,0.9444444444444444,72,False,False
+cisir,7,P33,transfer,raw,CP2 OZ,0.963768115942029,69,False,False
+cisir,7,P28,transfer,b,CP2 OZ,0.6527777777777778,72,False,False
+cisir,7,P33,transfer,b,CP2 OZ,0.7391304347826086,69,False,False
+cisir,7,P28,transfer,bplus,CP2 OZ,0.6458333333333333,72,False,False
+cisir,7,P33,transfer,bplus,CP2 OZ,0.7318840579710145,69,False,False
+cisir,7,P28,transfer,eog_i,CP2 OZ,0.8194444444444444,72,False,False
+cisir,7,P28,transfer,eog_ii,CP2 OZ,0.6805555555555556,72,False,False
+cisir,7,P28,all,raw,OZ,0.9305555555555556,72,False,False
+cisir,7,P33,all,raw,OZ,0.9130434782608695,69,False,False
+cisir,7,P28,all,b,OZ,0.6805555555555556,72,False,False
+cisir,7,P33,all,b,OZ,0.782608695652174,69,False,False
+cisir,7,P28,all,bplus,OZ,0.6736111111111112,72,False,False
+cisir,7,P33,all,bplus,OZ,0.7753623188405797,69,False,False
+cisir,7,P28,all,eog_i,OZ,0.7986111111111112,72,False,False
+cisir,7,P28,all,eog_ii,OZ,0.6736111111111112,72,False,False
+cisir,7,P28,post,raw,OZ,0.9305555555555556,72,False,False
+cisir,7,P33,post,raw,OZ,0.9130434782608695,69,False,False
+cisir,7,P28,post,b,OZ,0.6805555555555556,72,False,False
+cisir,7,P33,post,b,OZ,0.782608695652174,69,False,False
+cisir,7,P28,post,bplus,OZ,0.6736111111111112,72,False,False
+cisir,7,P33,post,bplus,OZ,0.7753623188405797,69,False,False
+cisir,7,P28,post,eog_i,OZ,0.7986111111111112,72,False,False
+cisir,7,P28,post,eog_ii,OZ,0.6736111111111112,72,False,False
+cisir,8,P01,transfer,raw,C2 CP3,0.8591549295774648,71,False,False
+cisir,8,P06,transfer,raw,C2 CP3,0.8455882352941176,68,False,False
+cisir,8,P01,transfer,b,C2 CP3,0.5915492957746479,71,False,False
+cisir,8,P06,transfer,b,C2 CP3,0.6176470588235294,68,False,False
+cisir,8,P01,transfer,bplus,C2 CP3,0.6126760563380281,71,False,False
+cisir,8,P06,transfer,bplus,C2 CP3,0.6470588235294118,68,False,False
+cisir,8,P06,transfer,eog_i,C2 CP3,0.7205882352941176,68,False,False
+cisir,8,P06,transfer,eog_ii,C2 CP3,0.6764705882352942,68,False,False
+cisir,8,P01,all,raw,OZ,0.852112676056338,71,False,False
+cisir,8,P06,all,raw,OZ,0.8308823529411764,68,False,False
+cisir,8,P01,all,b,OZ,0.6408450704225352,71,False,False
+cisir,8,P06,all,b,OZ,0.6544117647058824,68,False,False
+cisir,8,P01,all,bplus,OZ,0.647887323943662,71,False,False
+cisir,8,P06,all,bplus,OZ,0.6617647058823529,68,False,False
+cisir,8,P06,all,eog_i,OZ,0.6764705882352942,68,False,False
+cisir,8,P06,all,eog_ii,OZ,0.6397058823529411,68,False,False
+cisir,8,P01,post,raw,OZ,0.852112676056338,71,False,False
+cisir,8,P06,post,raw,OZ,0.8308823529411764,68,False,False
+cisir,8,P01,post,b,OZ,0.6408450704225352,71,False,False
+cisir,8,P06,post,b,OZ,0.6544117647058824,68,False,False
+cisir,8,P01,post,bplus,OZ,0.647887323943662,71,False,False
+cisir,8,P06,post,bplus,OZ,0.6617647058823529,68,False,False
+cisir,8,P06,post,eog_i,OZ,0.6764705882352942,68,False,False
+cisir,8,P06,post,eog_ii,OZ,0.6397058823529411,68,False,False
+cisir,9,P29,transfer,raw,CP2,0.8958333333333333,72,False,False
+cisir,9,P32,transfer,raw,CP2,0.8283582089552239,67,False,False
+cisir,9,P29,transfer,b,CP2,0.5972222222222223,72,False,False
+cisir,9,P32,transfer,b,CP2,0.708955223880597,67,False,False
+cisir,9,P29,transfer,bplus,CP2,0.6041666666666667,72,False,False
+cisir,9,P32,transfer,bplus,CP2,0.708955223880597,67,False,False
+cisir,9,P29,transfer,eog_i,CP2,0.6527777777777778,72,False,False
+cisir,9,P29,transfer,eog_ii,CP2,0.5625,72,False,False
+cisir,9,P29,all,raw,FP2 FZ OZ,0.9150943396226415,53,False,False
+cisir,9,P32,all,raw,FP2 FZ OZ,,18,True,False
+cisir,9,P29,all,b,FP2 FZ OZ,0.41509433962264153,53,False,False
+cisir,9,P32,all,b,FP2 FZ OZ,,18,True,False
+cisir,9,P29,all,bplus,FP2 FZ OZ,0.4056603773584906,53,False,False
+cisir,9,P32,all,bplus,FP2 FZ OZ,,18,True,False
+cisir,9,P29,all,a,FP2 FZ OZ,0.9339622641509434,53,False,False
+cisir,9,P32,all,a,FP2 FZ OZ,,18,True,False
+cisir,9,P29,all,eog_i,FP2 FZ OZ,0.49056603773584906,53,False,False
+cisir,9,P29,all,eog_ii,FP2 FZ OZ,0.39622641509433965,53,False,False
+cisir,9,P29,post,raw,P5,0.875,72,False,False
+cisir,9,P32,post,raw,P5,0.835820895522388,67,False,False
+cisir,9,P29,post,b,P5,0.3611111111111111,72,False,False
+cisir,9,P32,post,b,P5,0.7537313432835822,67,False,False
+cisir,9,P29,post,bplus,P5,0.375,72,False,False
+cisir,9,P32,post,bplus,P5,0.7462686567164178,67,False,False
+cisir,9,P29,post,eog_i,P5,0.4722222222222222,72,False,False
+cisir,9,P29,post,eog_ii,P5,0.3819444444444444,72,False,False
+cisir,0,P02,fm_sfs,raw,CP2,0.8360655737704918,61,False,False
+cisir,0,P39,fm_sfs,raw,CP2,0.9642857142857143,56,False,False
+cisir,0,P02,fm_sfs,b,CP2,0.5491803278688525,61,False,False
+cisir,0,P39,fm_sfs,b,CP2,0.625,56,False,False
+cisir,0,P02,fm_sfs,bplus,CP2,0.5573770491803278,61,False,False
+cisir,0,P39,fm_sfs,bplus,CP2,0.625,56,False,False
+cisir,1,P17,fm_sfs,raw,CP2 OZ,0.7112676056338028,71,False,False
+cisir,1,P41,fm_sfs,raw,CP2 OZ,0.9609375,64,False,False
+cisir,1,P17,fm_sfs,b,CP2 OZ,0.5211267605633803,71,False,False
+cisir,1,P41,fm_sfs,b,CP2 OZ,0.5703125,64,False,False
+cisir,1,P17,fm_sfs,bplus,CP2 OZ,0.5070422535211268,71,False,False
+cisir,1,P41,fm_sfs,bplus,CP2 OZ,0.5703125,64,False,False
+cisir,2,P26,fm_sfs,raw,CP2,0.9166666666666666,60,False,False
+cisir,2,P36,fm_sfs,raw,CP2,0.9014084507042254,71,False,False
+cisir,2,P26,fm_sfs,b,CP2,0.625,60,False,False
+cisir,2,P36,fm_sfs,b,CP2,0.556338028169014,71,False,False
+cisir,2,P26,fm_sfs,bplus,CP2,0.6333333333333333,60,False,False
+cisir,2,P36,fm_sfs,bplus,CP2,0.5633802816901408,71,False,False
+cisir,3,P15,fm_sfs,raw,CP2,0.75,60,False,False
+cisir,3,P30,fm_sfs,raw,CP2,0.8671875,64,False,False
+cisir,3,P15,fm_sfs,b,CP2,0.6583333333333333,60,False,False
+cisir,3,P30,fm_sfs,b,CP2,0.5703125,64,False,False
+cisir,3,P15,fm_sfs,bplus,CP2,0.6583333333333333,60,False,False
+cisir,3,P30,fm_sfs,bplus,CP2,0.578125,64,False,False
+cisir,4,P05,fm_sfs,raw,CP2 OZ,0.8676470588235294,68,False,False
+cisir,4,P09,fm_sfs,raw,CP2 OZ,0.8382352941176471,68,False,False
+cisir,4,P05,fm_sfs,b,CP2 OZ,0.6985294117647058,68,False,False
+cisir,4,P09,fm_sfs,b,CP2 OZ,0.5661764705882353,68,False,False
+cisir,4,P05,fm_sfs,bplus,CP2 OZ,0.6911764705882353,68,False,False
+cisir,4,P09,fm_sfs,bplus,CP2 OZ,0.5661764705882353,68,False,False
+cisir,5,P10,fm_sfs,raw,CP2,0.8642857142857143,70,False,False
+cisir,5,P31,fm_sfs,raw,CP2,0.8611111111111112,72,False,False
+cisir,5,P10,fm_sfs,b,CP2,0.6285714285714286,70,False,False
+cisir,5,P31,fm_sfs,b,CP2,0.8055555555555556,72,False,False
+cisir,5,P10,fm_sfs,bplus,CP2,0.6357142857142857,70,False,False
+cisir,5,P31,fm_sfs,bplus,CP2,0.7986111111111112,72,False,False
+cisir,6,P16,fm_sfs,raw,CP2,0.7611940298507462,67,False,False
+cisir,6,P21,fm_sfs,raw,CP2,0.8770491803278688,61,False,False
+cisir,6,P16,fm_sfs,b,CP2,0.5895522388059702,67,False,False
+cisir,6,P21,fm_sfs,b,CP2,0.5983606557377049,61,False,False
+cisir,6,P16,fm_sfs,bplus,CP2,0.582089552238806,67,False,False
+cisir,6,P21,fm_sfs,bplus,CP2,0.5983606557377049,61,False,False
+cisir,7,P28,fm_sfs,raw,CP2 OZ,0.9393939393939394,66,False,False
+cisir,7,P33,fm_sfs,raw,CP2 OZ,0.9296875,64,False,False
+cisir,7,P28,fm_sfs,b,CP2 OZ,0.6590909090909091,66,False,False
+cisir,7,P33,fm_sfs,b,CP2 OZ,0.6484375,64,False,False
+cisir,7,P28,fm_sfs,bplus,CP2 OZ,0.6590909090909091,66,False,False
+cisir,7,P33,fm_sfs,bplus,CP2 OZ,0.6640625,64,False,False
+cisir,8,P01,fm_sfs,raw,C2 CP3,0.8134328358208955,67,False,False
+cisir,8,P06,fm_sfs,raw,C2 CP3,0.875,68,False,False
+cisir,8,P01,fm_sfs,b,C2 CP3,0.6044776119402986,67,False,False
+cisir,8,P06,fm_sfs,b,C2 CP3,0.6838235294117647,68,False,False
+cisir,8,P01,fm_sfs,bplus,C2 CP3,0.6119402985074627,67,False,False
+cisir,8,P06,fm_sfs,bplus,C2 CP3,0.6911764705882353,68,False,False
+cisir,9,P29,fm_sfs,raw,CP2,0.823943661971831,71,False,False
+cisir,9,P32,fm_sfs,raw,CP2,0.8538461538461539,65,False,False
+cisir,9,P29,fm_sfs,b,CP2,0.5563380281690141,71,False,False
+cisir,9,P32,fm_sfs,b,CP2,0.7384615384615385,65,False,False
+cisir,9,P29,fm_sfs,bplus,CP2,0.5633802816901409,71,False,False
+cisir,9,P32,fm_sfs,bplus,CP2,0.7307692307692308,65,False,False
