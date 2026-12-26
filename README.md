@@ -1,6 +1,6 @@
 # Sparse EEG montage selection for VR headsets
 
-Code and derived results for the study *Sparse EEG Montage Selection for Virtual Reality Headsets: Sequential Forward Selection versus Binary Metaheuristics under Headset Recording Constraints* (under review).
+Code and derived results for the study *Sparse EEG Montage Selection for Virtual Reality Headsets: Sequential Forward Selection versus Binary Metaheuristics under Headset Recording Constraints*.
 
 The study asks how few EEG channels a VR headset needs, and whether the way they are chosen matters. It compares sequential forward selection (SFS) with three binary metaheuristics: grey wolf optimisation (BGWO), a genetic algorithm (GA) and particle swarm optimisation (BPSO). Each method decodes two task phases in held-out participants. The analyses:
 
@@ -19,7 +19,7 @@ A summary of every reported result is in [RESULTS.md](RESULTS.md). The analysis 
 | OpenNeuro [ds003846](https://openneuro.org/datasets/ds003846/versions/2.0.2) v2.0.2 (visuo-haptic prediction error) | replication | 19 | mismatch vs match at first touch | public |
 | VR-HAND (VR hand-interaction dataset) | replication | 20 | rest vs active hand interaction | not public; available from the data owners on reasonable request |
 
-This repository contains no raw EEG. For VR-HAND, only derived results are included. In file names, code and result files, VR-HAND is identified as `VR-HAND`.
+This repository contains no raw EEG. For VR-HAND, only derived results are included. In file names, code and result files, VR-HAND is identified as `cisir`.
 
 ## Repository layout
 
@@ -28,13 +28,13 @@ ANALYSIS_PLAN.md   analysis plan: windows, artefact rules, objective, statistics
 RESULTS.md         summary of the reported results, with the file each number comes from
 ds003702/          main analysis: scripts, every result file, the trial masks and the audit tables
 replication/       replication on ds003846 and VR-HAND: scripts, result files and the full report
-paper_figures/     LaTeX/TikZ source of every figure (Fig1–Fig4, FigS1–FigS7), the plotted data (data/) and the PDFs (pdf/)
+paper_figures/     LaTeX/TikZ source of every figure (Fig1–Fig5, FigS1–FigS7), the plotted data (data/) and the PDFs (pdf/)
 requirements.txt   Python packages, with the versions used
 ```
 
 ## Main analysis (`ds003702/`)
 
-Run the scripts from inside `ds003702/` in the order below. Each step reads the outputs of the earlier steps from the same folder. Intermediate arrays, including the feature file `step4_features.npz`, are written to the folder or to `ds003702/cache/` and are not included. Table and figure numbers refer to the manuscript (Tables I–V, Figs. 1–4) and its supplementary material (Tables S1–S16, Figs. S1–S7).
+Run the scripts from inside `ds003702/` in the order below. Each step reads the outputs of the earlier steps from the same folder. Intermediate arrays, including the feature file `step4_features.npz`, are written to the folder or to `ds003702/cache/` and are not included. Table and figure numbers refer to the manuscript (Tables I–VI, Figs. 1–5) and its supplementary material (Tables S1–S19, Figs. S1–S7).
 
 | Step | Script | Main outputs | Used in |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Run the scripts from inside `ds003702/` in the order below. Each step reads the 
 | 6b | `step6b_summary.py` | `step6_summary.csv`, `step6_comparisons*.csv`, `step6_channel_counts.csv` | Table II, Tables S5 and S6 |
 | 6c | `step6c_controls.py` | `step6c_*.csv` | same-size random and MI controls, site stability; Fig. S2, Table S9 |
 | 6e | `step6e_raw_reference.py` | `step6e_*.csv` | BGWO and GA subsets under headset conditions; Table III |
-| 6f | `step6f_search.py`, `step6f_analysis.py` | `step6f_*.csv` | SFS and BPSO; extra seeds for BGWO and GA; Table II, Fig. 3, Table S2, Fig. S3 |
+| 6f | `step6f_search.py`, `step6f_analysis.py` | `step6f_*.csv` | SFS and BPSO; extra seeds for BGWO and GA; Table II, Fig. S7, Table S2, Fig. S3 |
 | 6g | `step6g_ablation.py` | `step6g_*.csv` | channel ablation and activation patterns; Fig. S6 |
 | 6h | `step6h_calibration.py` | `step6h_*.csv` | calibration length; Table S10 |
 | 6i | `step6i_timing.py` | `step6i_*.csv` | search and inference time |
@@ -56,14 +56,19 @@ Run the scripts from inside `ds003702/` in the order below. Each step reads the 
 | 6k | `step6k_vs_sfs.py` | `step6k_vs_sfs.csv` | searches compared with SFS; Table S2 |
 | 6l | `step6l_sfs_raw_reference.py` | `step6l_*.csv` | SFS subsets under headset conditions; Table III |
 | 6m | `step6m_raw_controls.py` | `step6m_*.csv` | eye-proxy regression and frontal removal on transferred subsets; Table III |
-| 6n | `step6n_raw_sfs.py` | `step6n_*.csv` | SFS re-selected under headset conditions; Table III, Fig. 4, Tables S11–S12 |
+| 6n | `step6n_raw_sfs.py` | `step6n_*.csv` | SFS re-selected under headset conditions; Table III, Fig. 3, Tables S11–S12 |
 | 6o | `step6o_eogreg_native_sfs.py` | `step6o_*.csv` | eye-proxy regression on the re-selected subsets; Table III |
 | 6q | `step6q_layouts.py` | `step6q_*.csv` | fixed commercial-style layouts (14, 8 and 7 sites); Tables II and III |
 | 6r | `step6r_matched_k.py` | `step6r_*.csv` | matched comparison at k = 3 and 4 on the shared trial mask (transfer vs re-selection); Table III, Fig. 1c |
 | 6p | `step6p_fixedk.py` | `step6p_*.csv` | BGWO, GA and BPSO forced to exactly k sites, compared with SFS; Table S14 |
 | 6s | `step6s_coverage.py` | `step6s_*.csv` | coverage, common-trial accuracy, paired intervals, trial-count sensitivity; Table S13, Table S15 |
+| 6t | `step6t/` (run `step6t_features.py`, `step6t_reproduce_6r.py`, `step6t_partitions.py`, `step6t_eye_amplitude.py`, `step6t_summary.py`, `step6t_benefits.py`, in this order) | `step6t/step6t_*.csv`, `step6t_eye_plus_eeg.csv.gz` | post hoc: matched comparison over 20 partitions, by preprocessing step and by eye-proxy amplitude; EEG added to eye signals; correct decisions per recorded window; Table IV, Fig. 4, Tables S17 to S19 |
 | – | `export_trial_masks.py` | `trial_masks.csv` | trial masks (see below) |
 | 8 | `step8_figures.py` | PNG figures | working figures (the manuscript figures are in `paper_figures/`) |
+
+`paper_figures/make_fig1_pipeline.py` writes Fig. 1 from `paper_figures/data/fig1_data.json`: the filtered and cleaned signals, removed ICA maps, features and covariance of participant sub-01 (one trial for the signals and features), the outer folds and the sites selected in fold 0.
+
+Step 6t was added after the results of step 6r were known and is post hoc. `step6t_features.py` downloads each recording from OpenNeuro, writes the features to `step6t/features/` (or to `STEP6T_FEATURES`) and deletes the recording. `step6t_reproduce_6r.py` checks that the same sites are selected as in step 6r.
 
 Run step 6q before 6r, 6r before 6p, and the replication steps before 6s, which also reads the replication results. `check_eog_slot.py` and `check_bip_sub01.py` are descriptive checks of the raw EOG channel (§9j of the analysis plan).
 
@@ -115,13 +120,13 @@ Run the scripts from inside `replication/`. They import `stats_common.py` from `
 Raw data paths:
 
 - ds003846: set `DS003846_ROOT` to the dataset folder, or place it in `replication/data/ds003846`.
-- VR-HAND: set `VR-HAND_ZIP` to the archive obtained from the data owners.
+- VR-HAND: set `CISIR_ZIP` to the archive obtained from the data owners.
 
 | Step | Script | Content |
 |---|---|---|
 | R0, R0b | `stepR0_inventory_ds003846.py`, `stepR0b_blink_polarity.py` | ds003846 inventory; EOG-channel blink polarity (rule in `stepR0b_blink_polarity_RULE.md`) |
-| R0c–R0e | `stepR0c_inventory_VR-HAND.py`, `stepR0d_VR-HAND_eye_emg.py`, `stepR0e_VR-HAND_segments.py` | VR-HAND inventory, eye and muscle checks, blink-free segment counts |
-| R2 | `stepR2_preproc_ds003846.py`, `stepR2_preproc_VR-HAND.py`, `r2_common.py` | both preprocessing pipelines and features |
+| R0c–R0e | `stepR0c_inventory_cisir.py`, `stepR0d_cisir_eye_emg.py`, `stepR0e_cisir_segments.py` | VR-HAND inventory, eye and muscle checks, blink-free segment counts |
+| R2 | `stepR2_preproc_ds003846.py`, `stepR2_preproc_cisir.py`, `r2_common.py` | both preprocessing pipelines and features |
 | R3 | `stepR3a_b1.py`, `stepR3b_sfs.py` | all channels; SFS against random and MI subsets (full montage) |
 | R4 | `stepR4_headset.py` | headset conditions: transfer and re-selection |
 | R5 | `stepR5_eye.py` | eye-proxy regression, frontal removal, blink-free segments |
@@ -129,7 +134,7 @@ Raw data paths:
 | R7 | `stepR7_summary.py` | writes `REPLICATION_RESULTS.md` |
 | R8 | `stepR8_ds003846_checks.py` | feature set chosen inside the outer folds; movement-only model; Table S16 |
 
-`check_R2_*.py` and `check_VR-HAND_eog_label.py` are descriptive checks cited in §12E and §12K of the analysis plan. Per-participant results are in the `stepR*_per_participant.csv` files.
+`check_R2_*.py` and `check_cisir_eog_label.py` are descriptive checks cited in §12E and §12K of the analysis plan. Per-participant results are in the `stepR*_per_participant.csv` files.
 
 ## Evaluation in brief
 
