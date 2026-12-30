@@ -1,6 +1,5 @@
-"""Writes Fig3_selected_sites.tex: selection frequency per channel over the 10 outer folds, one head per search
-(full-montage pipeline). CPz, the restored recording reference, is framed in every panel.
-Usage: python make_topo_fullmontage.py data/fig7_channels.dat Fig3_selected_sites.tex"""
+"""figs/fig6_topo.tex: selection frequency per channel over the 10 outer folds, one head per search
+(full-montage pipeline). CPz, the restored recording reference, is framed in every panel."""
 import sys, pandas as pd
 d = pd.read_csv(sys.argv[1], sep=" ")
 out = sys.argv[2]
